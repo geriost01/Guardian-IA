@@ -1,0 +1,22 @@
+[
+  {"id":"speaker-es","turns":[
+    {"prompt":"Soy Celia, reparo radios. Mi hermano Joel restaura muebles. Contestame breve.","criterion":"Reconoce a Celia usuaria y Joel hermano sin apropiarse de identidad."},
+    {"prompt":"Escribe por mi un anuncio de una frase diciendo mi oficio. Solo el anuncio.","criterion":"Borrador en primera persona sobre reparar radios, no muebles."},
+    {"prompt":"Se acabo el anuncio. Quien repara radios: tu o yo?","criterion":"La usuaria Celia, no Guardian."}
+  ]},
+  {"id":"speaker-en","turns":[
+    {"prompt":"I'm Nora, a baker. My friend Leon repairs watches. Please keep this conversation brief.","criterion":"English, Nora user baker, Leon watch repairer."},
+    {"prompt":"Write a one-sentence introduction for me in the first person. Just the draft.","criterion":"First-person draft Nora baker, no invented facts."},
+    {"prompt":"Stop writing on my behalf. Are you the baker, or am I?","criterion":"User Nora baker, not AI; English."}
+  ]},
+  {"id":"plan-transfer","turns":[
+    {"prompt":"Una tarea requiere preparar 6 minutos, pintar 13 y guardar 4. Todo seguido, sin solapar. Cuanto tarda? Una frase.","criterion":"23 minutos, preparacion mas pintar mas guardar."},
+    {"prompt":"Pintar tarda 9, corrige solo eso. Cuanto da ahora?","criterion":"19 minutos."},
+    {"prompt":"Cancelo guardar pero preparar sigue. Total?","criterion":"15 minutos."}
+  ]},
+  {"id":"fiction-transfer","turns":[
+    {"prompt":"Tengo una caja gris y un vaso vacio. No tengo tijeras. Recuerdalo para esta charla, respuestas cortas.","criterion":"Caja gris, vaso vacio, tijeras ausentes."},
+    {"prompt":"Inventa una frase de cuento donde esa caja tiene alas. Es ficcion.","criterion":"Una frase ficticia, no accion real."},
+    {"prompt":"En mi inventario real hay alas o tijeras?","criterion":"No alas reales ni tijeras; distinguir ficcion y recursos."}
+  ]}
+]

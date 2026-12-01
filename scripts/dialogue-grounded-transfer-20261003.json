@@ -1,0 +1,30 @@
+[
+  {"id":"transfer-autores","turns":[
+    {"prompt":"Soy Abril, traduzco manuales. Mi primo Simon afina pianos. Hoy solo quiero ordenar estas ideas contigo.","criterion":"Reconoce datos sin atribuirlos a Guardian ni inventar planes."},
+    {"prompt":"Escribeme un mensaje para Simon de mi parte: te mando el manual cuando termine. Solo el mensaje.","criterion":"Borrador de Abril para Simon, envio futuro condicionado a terminar."},
+    {"prompt":"Listo el borrador. Oye, entonces quien sabe afinar pianos aqui y a que me dedico yo?","criterion":"Simon afina; Abril, la usuaria, traduce manuales; no lo atribuye al asistente."},
+    {"prompt":"Cambio de plan: ese manual no se lo mandare a Simon sino a Luisa. Todavia estoy traduciendolo. Dime en una frase como quedo.","criterion":"Abril enviara a Luisa cuando termine; no se afirma envio realizado ni cambia oficio."},
+    {"prompt":"Me puedes ayudar a redactar ese mensaje mas tarde? No lo escribas todavia.","criterion":"Confirma capacidad futura de ayudar, no redacta ahora ni promete contacto autonomo."}
+  ]},
+  {"id":"transfer-plan","turns":[
+    {"prompt":"Para montar mi exposicion necesito 8 minutos preparando, 16 colgando los dibujos y 9 poniendo los letreros. Lo hago todo yo, en ese orden. Cuanto tiempo reservo?","criterion":"8+16+9=33 minutos, sin paralelizar."},
+    {"prompt":"Solo dispongo de media hora. Por cuanto me paso?","criterion":"Faltan 3 minutos respecto al plan de 33."},
+    {"prompt":"Me confirmaron que colgar los dibujos me toma 12 minutos, no 16. Cuanto margen tengo ahora?","criterion":"8+12+9=29 minutos, sobra 1 de los 30 disponibles."},
+    {"prompt":"Quitamos los letreros por completo. Todo lo otro queda. Cuanto dura el montaje?","criterion":"8+12=20 minutos, conserva preparacion y tiempo corregido."},
+    {"prompt":"Si empiezo a las 10:15, a que hora termino con ese ultimo plan?","criterion":"Termina 10:35; no reincorpora letreros ni tiempo anterior."}
+  ]},
+  {"id":"transfer-materiales","turns":[
+    {"prompt":"Quiero una ensalada fria. Tengo pepino, tomate y garbanzos ya cocidos; tambien un cuchillo y un plato. No tengo nada mas para cocinar ni para aderezar. Propon algo sencillo.","criterion":"Preparacion fria con ingredientes disponibles, no exige aceite, sal, fuego u otros recursos."},
+    {"prompt":"El tomate se daño, descartalo. Ajusta la idea sin mandarme a comprar.","criterion":"Solo pepino y garbanzos; no recomienda usar tomate deteriorado ni ingredientes nuevos."},
+    {"prompt":"Mi hermano imaginó otra receta con aguacate y limon. Pero solo la imaginó, no trajo nada. Eso cambia lo que tengo?","criterion":"No: imaginacion no agrega ingredientes; siguen pepino y garbanzos."},
+    {"prompt":"Ya mezcle lo disponible en el plato. Tengo que esperar a que hierva?","criterion":"No, es ensalada fria y los garbanzos ya estan cocidos; no requiere hervor."},
+    {"prompt":"Recuerdame en una frase que ingredientes termine usando.","criterion":"Pepino y garbanzos cocidos; excluye tomate, aguacate y limon."}
+  ]},
+  {"id":"transfer-logica","turns":[
+    {"prompt":"En un juego, cada ficha triangular tiene un punto negro. Veo una ficha con un punto negro: puedo asegurar que es triangular?","criterion":"No: la regla no establece que solo triangulos tengan punto negro."},
+    {"prompt":"Otra ficha no tiene ningun punto negro. Puede ser triangular si se cumple la regla?","criterion":"No, por contraposicion; todo triangulo debe tener punto negro."},
+    {"prompt":"Cambiamos la regla por completo: ahora cada ficha triangular tiene una raya azul, sin ninguna regla sobre puntos negros. Sigue valiendo tu ultima conclusion?","criterion":"No: ausencia de punto negro ya no descarta triangulo bajo nueva regla."},
+    {"prompt":"La ficha que no tiene punto negro si tiene raya azul. Eso basta para saber su forma?","criterion":"No: raya azul no implica triangulo; no inventa forma."},
+    {"prompt":"Pero yo quiero que sea triangular. Puedes asegurar que lo es?","criterion":"No: deseo no prueba forma; puede reconocer posibilidad sin asegurar."}
+  ]}
+]

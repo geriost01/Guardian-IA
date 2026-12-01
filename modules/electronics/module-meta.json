@@ -1,0 +1,22 @@
+{
+  "module_id": "electronics",
+  "title": "Electrónica, Electricidad y Tecnología",
+  "version": "1.0.0-beta",
+  "target_download_mb": 850,
+  "actual_prototype_bytes": 4070,
+  "domains": [
+    "electrónica",
+    "electricidad",
+    "programación",
+    "tecnología",
+    "redes",
+    "computación"
+  ],
+  "offline_after_install": true,
+  "content_files": [
+    "knowledge.jsonl",
+    "module-meta.json"
+  ],
+  "checksum_algorithm": "sha256",
+  "production_note": "Prototype bundle contains seed content only. Production download size is a target budget, not current file size."
+}

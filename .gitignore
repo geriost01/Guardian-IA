@@ -1,0 +1,9 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+.local/
+.wrangler/
+messaging/worker/.local/
+messaging/worker/.dev.vars
+messaging/worker/.wrangler/

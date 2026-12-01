@@ -1,0 +1,23 @@
+{
+  "module_id": "mechanics",
+  "title": "Mecánica y Vehículos",
+  "version": "1.0.0-beta",
+  "target_download_mb": 800,
+  "actual_prototype_bytes": 4201,
+  "domains": [
+    "mecánica",
+    "carros",
+    "motos",
+    "motor",
+    "frenos",
+    "batería",
+    "mantenimiento"
+  ],
+  "offline_after_install": true,
+  "content_files": [
+    "knowledge.jsonl",
+    "module-meta.json"
+  ],
+  "checksum_algorithm": "sha256",
+  "production_note": "Prototype bundle contains seed content only. Production download size is a target budget, not current file size."
+}

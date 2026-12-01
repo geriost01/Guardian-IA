@@ -1,0 +1,151 @@
+{
+  "version": 1,
+  "reviewedAt": "2026-11-21",
+  "method": "Original Spanish summaries of primary documentation; not question-answer scripts or trained weights.",
+  "entries": [
+    {
+      "id": "reference-colloquial-parcero",
+      "source_class": "primary-reference-summary",
+      "title": "Parcero y parce: tratamiento coloquial",
+      "topics": ["parcero", "parcera", "parce", "significado", "coloquial", "tratamiento"],
+      "source": "ASALE: parcero",
+      "source_urls": ["https://www.asale.org/damer/parcero"],
+      "answer": "Parcero puede designar a un amigo cercano en Colombia y Ecuador. Parce es una forma de dirigirse familiarmente a otra persona. El uso como vocativo acompana una peticion, no cambia necesariamente su tema: saludar de manera informal y preguntar por una reparacion sigue siendo una consulta sobre esa reparacion. El tratamiento no demuestra parentesco ni permite deducir la identidad o nacionalidad de quien escribe."
+    },
+    {
+      "id": "reference-colloquial-vaina",
+      "source_class": "primary-reference-summary",
+      "title": "Vaina y ni de vainas: sentidos coloquiales",
+      "topics": ["vaina", "vainas", "significado", "coloquial", "expresion"],
+      "source": "ASALE: vaina",
+      "source_urls": ["https://www.asale.org/damer/vaina"],
+      "answer": "En distintas variedades americanas, vaina puede sustituir el nombre de una cosa o asunto. Su referente depende de lo que se esta conversando; la palabra por si sola no identifica el objeto. Ni de vainas expresa un rechazo enfatico, no una aceptacion. De vaina puede expresar casualidad o apenas en determinados usos regionales. Las mismas palabras no tienen siempre el mismo significado en todos los paises."
+    },
+    {
+      "id": "reference-colloquial-pena",
+      "source_class": "primary-reference-summary",
+      "title": "Pena: verguenza, timidez y cortesia",
+      "topics": ["pena", "verguenza", "timidez", "significado", "coloquial", "cortesia"],
+      "source": "ASALE: pena",
+      "source_urls": ["https://www.asale.org/damer/pena"],
+      "answer": "En varios paises americanos, incluida Colombia, pena puede expresar verguenza o timidez al hablar o actuar. En una conversacion sobre hablar en publico puede tener ese sentido, no necesariamente tristeza. Me da pena con usted tambien puede suavizar una disculpa, un agradecimiento o una peticion. Pena ajena se refiere a la verguenza provocada por lo que otra persona hace o dice. El contexto distingue estas acepciones."
+    },
+    {
+      "id": "reference-colloquial-parar-bolas",
+      "source_class": "primary-reference-summary",
+      "title": "Parar bolas: prestar atencion",
+      "topics": ["parar", "bolas", "atencion", "significado", "coloquial", "expresion"],
+      "source": "ASALE: parar",
+      "source_urls": ["https://www.asale.org/damer/parar"],
+      "answer": "Parar bolas es una expresion usada en Colombia y otros paises para prestar atencion a alguien o algo. En ese uso, no me para bolas expresa falta de atencion percibida, no una accion con objetos esfericos. La expresion describe esa percepcion, pero por si sola no demuestra por que la otra persona actua asi. Pararse tambien puede significar ponerse de pie; no se debe confundir una locucion completa con todos los usos del verbo."
+    },
+    {
+      "id": "reference-js-truthiness",
+      "source_class": "primary-reference-summary",
+      "title": "JavaScript: arrays vacios, truthy y falsy",
+      "topics": ["JavaScript", "JS", "array", "arreglo", "empty", "vacio", "truthy", "falsy", "Boolean", "condicion", "if", "objeto", "booleano"],
+      "source": "MDN: valores truthy",
+      "source_urls": ["https://developer.mozilla.org/en-US/docs/Glossary/Truthy"],
+      "answer": "En JavaScript un array es un objeto y es truthy aunque este vacio: Boolean([]) devuelve true y if ([]) entra en su bloque. Un objeto vacio tambien es truthy. La cadena vacia, cero, false, null, undefined y NaN son falsy; las cadenas no vacias, incluso las que contienen los textos false o 0, son truthy. Evaluar un valor en una condicion no es lo mismo que compararlo con ==. Para comprobar si un array esta vacio se examina su length, no solo su valor booleano."
+    },
+    {
+      "id": "reference-python-truthiness",
+      "source_class": "primary-reference-summary",
+      "title": "Python: listas vacias y valor booleano",
+      "topics": ["Python", "lista", "list", "empty", "vacio", "truthy", "falsy", "bool", "condicion", "if", "booleano", "diccionario", "False"],
+      "source": "Python: pruebas de valor verdadero",
+      "source_urls": ["https://docs.python.org/3/library/stdtypes.html#truth-value-testing"],
+      "answer": "En Python las listas, tuplas, diccionarios, conjuntos y cadenas vacios son falsy. None, False y los ceros numericos tambien se consideran falsos. Una lista no vacia es truthy aunque contenga un elemento falso: bool([0]) es True, mientras que bool([]) es False. En clases personalizadas el valor booleano puede depender de __bool__ o de una longitud cero devuelta por __len__. Estas son reglas de Python; no se deben trasladar automaticamente a otro lenguaje."
+    },
+    {
+      "id": "reference-python-copy",
+      "source_class": "primary-reference-summary",
+      "title": "Python: copia superficial y profunda de listas anidadas",
+      "topics": ["Python", "copy", "deepcopy", "copia", "superficial", "profunda", "shallow", "deep", "nested", "anidada", "lista", "append", "compartir"],
+      "source": "Python: modulo copy",
+      "source_urls": ["https://docs.python.org/3/library/copy.html"],
+      "answer": "Una asignacion de Python vincula nombres con objetos, sin copiarlos. Una copia superficial construye un contenedor exterior nuevo e incluye referencias a los elementos originales. Por eso, al copiar una lista anidada con list.copy(), cambiar una sublista compartida afecta a ambos contenedores, pero agregar un elemento al contenedor exterior nuevo no agrega ese elemento al exterior original. Una copia profunda copia recursivamente los componentes; copy.deepcopy usa un registro para manejar objetos ya copiados y referencias recursivas."
+    },
+    {
+      "id": "reference-amd-am4",
+      "source_class": "primary-reference-summary",
+      "title": "AMD Ryzen 5000: socket AM4 y chipsets",
+      "topics": ["AMD", "Ryzen", "procesador", "CPU", "compatibilidad", "montar", "placa", "socket", "AM4", "5600", "B550", "B450", "A520"],
+      "source": "AMD: Ryzen 5 5600",
+      "source_urls": ["https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-5-5600.html"],
+      "answer": "El procesador AMD Ryzen 5 5600 utiliza socket AM4. AMD enumera X570, X470, X370, B550, B450, B350 y A520 como chipsets compatibles, sujetos al soporte de la placa concreta. Un procesador AM4 requiere una placa AM4 que admita ese modelo; no encaja en socket AM5. El numero de generacion comercial no sustituye comprobar socket y modelo exacto."
+    },
+    {
+      "id": "reference-amd-am5",
+      "source_class": "primary-reference-summary",
+      "title": "AMD AM5: B650, B650E y memoria DDR5",
+      "topics": ["AMD", "Ryzen", "B650", "B650E", "AM5", "AM4", "socket", "placa", "procesador", "CPU", "compatibilidad", "montar", "DDR5"],
+      "source": "AMD: plataforma AM5",
+      "source_urls": ["https://www.amd.com/en/support/downloads/drivers.html/chipsets/am5/b650.html", "https://www.amd.com/en/products/processors/chipsets/am5.html"],
+      "answer": "B650 y B650E pertenecen a la plataforma AMD Socket AM5, no AM4. AM5 utiliza memoria DDR5. Una placa AM5 no es compatible fisicamente con un procesador AM4; cambiar la BIOS no cambia el socket. La ficha del procesador y la ficha de la placa se comprueban por separado. Compartir la marca AMD o Ryzen no basta para establecer compatibilidad."
+    },
+    {
+      "id": "reference-amd-bios",
+      "source_class": "primary-reference-summary",
+      "title": "Compatibilidad de placa base, CPU y BIOS",
+      "topics": ["AMD", "AM4", "BIOS", "placa", "procesador", "CPU", "modelo", "arrancar", "compatibilidad", "comprar", "garantizar"],
+      "source": "AMD: compatibilidad AM4",
+      "source_urls": ["https://www.amd.com/en/products/processors/chipsets/am4.html"],
+      "answer": "No todos los procesadores estan admitidos por todas las placas de un mismo chipset. AMD advierte que puede necesitarse una actualizacion de BIOS y remite a la compatibilidad publicada por el fabricante de la placa. Para comprobar un montaje hacen falta el modelo exacto de placa, procesador y version de BIOS requerida; conocer solo el socket no garantiza que arranque."
+    },
+    {
+      "id": "reference-heat-conduction",
+      "source_class": "primary-reference-summary",
+      "title": "Conduccion del calor, temperatura y materiales",
+      "topics": ["calor", "temperatura", "conduccion", "conductividad", "metal", "madera", "cuchara", "piel", "tocar", "frio", "caliente", "enfriar", "igual"],
+      "source": "OpenStax: conduccion del calor",
+      "source_urls": ["https://openstax.org/books/college-physics-2e/pages/14-5-conduction"],
+      "answer": "Por conduccion, el calor neto pasa de la zona de mayor temperatura a la de menor temperatura. A igual temperatura no hay flujo neto por esa diferencia. Metales como cobre y aluminio conducen calor mas rapidamente que madera o plastico. La sensacion al tocar depende de la rapidez con que la piel gana o pierde calor, no solo de la temperatura del objeto. Si el objeto esta mas frio que la piel, recibe calor de ella: se enfria la piel, no el objeto."
+    },
+    {
+      "id": "reference-heat-convection",
+      "source_class": "primary-reference-summary",
+      "title": "Conveccion, corriente de aire y evaporacion",
+      "topics": ["conveccion", "ventilador", "aire", "refrescar", "fresco", "piel", "sudor", "evaporacion", "refrigeracion", "viento", "enfriar"],
+      "source": "OpenStax: conveccion y evaporacion",
+      "source_urls": ["https://openstax.org/books/college-physics-2e/pages/14-6-convection"],
+      "answer": "La conveccion transporta energia mediante el movimiento de un fluido como el aire. Una corriente de aire puede aumentar la perdida de calor de la piel y facilitar la evaporacion del sudor. Evaporar agua requiere energia que puede proceder de la piel, enfriandola. Mover aire no equivale a fabricar aire frio: la sensacion de fresco en una persona no demuestra que haya bajado la temperatura del aire de toda la habitacion."
+    },
+    {
+      "id": "reference-python-defaults",
+      "source_class": "primary-reference-summary",
+      "title": "Python: argumentos predeterminados mutables y None",
+      "topics": ["Python", "funcion", "parametro", "argumento", "predeterminado", "default", "lista", "diccionario", "mutable", "None", "append", "compartir", "acumular"],
+      "source": "Python: argumentos predeterminados",
+      "source_urls": ["https://docs.python.org/3/tutorial/controlflow.html#default-argument-values"],
+      "answer": "Python evalua un valor predeterminado al definir la funcion, no de nuevo en cada llamada. Si ese valor es una lista o diccionario y la funcion lo modifica, llamadas que omiten el argumento reutilizan el mismo objeto. El patron de valor predeterminado None y creacion condicional de una lista dentro de la funcion evita compartir esa lista entre llamadas que omiten el argumento. No copia automaticamente una lista que el llamante entrega explicitamente."
+    },
+    {
+      "id": "reference-python-objects",
+      "source_class": "primary-reference-summary",
+      "title": "Python: nombres, alias, listas y objetos mutables",
+      "topics": ["Python", "lista", "objeto", "referencia", "alias", "identidad", "mutable", "copiar", "modificar", "append", "argumento"],
+      "source": "Python: nombres y objetos",
+      "source_urls": ["https://docs.python.org/3/tutorial/classes.html#a-word-about-names-and-objects"],
+      "answer": "En Python varios nombres pueden referirse al mismo objeto. Una asignacion no crea necesariamente una copia del objeto. Si dos nombres apuntan a una lista y se modifica esa lista, ambos nombres observan la modificacion. Reasignar un nombre a otra lista es distinto de modificar la lista existente. La identidad del objeto, su contenido y la variable que lo referencia son conceptos distintos."
+    },
+    {
+      "id": "reference-js-equality",
+      "source_class": "primary-reference-summary",
+      "title": "JavaScript: igualdad estricta y conversion de tipos",
+      "topics": ["JavaScript", "JS", "igualdad", "estricta", "===", "==", "coercion", "conversion", "tipo", "comparar", "numero", "cadena"],
+      "source": "MDN: igualdad estricta",
+      "source_urls": ["https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Strict_equality"],
+      "answer": "En JavaScript, === compara sin convertir operandos de tipos diferentes: un numero y una cadena no son estrictamente iguales aunque representen los mismos digitos. == puede realizar conversion de tipos. Dos objetos diferentes no son estrictamente iguales solo por contener datos iguales; para === importa que sean el mismo objeto. NaN no es estrictamente igual a si mismo."
+    },
+    {
+      "id": "reference-swollen-lithium-battery",
+      "source_class": "primary-reference-summary",
+      "title": "Batería de litio hinchada: detener uso y pedir servicio técnico",
+      "topics": ["batería hinchada", "bateria inchada", "batería inflada", "celular", "teléfono", "iPhone", "swollen battery", "bulging battery", "seguridad", "daño", "incendio"],
+      "source": "Apple Support y U.S. EPA: seguridad de baterías dañadas",
+      "source_urls": ["https://support.apple.com/en-asia/guide/iphone/iph301fc905/27/ios/27", "https://www.epa.gov/recycle/frequent-questions-lithium-ion-batteries"],
+      "answer": "La hinchazón indica que una batería de litio está dañada y puede ser un riesgo de incendio. Deja de usar y cargar el dispositivo; no lo abras, presiones, perfores ni intentes retirar la batería. Contacta al fabricante o a un servicio técnico capacitado para que indiquen cómo manejarlo y disponer de él. Si está muy caliente, humea, silba o arde, aléjate y llama a emergencias locales."
+    }
+  ]
+}

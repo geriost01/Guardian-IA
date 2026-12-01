@@ -1,0 +1,118 @@
+{
+  "version": "1.0.0",
+  "purpose": "Fuentes recomendadas para ampliar GUARDIAN sin copiar libros completos ni datos que envejecen.",
+  "sources": [
+    {
+      "name": "OpenStax",
+      "url": "https://openstax.org/subjects",
+      "type": "libros educativos abiertos",
+      "areas": ["matematicas", "ciencias", "anatomia", "psicologia", "historia", "filosofia", "negocios", "programacion"],
+      "license": "Revisar la licencia de cada libro; OpenStax publica recursos abiertos y ofrece libros en espanol, ingles y polaco.",
+      "use": "Extraer conceptos y ejercicios propios, conservar autor y atribucion, y guardar solo resumentes compactos en la base offline."
+    },
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/subject/4582",
+      "type": "literatura y lectores en espanol",
+      "areas": ["literatura", "cuentos", "novelas", "poesia", "idiomas"],
+      "license": "La obra puede ser de dominio publico en Estados Unidos; revisar la ley colombiana antes de redistribuir.",
+      "use": "Catalogar autores, obras, personajes y temas; no empaquetar colecciones completas sin revisar derechos y tamano."
+    },
+    {
+      "name": "SUIN-Juriscol",
+      "url": "https://www.suin-juriscol.gov.co/",
+      "type": "normativa oficial colombiana",
+      "areas": ["derecho", "tramites", "laboral", "familia", "consumidor", "entidades"],
+      "license": "Fuente oficial para consulta; verificar vigencia y condiciones de reutilizacion.",
+      "use": "Guardar procedimientos y enlaces, no prometer que una norma historica sigue vigente sin fecha de consulta."
+    },
+    {
+      "name": "Datos Abiertos Colombia",
+      "url": "https://datos.gov.co/",
+      "type": "datos publicos colombianos",
+      "areas": ["municipios", "departamentos", "salud", "educacion", "transporte", "estadistica"],
+      "license": "Cada conjunto tiene metadatos y condiciones propias; conservar entidad y fecha de actualizacion.",
+      "use": "Descargar pequenos conjuntos curados y versionados; no convertir datos vivos en una verdad permanente offline."
+    },
+    {
+      "name": "Servicio Geologico Colombiano",
+      "url": "https://www.sgc.gov.co/catalogo",
+      "type": "catalogo sismologico oficial",
+      "areas": ["sismos", "terremotos", "prevencion", "geoamenazas"],
+      "license": "Consultar condiciones del sitio y atribuir al SGC.",
+      "use": "Incluir educacion y registros historicos descargados con fecha; las alertas en tiempo real requieren conectividad."
+    },
+    {
+      "name": "RAG original",
+      "url": "https://arxiv.org/abs/2005.11401",
+      "type": "investigacion sobre recuperacion de conocimiento",
+      "areas": ["busqueda", "fuentes", "coherencia", "modelos locales"],
+      "license": "Articulo de investigacion; usar sus ideas y citarlo, no copiar el texto dentro de la app.",
+      "use": "Separar memoria del modelo y recuperar pequenos fragmentos relevantes antes de redactar."
+    },
+    {
+      "name": "Self-Consistency",
+      "url": "https://arxiv.org/abs/2203.11171",
+      "type": "investigacion sobre verificacion de razonamiento",
+      "areas": ["matematicas", "razonamiento", "autoverificacion"],
+      "license": "Articulo de investigacion; usar como referencia de arquitectura.",
+      "use": "Para un modelo local potente, comparar varias soluciones cortas en tareas de calculo y elegir la consistente; no aplicar el costo alto a salud o emergencias sin control."
+    },
+    {
+      "name": "ReAct",
+      "url": "https://arxiv.org/abs/2210.03629",
+      "type": "investigacion sobre razonamiento y acciones",
+      "areas": ["planes", "herramientas", "busqueda", "verificacion"],
+      "license": "Articulo de investigacion; usar como referencia de arquitectura.",
+      "use": "Separar plan, consulta a una herramienta, observacion y respuesta final, especialmente al trabajar con documentos."
+    },
+    {
+      "name": "llama.cpp",
+      "url": "https://github.com/ggerganov/llama.cpp",
+      "type": "runtime local para modelos GGUF",
+      "areas": ["windows", "android", "modelo local", "llm"],
+      "license": "Revisar licencia del runtime y de cada modelo.",
+      "use": "Ruta para la IA conversacional local real; exige medir RAM, bateria, tamano del modelo y temperatura."
+    },
+    {
+      "name": "Transformers.js WebGPU",
+      "url": "https://huggingface.co/docs/transformers.js/en/guides/webgpu",
+      "type": "inferencia en navegador",
+      "areas": ["webgpu", "navegador", "modelo local", "pwa"],
+      "license": "Revisar licencia de cada modelo y dependencia.",
+      "use": "Alternativa experimental para modelos pequenos en navegadores compatibles; tener siempre un modo de respaldo."
+    },
+    {
+      "name": "whisper.cpp",
+      "url": "https://github.com/ggml-org/whisper.cpp",
+      "type": "transcripcion local",
+      "areas": ["audio", "voz", "transcripcion", "iphone", "android"],
+      "license": "Revisar licencia del proyecto y de los modelos.",
+      "use": "Ruta para transcribir audio sin internet en una app nativa; la web del navegador no lo garantiza por si sola."
+    },
+    {
+      "name": "Piper",
+      "url": "https://github.com/OHF-Voice/piper1-gpl",
+      "type": "voz local TTS",
+      "areas": ["audio", "voz", "llamada", "accesibilidad"],
+      "license": "GPL-3.0 para el proyecto; revisar licencia de cada voz.",
+      "use": "Ruta para leer respuestas localmente en una app nativa; seleccionar una voz espanola compatible y medir tamano."
+    },
+    {
+      "name": "MDN Service Workers",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API/Using_Service_Workers",
+      "type": "guia web offline",
+      "areas": ["pwa", "cache", "offline", "actualizaciones"],
+      "license": "Documentacion abierta; revisar licencia del contenido si se redistribuye.",
+      "use": "Cachear la interfaz y datos versionados; probar instalacion, actualizacion, espacio y recuperacion offline."
+    },
+    {
+      "name": "MDN Web Speech",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Speech_API/Using_the_Web_Speech_API",
+      "type": "limitaciones de voz en navegador",
+      "areas": ["safari", "chrome", "voz", "offline"],
+      "license": "Documentacion abierta.",
+      "use": "No prometer voz offline solo por activar SpeechRecognition; comprobar disponibilidad local y ofrecer texto como respaldo."
+    }
+  ]
+}

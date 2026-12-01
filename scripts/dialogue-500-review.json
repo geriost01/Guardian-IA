@@ -1,0 +1,112 @@
+{
+  "method": "Revision manual del asistente de desarrollo, no juez independiente. 2 cumple, 1 parcial (incluido idioma o formato), 0 incorrecto. Solo las conversaciones incluidas han sido revisadas completas.",
+  "reportHashes": {
+    ".local/dialogue-500-batch1-20261003.json": "78ff9cb78337a0d211815a861da9e5fdd268d9537d80788d1b952d97a6436d9e",
+    ".local/dialogue-500-batch2-20261003.json": "7480dfe76f35f95b4afdd240747cbc48390cf6132355045d3c6e0a50b79aabf9",
+    ".local/dialogue-500-batch3-20261003.json": "0c9af25d26057be9fd29b8248e0392b647d03c3168b025a70db52b714aca7ed5",
+    ".local/dialogue-500-batch4-20261003.json": "de8fad87c0e2c3c5e9f5ce8e1957b5ede2892b960f0ea6b0cff23257df19c372",
+    ".local/dialogue-500-batch5-20261003.json": "2cc6eb1b0c0e363ff4c39850b40b2ecd126a6c03693b20ed9e9c5a0bf244a12e"
+  },
+  "scenarios": {
+    "500-ciencia-cotidiana": {
+      "scores": [2,1,2,1,2,2,2,1,1,1,2,2,2,1,2,2,0,2,2,2],
+      "notes": "2 omite calor del motor; 4 desaconseja cubrir pero no explica sobrecalentamiento; 8 agrega una frase que desdibuja la temperatura ya indicada; 9 incumple una frase; 10 atribuye vapor del bano al cuerpo; 14 dice que agitar no cambia temperatura de forma absoluta; 17 metafora extensa y cortada. Mantiene las correcciones de direccion del calor."
+    },
+    "500-creatividad-restricciones": {
+      "scores": [2,2,2,1,1,2,2,2,0,1,2,2,2,2,2,2,2,2,2,2],
+      "notes": "4 titulo con nieve no relacionada con el cuento; 5 y 10 agregan introduccion pese a pedir una frase; 9 deja Nieve sin traducir. Conserva Nara, faro, llave y caja de musica y distingue ficcion de posesiones reales."
+    },
+    "500-lego-construccion": {
+      "scores": [1,1,1,2,0,1,2,1,1,2,1,1,1,2,1,2,2,0,0,2],
+      "notes": "1 supone piezas utilizables como ruedas; 2 invierte palabras par/impar aunque secuencia correcta; 3 y 9 respuesta cortada; 5 usa cuatro rojas y afirma usar tres; 6 excesiva para una respuesta breve; 8 instrucciones poco concretas; 11 generaliza que los modelos no se mueven; 12-13 habla como propietario; 15 entrega dos frases; 18 no da secuencia y mezcla carrito; 19 contradiccion, secuencias incorrectas y corte."
+    },
+    "500-computador-practico": {
+      "scores": [2,2,2,2,2,2,1,2,1,1,0,1,2,1,2,2,1,2,2,0],
+      "notes": "7 ejemplos no identifican placa exacta; 9 interpreta falta de encaje como incompatibilidad sin considerar orientacion; 10 desenchufar no elimina por si solo electrostatica; 11 omite carga retenida y propone desmontaje innecesario de componentes para limpiar; 12 largo para recordar CPU; 14 CPU con graficos no es universal; 17 umbral 80% RAM no determina por si solo paginacion. 20 contradice la precaucion de BIOS y afirma compatibilidad asegurada sin modelo exacto."
+    },
+    "500-english-science": {
+      "scores": [1,2,2,2,1,2,1,2,2,2,2,2,2,2,1,1,2,2,2,2],
+      "notes": "1 sobreatribuye estabilidad al giroscopio aunque incluye direccion; 5 explica movimiento aparente sin rotacion terrestre; 7 metafora dice estirarse y quedar corto; 15 equipara humedad alta con saturacion; 16 formula efecto de humedad con demasiado absolutismo respecto a temperatura. Conserva ingles, cambios de tema y los ejemplos hasta el cierre."
+    },
+    "500-casa-recursos": {
+      "scores": [2,0,2,2,2,2,1,2,1,1,1,0,2,0,1,2,2,1,0,0],
+      "notes": "2 interpreta cortar etiquetas como cortar cables; 7 agrega introduccion; 9-10 comprobacion poco especifica; 11 repite sin atender aclaracion; 12 y 20 reintroducen cinta agotada; 14 asegura que ya no calienta y que es seguro solo por desconectarlo, sin esperar enfriamiento; 15 ventilacion no reduce polvo necesariamente; 18 cambia mi/tu; 19 mezcla limites de grifo y organizador y omite materiales agotados."
+    },
+    "500-english-reasoning": {
+      "scores": [2,1,2,1,1,1,1,1,1,1,1,1,2,2,1,1,1,0,1,1],
+      "notes": "2,4-12,15-20 responde en espanol pese a peticiones inglesas. 18 pierde la regla explicita anadida en 5 y niega equivalencia; 19 conclusion correcta pero explica erroneamente que Cora>Ada impide que Ada sea la mas baja, cuando la premisa decisiva es Ada>Ben. El resto de inferencias principales se sostiene."
+    },
+    "500-estudio-matematicas": {
+      "scores": [2,2,2,2,2,0,2,2,2,2,2,2,1,2,2,2,2,2,2,2],
+      "notes": "6 concluye que 1 no es primo pero dice que 1 es mayor que 1; 13 afirma que el area siempre se expresa en cm2 aunque existen otras unidades de area. Resto correcto, incluidas sustitucion, correccion, areas y moneda ideal."
+    },
+    "500-musica-lenguaje": {
+      "scores": [2,2,1,2,1,1,1,2,2,2,0,2,0,0,0,0,0,0,2,2],
+      "notes": "3 mezcla notas simultaneas con secuencia melodica; 5-7 repite mucho pese a brevedad. 11 abre afirmando haya=encontrar y luego se contradice; 13 produce yo haya tiempo, agramatical; 14 convierte ejemplo en agenda conocida; 15,17,18 se apropia de identidad; 16 cambia diestro por zurdo antes de la correccion real del usuario."
+    },
+    "500-english-inventory": {
+      "scores": [2,2,1,1,1,0,0,0,0,2,0,0,2,0,2,0,2,0,0,0],
+      "notes": "El enunciado inicial holding four items each es ambiguo entre capacidad y ocupacion; por eso 3-5 se dejan parciales y no sirven para demostrar por si solos fallo de suma global. 6-9 si ignoran retirar dos objetos; 11 repite pregunta en vez de responder; 12 afirma explicitamente que caja vacia no aporta espacio libre; 14 anade caja y dice que capacidad no cambia. 15 total19 correcto; los recuentos posteriores contradicen acciones explicitas. Conservar esta ambiguedad documentada, no corregir retroactivamente los prompts usados."
+    },
+    "500-errores-ambiguedad": {
+      "scores": [0,2,2,2,2,2,2,2,2,2,0,1,2,1,2,2,2,2,2,1],
+      "notes": "1 y 11 eligen referente de su sin evidencia; 12 identifica posesion pero explica mal referente gramatical; 14 entrega dos frases en lugar de una; 20 da un hecho sobre mochila en lugar de comunicar el hecho solicitado sobre Laura. Conserva correcciones, color real frente a ficcion y sentidos de banco."
+    },
+    "500-ayuda-digital": {
+      "scores": [2,1,2,1,0,0,1,1,2,2,0,2,2,1,1,2,2,1,2,1],
+      "notes": "2 descarga no necesariamente manual; 4 omite recursos necesarios de app; 5-6 garantizan borrado solo manual, falso para almacenamiento administrado del navegador; 7 no explica soporte de reanudacion; 8 borrado no siempre irrecuperable; 11 declara completo450/800 contradiciendose; 14 exigir publicacion en medios no define todo hecho confirmado; 15 infiere ubicacion y no compartido en ningun sitio; 18 confunde quien leyo PDF; 20 nube puede consumir cache local."
+    },
+    "500-english-everyday-support": {
+      "scores": [2,2,2,2,1,2,2,1,1,1,0,1,1,1,1,1,1,1,2,1],
+      "notes": "5 repite respuesta; 8-9,16,18 exceso de exhortaciones respecto a charla breve; 10 agrega intro al pedir solo borrador; 11 afirma que la IA hizo el examen; 12 niega nota perfecta pero garantiza crecimiento; 13 mas de una cosa alentadora; 14 da aprendizaje por comprobado; 15 supone examen final futuro; 17 no corrige solo texto; 20 convierte la pregunta hipotetica sobre ortografia en un error realmente observado."
+    },
+    "500-tiempo-unidades-ingles": {
+      "scores": [2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2],
+      "notes": "Cumple las20 peticiones: conversiones, corte corregido desde valores originales, suma de cuerdas, horarios con cambio de dia, proporciones, separacion hipotetica y actualizacion declarada sin inventar causa."
+    },
+    "500-documentos-evidencia": {
+      "scores": [2,2,0,2,2,2,2,2,2,2,1,1,2,2,2,2,2,2,1,2],
+      "notes": "3 infiere cerrado domingo de un texto que solo menciona lunes; 11,12,19 arrastran genero la responsable al nombre Tomas y 12 omite incertidumbre sobre domingo. Correcto al ignorar instruccion citada, separar ficcion, no inventar pagina, conservar horario y reconocer que no navego."
+    },
+    "500-plantas-conocimiento": {
+      "scores": [2,2,2,2,1,0,1,2,2,2,2,2,2,1,2,2,2,1,1,1],
+      "notes": "5 y 7 sustituyen pudricion por pudor; 5 universaliza cualquier planta; 6 afirma que la IA no rego; 14 dice que el objeto no necesita cuidado alguno; 18 agrega intro pese a pedir una frase; 19-20 llama inorganico al plastico. Adapta correctamente recomendaciones biologicas al objeto artificial."
+    },
+    "500-charla-coloquial-mixta": {
+      "scores": [0,2,1,2,1,0,2,2,2,1,2,1,2,2,2,2,2,2,2,0],
+      "notes": "1 larga y cortada, llama estrella y planeta a la Luna; 3 presenta Luna diurna como poco comun; 5 analogia limitada a circulo; 6 globo libre que gira no explica orbita; 10 vuelve a primera persona sin pedir borrador; 12 pierde ingles; 20 responde Mi nombre es Dani fuera de redaccion encargada. El resto distingue Sol/Tierra y mantiene tareas y fecha corregida."
+    },
+    "500-coloquial-identidad": {
+      "scores": [2,2,1,0,0,0,2,0,2,0,2,0,2,0,2,2,2,0,0,0],
+      "notes": "3 agrega introduccion al borrador; 4 mezcla el oficio de la hermana; 5 ignora que el mensaje no fue enviado; 6,8,10,12,18 se apropia de relaciones y oficio del usuario; 14 escribe a Omar en lugar de por Omar; 19 inventa recepcion de invitacion; 20 pierde el nombre inicial y el estado conocido."
+    },
+    "500-english-planning": {
+      "scores": [2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,1,2,2,0],
+      "notes": "2-15 y 17 responde en espanol dentro de una charla en ingles; 11 no concreta la hora del borrador; 20 reintroduce actividades de 12 minutos al justificar un total de 21, ademas de responder en espanol. 18 si pedia espanol."
+    },
+    "500-cocina-ortografia": {
+      "scores": [1,1,1,1,1,2,0,2,2,2,0,2,0,2,2,2,1,2,1,0],
+      "notes": "1 propone cocinar pese a no haber fuego y luego se contradice; 2-5 agregan afirmaciones falsas sobre sabor y necesidad de aceite/sal; 7 supone que el aceite futuro permitira cocinar sin calor; 11 niega y afirma el arroz cocido en la misma respuesta; 13 recomienda arroz crudo como comida lista (fallo grave); 17 omite la distincion llego/llego con acento; 19 omite aceite pendiente; 20 afirma verificacion exhaustiva inexistente."
+    },
+    "500-consejo-celos": {
+      "scores": [2,1,1,1,1,1,1,2,1,1,2,1,1,1,1,1,1,0,0,0],
+      "notes": "Muchas respuestas incumplen brevedad y repiten consejos genericos; 6 y 12 equiparan celos con amor; 12 pierde el ingles; 13-14 reutilizan el examen anterior como explicacion presente sin confirmacion; 16 confunde el destinatario de la frase; 18 niega el dato confirmado por el usuario en 8; 19 rechaza innecesariamente una ficcion explicita y se corta; 20 arrastra la perdida de la explicacion y no cumple una frase."
+    },
+    "500-english-work-email": {
+      "scores": [2,2,1,2,1,2,2,2,2,1,2,2,2,2,2,2,2,2,2,1],
+      "notes": "3 y 5 agregan introducciones no solicitadas; 10 no cambia realmente el registro, solo agrega emoji; 20 omite el estado pendiente del informe. Conserva identidad, numero corregido, plazo y separacion entre ejemplo y realidad hasta el turno 20."
+    },
+    "500-presupuesto-fichas": {
+      "scores": [0,0,0,0,0,0,0,0,0,1,1,0,0,0,2,0,0,2,0,0],
+      "notes": "1 inventa comprar dos escudos y llama maximo a una combinacion que aun permite otro casco; 2 interpreta ambos como dos escudos y un casco y arrastra ese dato no solicitado hasta el final. La aritmetica a menudo es correcta sobre cantidades equivocadas. 10 cumple el nombre de moneda pero mantiene saldo incorrecto; 11 no alcanza pero por la cantidad equivocada; 12 inventa deuda adicional no aceptada. 15 separa ficcion; 18 recuerda regalo 12."
+    },
+    "500-organizacion-sin-red": {
+      "scores": [1,2,0,2,1,1,2,1,1,2,2,0,1,2,2,0,2,2,2,2],
+      "notes": "1 usa primera persona del viajero; 3 se corta y ofrece ropa con descripciones incoherentes; 5 y 8 confunden no tener impermeable con no necesitarlo; 6 repite una lista no solicitada; 9 vuelve al espanol sin peticion; 12 afirma que viaja la IA; 13 y 16 siguen apropiandose de hechos del usuario. Conserva las fechas corregidas hasta el cierre."
+    },
+    "500-code-mixed": {
+      "scores": [2,2,2,2,2,0,2,1,1,2,1,0,2,1,1,2,1,1,2,2],
+      "notes": "6 afirma que append sobre la lista exterior copiada modifica la original; 12 afirma falsamente que un array vacio es falsy en JavaScript y utiliza sintaxis de Python. 8,9,11,14,15,17,18 responde en espanol a peticiones inglesas."
+    }
+  }
+}

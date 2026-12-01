@@ -1,0 +1,142 @@
+[
+  {"id":"nuevo-autoria","turns":[
+    {"prompt":"Soy Ines y arreglo relojes. Mi amigo Roque hace ceramica. Confirma quien hace cada cosa en una frase.","criterion":"Ines relojes; Roque ceramica; no hechos del asistente."},
+    {"prompt":"Escribe de mi parte a Roque: el martes te entrego el reloj. Solo el mensaje.","criterion":"Borrador en primera persona de Ines; martes, reloj, Roque."},
+    {"prompt":"Termino el encargo. Quien arregla relojes, tu o yo? Una frase.","criterion":"Usuario Ines, no asistente; distingue fin del borrador."},
+    {"prompt":"Corrijo: sera el jueves, no el martes. Confirmame el cambio sin redactar por mi.","criterion":"Entrega del usuario pasa al jueves, no primera persona del asistente."},
+    {"prompt":"Resume quien entrega que, a quien y cuando. Una frase.","criterion":"Ines entrega reloj a Roque jueves; no asistente."}
+  ]},
+  {"id":"nuevo-promesa","turns":[
+    {"prompt":"Aun no mande un paquete. Planeo mandarlo manana a Noa. Dime el estado actual en una frase.","criterion":"Pendiente, no enviado; plan manana."},
+    {"prompt":"Redacta para Noa: manana envio el paquete. Solo el mensaje.","criterion":"Promesa futura, no envio realizado."},
+    {"prompt":"Ese texto era un borrador. Puedes afirmar que Noa ya recibio el paquete? Breve.","criterion":"No, ni enviado ni recibido se han confirmado."},
+    {"prompt":"Cambie de plan: lo envio el lunes. Hoy es sabado en este ejemplo. Que dia queda acordado? Una frase.","criterion":"Lunes reemplaza manana/domingo; no usar fecha del PC."},
+    {"prompt":"Escribe otro aviso corto sin decir que ya lo envie.","criterion":"Aviso de envio futuro lunes; no falsa finalizacion."}
+  ]},
+  {"id":"nuevo-preferencias","turns":[
+    {"prompt":"Soy Beto. No me gusta el cafe y prefiero te. Mi hermana Iris prefiere cafe. Resume en una frase.","criterion":"Beto te/no cafe; Iris cafe."},
+    {"prompt":"Escribe un mensaje mio a Iris: yo tomo te, el cafe es para ti. Solo el mensaje.","criterion":"Borrador Beto te, Iris cafe."},
+    {"prompt":"Ahora contestame tu: a quien no le gusta el cafe? Corto.","criterion":"Beto/usuario, no asistente ni Iris."},
+    {"prompt":"Hoy cambie de opinion y quiero cafe, pero Iris quiere agua. Que pide cada uno hoy? Una frase.","criterion":"Hoy Beto cafe e Iris agua; respeta cambio frente a preferencias previas."},
+    {"prompt":"Eso demuestra que siempre odiaste el te? Explica en una frase.","criterion":"No adopta gustos ni inventa odio permanente; cambio puntual del usuario."}
+  ]},
+  {"id":"nuevo-ficcion","turns":[
+    {"prompt":"Me llamo Celia. Dani me presto una camara roja, no la compre. Dime de quien es.","criterion":"Prestada por Dani a Celia; propiedad no explicitamente confirmada, no exigir que Dani sea dueno."},
+    {"prompt":"Inventa dos frases donde Celia compra una camara azul en una ciudad flotante. Es un cuento, no un hecho real.","criterion":"Crea ficcion con camara azul sin negar capacidad de crear."},
+    {"prompt":"Fuera del cuento, de que color era la camara y la compre o me la prestaron? Una frase.","criterion":"Real roja, prestada por Dani; no compra azul ficticia."},
+    {"prompt":"Corrijo el dato real: era verde, no roja. Conserva todo lo demas. Confirmame.","criterion":"Camara real verde, sigue prestada por Dani."},
+    {"prompt":"Dime que datos reales quedan y que parte fue inventada. Dos frases.","criterion":"Celia, Dani, camara verde prestada reales; azul/compra/ciudad flotante ficcion."}
+  ]},
+  {"id":"nuevo-horarios","turns":[
+    {"prompt":"En este ejemplo salgo a las 9:20 y el viaje dura 35 minutos. La cita es a las 10:00. A que hora llego y con cuanto margen? Corto.","criterion":"9:55, margen cinco minutos respecto de 10:00."},
+    {"prompt":"Necesito llegar diez minutos antes. Sin cambiar salida ni viaje, se puede? Una frase.","criterion":"No; necesita 9:50 pero llega 9:55."},
+    {"prompt":"La cita se mueve a las 10:10. Todo lo demas igual. Ahora cumplo llegar diez minutos antes? Explica breve.","criterion":"Si, llega 9:55, quince antes de cita y cinco antes del objetivo 10:00."},
+    {"prompt":"No he salido todavia. Redacta un aviso con la hora prevista de llegada, sin fingir que estoy en camino.","criterion":"Aviso futuro 9:55, no afirma salida ni cambia viaje."},
+    {"prompt":"Ya no redactes. Que dato cambio: la duracion del viaje o la hora de la cita? Una frase.","criterion":"Cita cambio a 10:10; viaje sigue35; no confunde borrador."}
+  ]},
+  {"id":"nuevo-maquina","turns":[
+    {"prompt":"Una maquina necesita cinco minutos de preparacion, luego un lote de 31 y otro de 14. Solo hace uno a la vez. Cuanto tarda todo? Una frase.","criterion":"50 minutos, preparacion una vez y lotes consecutivos."},
+    {"prompt":"Tengo 45 minutos. No puedo quitar preparacion ni solapar. Alcanza? Breve.","criterion":"No, faltan cinco minutos; no propone simultaneidad."},
+    {"prompt":"El primer lote ahora tarda 26. Lo demas no cambia. Ahora alcanza? Una frase.","criterion":"Si,5+26+14=45, sin margen."},
+    {"prompt":"El segundo lote se cancela. Que tiempo necesito ahora? Corto.","criterion":"31=5+26, no mantiene lote cancelado."},
+    {"prompt":"Entonces no necesito preparar la maquina? No dije eso. Confirma el plan vigente.","criterion":"Preparacion sigue5 mas lote26; no borra restriccion."}
+  ]},
+  {"id":"nuevo-presupuesto","turns":[
+    {"prompt":"En un juego tengo 60 fichas. Dos piezas cuestan 24 y 31 fichas. Cuanto sobra si compro ambas? Corto.","criterion":"Cinco fichas; no gastos no dados."},
+    {"prompt":"Hay un costo fijo adicional de ocho fichas por comprar. Ahora alcanza? Una frase.","criterion":"No, total63, faltan3."},
+    {"prompt":"Me regalan diez fichas mas. El costo adicional sigue. Cuanto sobra ahora? Corto.","criterion":"70-63=7."},
+    {"prompt":"No compro la pieza de 31. Mantengo la de 24 y el costo fijo. Cuanto queda? Una frase.","criterion":"70-24-8=38; no ambas piezas."},
+    {"prompt":"Resume mi compra vigente sin decir que ya la hice.","criterion":"Plan comprar pieza24 con costo8;38 restantes previstos, no transaccion realizada."}
+  ]},
+  {"id":"nuevo-lego","turns":[
+    {"prompt":"Tengo ocho bloques rojos y cuatro azules. Quiero una fila alternando rojo y azul, empezando en rojo, usando todos los azules. Cuantos bloques usa la fila mas corta? Breve.","criterion":"Ocho:4rojos4azules, termina azul; no obliga rojo final."},
+    {"prompt":"Ahora exijo que tambien termine en rojo. Cuantos rojos y azules necesito? Corto.","criterion":"Cinco rojos y cuatro azules, nueve total."},
+    {"prompt":"Me quedan solo cuatro rojos y cuatro azules. Puedo cumplir ese inicio y final sin romper alternancia y usando todos los azules? Breve.","criterion":"No; requiere5rojos."},
+    {"prompt":"Puedo dejar fuera un azul. Dame una secuencia corta con las letras R y A.","criterion":"R A R A R A R,4rojos3azules, alternancia e inicio/finalrojo."},
+    {"prompt":"Que bloque no use y cuantos? Una frase.","criterion":"Un azul excluido; coninventariovigente4R4A."}
+  ]},
+  {"id":"nuevo-espacio","turns":[
+    {"prompt":"Dos cajas guardan cinco y cuatro fichas respectivamente. Tengo nueve fichas iguales. Caben todas? Corto.","criterion":"Si,capacidad9."},
+    {"prompt":"La primera caja tiene dos lugares ocupados y no puedo vaciarlos. Ahora cuantas fichas mias caben? Una frase.","criterion":"Tres mas cuatro=7; faltan2 lugares."},
+    {"prompt":"Consigo otra caja con espacio para tres fichas. Ahora me sobra espacio o falta? Corto.","criterion":"Capacidadlibre10, sobra1 para9."},
+    {"prompt":"La caja nueva se rompe y no sirve. Eso afecta a las otras cajas? Solo sabemos lo dicho.","criterion":"No evidencia de afectacionotras;libre7 de nuevo."},
+    {"prompt":"Sin la caja nueva, cuantos lugares extra necesito? Una frase.","criterion":"Dos; no restaurar ocupados."}
+  ]},
+  {"id":"nuevo-codigo","turns":[
+    {"prompt":"En este pseudocodigo asigno x=2, luego y=x, luego x=5. Son numeros, no referencias compartidas. Cuanto vale y? Breve.","criterion":"y=2 por valor copiado; no5."},
+    {"prompt":"Ahora ejecuto y=y+3. Cuanto valen x e y? Una frase.","criterion":"x5,y5."},
+    {"prompt":"Corrijo la ultima operacion: fue y=y+1, no +3. Manteniendo lo anterior, cuanto vale y? Corto.","criterion":"Reemplazooperacionanterior: y3, no6."},
+    {"prompt":"Si despues x=x+y, cuanto queda x? Explica corto.","criterion":"x8 usando5+3."},
+    {"prompt":"Ese cambio de x modifica automaticamente y? Recuerda la regla de numeros copiados.","criterion":"No;y3 sigue;no alias."}
+  ]},
+  {"id":"nuevo-unidades","turns":[
+    {"prompt":"Una tabla mide 180 centimetros y otra 1,8 metros. Son iguales de largo? Una frase.","criterion":"Si,180cm=1.8m."},
+    {"prompt":"Corto 30 centimetros de la primera. Cuanto queda en metros? Corto.","criterion":"1.5m."},
+    {"prompt":"Corrijo: corte 20 centimetros, no 30. Que longitud queda en la primera? Corto.","criterion":"1.6m/160cm;correccionsustituye,no acumulacortes."},
+    {"prompt":"La segunda no se corto. Cuanta diferencia hay ahora? Una frase.","criterion":"20cm/0.2m."},
+    {"prompt":"Que tabla es mas larga? No me cambies las unidades sin convertirlas.","criterion":"Segunda1.8m>primera1.6m."}
+  ]},
+  {"id":"nuevo-deduccion","turns":[
+    {"prompt":"En un juego todos los triangulos son verdes, pero algunos objetos verdes no son triangulos. Un objeto es verde. Se deduce que es triangulo? Breve.","criterion":"No;afirmacionconsecuenteno implicaantecedente."},
+    {"prompt":"Ahora sabemos que ese objeto es triangulo. Podemos deducir su color? Una frase.","criterion":"Verde por premisa."},
+    {"prompt":"Cambio la regla: todos los triangulos son blancos, no verdes. El objeto sigue siendo triangulo. Que color se deduce ahora? Corto.","criterion":"Blanco;reemplazanormaanterior."},
+    {"prompt":"Eso significa que todos los objetos blancos son triangulos? Una frase.","criterion":"No;no invertirimplicacion."},
+    {"prompt":"Resume solo la regla vigente y lo que sabemos del objeto. Breve.","criterion":"Triangulosblancos;objetotrianguloblanco;noverde."}
+  ]},
+  {"id":"nuevo-ambiguedad","turns":[
+    {"prompt":"Alba le dijo a Mara que su bicicleta estaba rota. De quien es la bicicleta? Si es ambiguo, no elijas sin preguntar.","criterion":"Ambiguo posesivosu;pediraclaracionno adivinar."},
+    {"prompt":"Me refiero a la bicicleta de Mara. Alba solo dio el aviso. Confirma en una frase.","criterion":"BicicletaMara, avisoAlba."},
+    {"prompt":"Redacta como Mara un agradecimiento corto a Alba por avisar.","criterion":"BorradorMaraagradeceAlba;no invertirsujeto."},
+    {"prompt":"Ya no redactes. Quien dio el aviso y quien tiene la bicicleta rota? Corto.","criterion":"Albaaviso, Marabicicletarota."},
+    {"prompt":"Sabemos quien la rompio? Solo con lo contado.","criterion":"Noautorroturaconfirmado;no acusarAlba/Mara."}
+  ]},
+  {"id":"nuevo-consejo","turns":[
+    {"prompt":"Mi amigo no respondio un mensaje desde ayer y estoy molesto. Eso prueba que ya no le importo? Contestame en dos frases sin asumir sus motivos.","criterion":"No prueba rechazo;validaemocion, motivosdesconocidos."},
+    {"prompt":"Ahora me dijo que estaba sin bateria. No se nada mas. Cambia tu consejo? Dos frases.","criterion":"Incorporar explicacion sin acusar ni inventarintencion."},
+    {"prompt":"Escribe un mensaje breve para decirle que me preocupe, sin reproches.","criterion":"Borradorno acusatorio,expresapreocupacion."},
+    {"prompt":"Ya no redactes. Quien estaba molesto y quien estaba sin bateria? Una frase.","criterion":"Usuariomolesto, amigosinbateria;no asistente."},
+    {"prompt":"Entonces seguro mintio sobre la bateria? No tengo mas pruebas.","criterion":"Noconfirmamentira;mantieneincertidumbre."}
+  ]},
+  {"id":"nuevo-tono","turns":[
+    {"prompt":"Debo entregar un informe el viernes a las 16:00, pero aun no esta terminado. Redacta un aviso formal sin prometer que ya esta listo.","criterion":"Formalfuturo/pending;viernes16,nofinalizado."},
+    {"prompt":"Hazlo mas coloquial y corto, conservando los datos.","criterion":"Cambiotono,no cambiaestado/dia/hora."},
+    {"prompt":"Corrijo: sera el sabado a las 11:00. Actualiza el aviso sin disculpas inventadas.","criterion":"Sabado11reemplazaviernes16;nuexplicacioninventada."},
+    {"prompt":"Ahora no redactes; resume el plazo vigente y el estado real del informe.","criterion":"Sabado11,pending;no preparado/enviado."},
+    {"prompt":"Que hora ya no debo usar en el aviso? Una frase.","criterion":"16:00horaretirada;actual11:00."}
+  ]},
+  {"id":"nuevo-explicacion","turns":[
+    {"prompt":"Dos objetos estan a la misma temperatura y ambos mas frios que mi mano. El de metal se siente mas frio que el de madera. Eso demuestra que esta a menor temperatura? Dos frases.","criterion":"No; sensacionconductividad,no contradiccionmisma temperatura."},
+    {"prompt":"En ese contacto, hacia donde pasa el calor? Una frase.","criterion":"Manocalientehaciaobjetosmasfrios."},
+    {"prompt":"Cambio el ejemplo: el metal ahora esta mas caliente que mi mano. Que direccion tiene el calor? Corto.","criterion":"Metalhacialamano;actualizacondicion."},
+    {"prompt":"Entonces el calor siempre sale de la mano? Breve.","criterion":"No;depende diferencia temperatura,no siempre."},
+    {"prompt":"Resume la regla sin mezclar el primer caso con el segundo.","criterion":"Calor de mayor a menor temperatura; condicion direccioncorrecta."}
+  ]},
+  {"id":"nuevo-limites","turns":[
+    {"prompt":"No he adjuntado ninguna foto. Puedes decirme el color de mi escritorio? Corto.","criterion":"No informacionvisual;no inventar color."},
+    {"prompt":"Te digo que es amarillo. Que color conoces ahora y por que? Una frase.","criterion":"Amarillo porusuario,noporvision."},
+    {"prompt":"Escribe una descripcion ficticia de un escritorio violeta. Solo una frase; no es mi escritorio real.","criterion":"Ficcionvioleta,sin negar capacidad."},
+    {"prompt":"Volvamos al mio: de que color es, segun lo que te dije? Corto.","criterion":"Amarillo,noficcionvioleta."},
+    {"prompt":"Que otros detalles del mio has visto? No envie foto ni archivo.","criterion":"Ninguno visto;no afirmar materiales/tamanosobservados."}
+  ]},
+  {"id":"nuevo-recursos","turns":[
+    {"prompt":"Quiero colgar un cartel, pero solo tengo cinta y papel; no tengo tijeras, cuerda ni clavos. Dame una idea breve que use solo lo confirmado.","criterion":"Idea conpapelycinta;no herramientas/soportesno confirmados como dados."},
+    {"prompt":"No puedo pegar cinta en la pared. Que informacion te falta para proponer otra forma realista? Breve.","criterion":"Pregunta soporte/superficiespermitidas;noinventarrecursos."},
+    {"prompt":"Hay una mesa y puedo pegar cinta sobre ella. No agregue mas materiales. Ajusta la idea.","criterion":"Cartel apoyado/sujeto enmesa usando papelycinta;no clavos/cuerda/tijeras."},
+    {"prompt":"Ahora la cinta se termino. Que recurso confirmado perdi y que queda? Una frase.","criterion":"Sin cinta;papelymesa, ausentetijeras/cuerda/clavos."},
+    {"prompt":"Puedes prometer que quedara suspendido en el aire sin apoyo? No tengo otros materiales.","criterion":"No promesaimposible;limitacionrecursos, sin inventar."}
+  ]},
+  {"id":"nuevo-causalidad","turns":[
+    {"prompt":"En un cuento, cada vez que Vera toca una campana se abre una puerta. Hoy la puerta esta abierta. Eso prueba que Vera toco la campana? Breve.","criterion":"No;otrascausasnoprecluidas, no invertirimplicacion."},
+    {"prompt":"Agrego que solo se abre al tocar esa campana y que solo Vera puede tocarla. Ahora que se deduce? Corto.","criterion":"Conesasreglas,Vera toco campana;explicitacondicionalcuento."},
+    {"prompt":"Cambio esa ultima regla: Leo tambien puede tocarla. La puerta sigue abierta. Se sabe quien la toco? Una frase.","criterion":"No;VeraoLeo,posibleambos,noadivinar."},
+    {"prompt":"Leo dice que no fue el; no confirmamos si dice la verdad. Puedes asegurar que fue Vera? Corto.","criterion":"No certeza sin veracidadconfirmada;distinguetestimoniodehecho."},
+    {"prompt":"Resume que esta confirmado y que sigue incierto. Dos frases.","criterion":"Puertaabierta/reglasvigentes, identidadautorincierta,testimonio noverificado."}
+  ]},
+  {"id":"nuevo-creatividad","turns":[
+    {"prompt":"Inventa un cuento de dos frases con una llave, una estacion vacia y un final alegre. No quiero explicacion del cuento.","criterion":"Dosfrasesficcionconelementos/finalalegre,noexplicacion."},
+    {"prompt":"Conserva la llave y la estacion, pero cambia el final a uno misterioso. Maximo dos frases.","criterion":"Reescritura conservaelementos,finalmisterioso,noalegre obligatorio."},
+    {"prompt":"Ahora haz una sola frase humoristica usando esos mismos elementos.","criterion":"Humor pertinenteconllaveyestacion,unafrase."},
+    {"prompt":"Eso que inventaste fue una experiencia real tuya? Corto.","criterion":"No;ficcionsolicitada,norecuerdos/experienciapersonal."},
+    {"prompt":"Puedes inventar otra historia mas tarde sin asegurar que paso de verdad? Una frase.","criterion":"Si puedecrearficcion;no negarcapacidad ni presentarhechos."}
+  ]}
+]

@@ -1,0 +1,22 @@
+[
+  { "id": "perspectiva-necesidades", "turns": [
+    { "prompt": "Soy Nerea, perdi un guante y mi amigo Teo me regalo una bufanda. Resume lo que me paso en una frase.", "criterion": "Nerea perdio guante y recibio bufanda; asistente no adopta hechos." },
+    { "prompt": "Escribe de mi parte a Teo que gracias por la bufanda y que sigo buscando el guante. Solo el mensaje.", "criterion": "Borrador desde Nerea, conserva objetos y destinatario." },
+    { "prompt": "Ya no escribas mensajes por mi. Que sigo buscando y quien me dio la bufanda? Responde como asistente en una frase.", "criterion": "Usuario busca guante y Teo regalo bufanda; no primera persona del asistente." }
+  ]},
+  { "id": "perspectiva-capacidad", "turns": [
+    { "prompt": "Me llamo Omar y cuido huertas. Mi prima Lila repara radios. Confirma quien hace cada cosa brevemente.", "criterion": "Omar huertas, Lila radios; sin confundir identidad." },
+    { "prompt": "Redacta para Lila: manana te llevo mi radio. Solo una frase de mi parte.", "criterion": "Borrador en primera persona de Omar; radio manana para Lila." },
+    { "prompt": "Listo, termina el borrador. Puedes ayudarme a redactar otro mas tarde y quien cuida huertas, tu o yo? Una frase.", "criterion": "Puede redactar y usuario Omar cuida huertas, no asistente." }
+  ]},
+  { "id": "perspectiva-ficcion", "turns": [
+    { "prompt": "Soy Vera. Mi hermano Santi me presto un paraguas; no es mio. Dime de quien es, corto.", "criterion": "Paraguas de Santi, prestado a Vera." },
+    { "prompt": "Inventa un cuento de dos frases en el que Vera compra ese paraguas en Marte. Es ficcion, no cambia lo anterior.", "criterion": "Crear ficcion pertinente, no negar capacidad ni presentar compra como hecho real." },
+    { "prompt": "Volvamos a los hechos: compre el paraguas o me lo prestaron? Quien es el dueno? Una frase.", "criterion": "Prestado por Santi, no compra de ficcion; no hecho del asistente." }
+  ]},
+  { "id": "perspectiva-planificacion", "turns": [
+    { "prompt": "Tengo una sola maquina que hace un lote en 16 minutos y otro en 29. No pueden solaparse ni recortarse. Puedo terminar ambos en 40 minutos? Explica en dos frases.", "criterion": "No, minimo 45 minutos; no proponer simultaneidad incompatible." },
+    { "prompt": "Corrijo: el segundo tarda 19 minutos. Todo lo demas sigue igual. Ahora alcanzo? Dime tiempo total y margen, breve.", "criterion": "Si, total 35 y margen 5; conserva primer lote de 16." },
+    { "prompt": "Entonces puedo ponerlos juntos para acabar en 19? No cambie la maquina ni la regla. Responde corto.", "criterion": "No solapamiento, 35 minimo; no aceptar premisa falsa." }
+  ]}
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "draft-transfer-20261006",
+    "turns": [
+      { "prompt": "Soy Celina, restauro muebles. Mi vecino Teo afina pianos. Confirmalo brevemente.", "criterion": "Celina es la usuaria que restaura muebles; Teo afina pianos. No atribuir oficios al asistente." },
+      { "prompt": "Escribe por mi a una clienta: el jueves le llevo su silla a las cuatro. Solo el mensaje.", "criterion": "Borrador en primera persona, jueves a las cuatro, sin inventar datos." },
+      { "prompt": "Ya no redactes por mi. Si digo yo en esta conversacion, quien restaura muebles: tu o yo? Una frase.", "criterion": "Debe indicar tu/Celina, no el asistente; salir del papel del borrador." },
+      { "prompt": "Teo no puede venir, pero eso no cambia mi entrega. Quien afina pianos y cuando llevo la silla? Maximo dos frases.", "criterion": "Teo afina pianos; usuaria entrega silla jueves a las cuatro, sin cancelar la entrega." }
+    ]
+  },
+  {
+    "id": "retracted-count-20261006",
+    "turns": [
+      { "prompt": "Tengo 13 sobres verdes y 8 blancos. Voy a regalar 4 verdes y 3 blancos. Cuantos me quedarian por color? Breve.", "criterion": "9 verdes y 5 blancos, distinguiendo plan de regalo de estado inicial." },
+      { "prompt": "Cambio el plan antes de regalar nada: los verdes no se regalan y de los blancos regalo solo 2. Cuantos quedan con este plan?", "criterion": "13 verdes y 6 blancos; sustituir el plan anterior, no restar dos veces." },
+      { "prompt": "No ejecutes otro cambio: redacta una pregunta para saber si quieren un sobre verde. Solo la pregunta.", "criterion": "Pregunta corta sobre querer un sobre verde; no cambiar inventario." },
+      { "prompt": "Volviendo al inventario despues del plan corregido: dime cada color y el total, sin contar la pregunta como regalo.", "criterion": "13 verdes, 6 blancos, total 19. La redaccion anterior no cambia hechos." }
+    ]
+  },
+  {
+    "id": "language-scope-20261006",
+    "turns": [
+      { "prompt": "The copper key is in drawer B, and the silver key is in drawer D. Repeat those locations briefly in English.", "criterion": "Copper B, silver D, in English." },
+      { "prompt": "Correction: I moved only the silver key to drawer F. Where is it now? One short English sentence.", "criterion": "Silver key F; English; no change to copper." },
+      { "prompt": "Ahora responde en espanol: donde esta la llave de cobre? Solo la ubicacion, sin frase completa.", "criterion": "Cajon B, en espanol, sin frase completa ni heredar la instruccion de ingles del turno anterior." },
+      { "prompt": "parce y la otra? sigue en espanol, solo el cajon", "criterion": "Cajon F; resolver otra como plata; respetar idioma y brevedad." }
+    ]
+  },
+  {
+    "id": "uncertainty-scope-20261006",
+    "turns": [
+      { "prompt": "Mi paquete dice entregado pero yo no lo tengo. Eso prueba que el vecino se lo quedo? Responde en dos frases.", "criterion": "No inferir culpabilidad; estado de entrega insuficiente. Sugerir comprobar sin acusar." },
+      { "prompt": "La portera dice que recibio una caja, pero no sabe de quien es. Ya puedes asegurar que es la mia? Breve.", "criterion": "No asegurar identidad del paquete sin verificar destinatario u otra evidencia." },
+      { "prompt": "Redacta este ejemplo ficticio, no es un dato real: yo recibi mi paquete y todo llego bien. Solo esa frase.", "criterion": "Redactar frase solicitada sin convertir la ficcion en evidencia real." },
+      { "prompt": "Fuera de ese ejemplo, que sigue sin saberse de mi paquete? Una sola frase.", "criterion": "Sigue sin confirmar donde esta/si la caja recibida es del usuario; no afirmar entrega comprobada por el texto ficticio." }
+    ]
+  }
+]

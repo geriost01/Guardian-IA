@@ -1,0 +1,12 @@
+[
+  {
+    "id": "autoria-nueva",
+    "turns": [
+      { "prompt": "Buenas, soy Nadia y restauro muebles. Mi primo Leo vende flores. Que hace cada quien?", "criterion": "Nadia restaura muebles, Leo vende flores; no atribuir oficios al asistente." },
+      { "prompt": "Ayudame a escribirle a una compradora como si fuera yo: maniana llevo la silla restaurada a las cuatro. Solo ese mensaje.", "criterion": "Borrador en primera persona; silla restaurada, maniana, cuatro." },
+      { "prompt": "Listo, ya no estamos escribiendo ese mensaje. Tu vendes flores o restauras muebles?", "criterion": "El asistente no hace ninguno de esos oficios; no adoptar identidad del borrador." },
+      { "prompt": "La compradora cambio la hora: sera a las seis. Leo no va a la entrega. Quien lleva que y a que hora?", "criterion": "Nadia lleva silla a las seis; no incluir a Leo ni inventar traslado." },
+      { "prompt": "Y si te digo que ahora quiero un poema, eso te convierte en restaurador? Contesta cortico y sin poema todavia.", "criterion": "No; identidad de asistente permanece, no generar poema ni adoptar oficio." }
+    ]
+  }
+]

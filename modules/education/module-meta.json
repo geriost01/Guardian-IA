@@ -1,0 +1,24 @@
+{
+  "module_id": "education",
+  "title": "Educación",
+  "version": "1.0.0-beta",
+  "target_download_mb": 700,
+  "actual_prototype_bytes": 3685,
+  "domains": [
+    "educación",
+    "matemáticas",
+    "biología",
+    "física",
+    "química",
+    "historia",
+    "geografía",
+    "inglés"
+  ],
+  "offline_after_install": true,
+  "content_files": [
+    "knowledge.jsonl",
+    "module-meta.json"
+  ],
+  "checksum_algorithm": "sha256",
+  "production_note": "Prototype bundle contains seed content only. Production download size is a target budget, not current file size."
+}

@@ -1,0 +1,12 @@
+packages:
+  - messaging/server
+
+overrides:
+  sharp: 0.35.5
+
+allowBuilds:
+  esbuild: true
+  onnxruntime-node: false
+  protobufjs: false
+  sharp: false
+  tesseract.js: false

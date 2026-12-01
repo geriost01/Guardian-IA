@@ -1,0 +1,29 @@
+{
+  "source": "OpenAssistant/oasst2",
+  "revision": "179dd21fc55192153d94adb0e0ce8f69e222bf75",
+  "reviewer": "assistant",
+  "date": "2026-09-15",
+  "scope": "Four development-partition examples at fixed positions among multi-turn candidates. Not a random or representative quality estimate. No final-test content inspected.",
+  "decisions": [
+    {
+      "id": "oasst2:007ade53-567c-4ca9-b15e-cbb5f6355c8f",
+      "decision": "reject",
+      "reason": "Calls a frying pan essential, then offers an oven alternative. Internal contradiction and excessive decorative content make this unsuitable as a coherence demonstration."
+    },
+    {
+      "id": "oasst2:2e6b5e22-2fac-402a-8671-7957e6e9f6a3",
+      "decision": "reject",
+      "reason": "Presents sorting with a random comparator as an alternative random shuffle without warning about its bias and comparator inconsistency. Do not train the entire conversation as an approved programming answer."
+    },
+    {
+      "id": "oasst2:69a67691-ade7-4acf-b0a4-530f7b788adf",
+      "decision": "reject",
+      "reason": "Formula subtracts discount directly and refers to a quantity column that is not included, while later examples treat discount as a percentage. Procedure and example are inconsistent."
+    },
+    {
+      "id": "oasst2:96999db1-a337-4d0f-824d-7a2d4078bfb9",
+      "decision": "needs-review",
+      "reason": "Answers the follow-up and distinguishes Portuguese in Brazil, but this limited inspection is not full corpus approval or a license/privacy audit."
+    }
+  ]
+}

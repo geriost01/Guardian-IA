@@ -1,0 +1,2899 @@
+{
+  "version": "74.0.0",
+  "title": "GUARDIÁN Base Consolidada",
+  "offline": true,
+  "description": "Contenido antes distribuido en módulos fusionados para mantener un núcleo universal sin descargas repetidas.",
+  "source_modules": [
+    "colombia_jobs",
+    "colombia_legal",
+    "colombia_maps",
+    "food_agri",
+    "fun",
+    "home_build",
+    "law",
+    "offline_comms"
+  ],
+  "entries": [
+    {
+      "id": "base-consolidated-colombia_jobs-co-interview-star",
+      "domain": "colombia_jobs",
+      "topics": [
+        "entrevista",
+        "trabajo"
+      ],
+      "aliases": [
+        "entrevista laboral"
+      ],
+      "risk": "low",
+      "answer": "Para entrevistas, prepara respuestas con situación, tarea, acción y resultado. Lleva ejemplos de responsabilidad, aprendizaje, conflicto y logro.",
+      "steps": [
+        "Lee la oferta.",
+        "Prepara 3 historias reales.",
+        "Define aspiración salarial con rango si aplica.",
+        "Haz preguntas del cargo."
+      ],
+      "warnings": [
+        "No compartas claves, códigos o documentos innecesarios."
+      ],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "colombia_jobs",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-colombia_jobs-modv62-colombia-jobs-cv-ats-colombia",
+      "domain": "empleo Colombia",
+      "topics": [
+        "hoja de vida",
+        "ATS",
+        "CV"
+      ],
+      "aliases": [
+        "hacer hoja de vida",
+        "curriculum Colombia"
+      ],
+      "risk": "low",
+      "answer": "Una hoja de vida para Colombia debe ser clara, medible y compatible con filtros automáticos: perfil corto, logros con números, experiencia en orden reciente, educación, habilidades y datos de contacto verificables.",
+      "steps": [
+        "Abre con 3 líneas: cargo objetivo, años o proyectos, fortalezas.",
+        "Convierte tareas en logros: verbo + resultado + cifra.",
+        "Usa palabras del aviso de empleo sin mentir.",
+        "Deja una página si tienes poca experiencia y dos si tienes trayectoria.",
+        "Exporta en PDF con nombre profesional."
+      ],
+      "warnings": [
+        "No incluyas datos sensibles innecesarios como cédula visible, dirección exacta o referencias sin permiso."
+      ],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "colombia_jobs",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-colombia_jobs-modv62-colombia-jobs-star-interview",
+      "domain": "empleo Colombia",
+      "topics": [
+        "entrevista",
+        "STAR",
+        "selección"
+      ],
+      "aliases": [
+        "preparar entrevista",
+        "preguntas entrevista"
+      ],
+      "risk": "low",
+      "answer": "Para responder entrevistas usa STAR: situación, tarea, acción y resultado. Evita discursos largos; cuenta un caso concreto y termina con aprendizaje.",
+      "steps": [
+        "Elige 5 historias reales: conflicto, logro, error, liderazgo, presión.",
+        "Resume cada historia en 60 a 90 segundos.",
+        "Incluye una cifra o evidencia cuando puedas.",
+        "Cierra diciendo qué harías hoy mejor."
+      ],
+      "warnings": [
+        "No inventes experiencia laboral; es mejor explicar aprendizaje y evidencia personal."
+      ],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "colombia_jobs",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-colombia_jobs-modv62-colombia-jobs-job-scam-filter",
+      "domain": "empleo Colombia",
+      "topics": [
+        "estafa laboral",
+        "vacante falsa",
+        "seguridad"
+      ],
+      "aliases": [
+        "me piden plata por trabajo",
+        "oferta sospechosa"
+      ],
+      "risk": "medium",
+      "answer": "Una vacante que pide dinero, cursos obligatorios pagados, exámenes en enlaces raros o documentos sensibles antes de entrevista puede ser fraude. Verifica empresa, dominio del correo, NIT, dirección y reputación.",
+      "steps": [
+        "Busca la empresa por canales oficiales.",
+        "Desconfía de sueldos exagerados sin requisitos.",
+        "Nunca pagues por entrar a trabajar.",
+        "Entrega documentos solo en procesos confirmados."
+      ],
+      "warnings": [
+        "Si ya enviaste cédula, datos bancarios o claves, cambia credenciales y pide orientación en la entidad correspondiente."
+      ],
+      "when_to_escalate": [
+        "seguridad digital"
+      ],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "colombia_jobs",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-colombia_jobs-modv62-colombia-jobs-labor-evidence",
+      "domain": "empleo Colombia",
+      "topics": [
+        "evidencia laboral",
+        "pagos",
+        "contrato"
+      ],
+      "aliases": [
+        "no me pagaron",
+        "pruebas trabajo"
+      ],
+      "risk": "medium",
+      "answer": "Si hay conflicto laboral en Colombia, organiza evidencias: contrato o chats, turnos, pagos, tareas, testigos, correos, audios propios legales, desprendibles y fechas. La IA debe ayudarte a ordenar hechos, no reemplazar abogado.",
+      "steps": [
+        "Haz una línea de tiempo.",
+        "Separa hechos de opiniones.",
+        "Guarda copias fuera del celular principal.",
+        "Calcula valores con soporte.",
+        "Consulta canales oficiales o asesoría si hay despido, acoso o falta de pago."
+      ],
+      "warnings": [
+        "No amenaces ni publiques datos privados; primero documenta y busca ruta formal."
+      ],
+      "when_to_escalate": [
+        "derecho laboral"
+      ],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "colombia_jobs",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-colombia_jobs-modv62-colombia-jobs-portfolio-local",
+      "domain": "empleo Colombia",
+      "topics": [
+        "portafolio",
+        "primer empleo",
+        "freelance"
+      ],
+      "aliases": [
+        "sin experiencia",
+        "mostrar trabajos"
+      ],
+      "risk": "low",
+      "answer": "Si no tienes experiencia formal, arma portafolio con proyectos demostrables: antes/después, objetivo, herramientas, resultado y aprendizaje. Sirve para diseño, tecnología, ventas, oficios, cocina, mecánica y atención al cliente.",
+      "steps": [
+        "Elige 3 proyectos.",
+        "Toma fotos o capturas claras.",
+        "Describe problema, proceso y resultado.",
+        "Pide una recomendación corta.",
+        "Comparte enlace o PDF liviano."
+      ],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "colombia_jobs",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-colombia_jobs-modv62-colombia-jobs-daily-search-system",
+      "domain": "empleo Colombia",
+      "topics": [
+        "buscar trabajo",
+        "rutina",
+        "seguimiento"
+      ],
+      "aliases": [
+        "conseguir trabajo rápido",
+        "plan empleo"
+      ],
+      "risk": "low",
+      "answer": "Buscar empleo funciona mejor como sistema diario: pocas postulaciones bien hechas, seguimiento y mejora semanal, no enviar el mismo CV a todo.",
+      "steps": [
+        "Define 2 cargos objetivo.",
+        "Haz 5 postulaciones ajustadas al día.",
+        "Registra empresa, fecha, enlace y respuesta.",
+        "Practica entrevista 15 minutos.",
+        "Cada viernes revisa qué perfil recibió más respuesta."
+      ],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "colombia_jobs",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-colombia_jobs-modv62-colombia-jobs-references-colombia",
+      "domain": "empleo Colombia",
+      "topics": [
+        "referencias",
+        "recomendaciones"
+      ],
+      "aliases": [
+        "referencia laboral",
+        "jefe anterior"
+      ],
+      "risk": "low",
+      "answer": "Las referencias deben estar avisadas y preparadas. En Colombia conviene tener nombre, cargo, empresa, relación laboral, teléfono o correo y una frase sobre tus fortalezas.",
+      "steps": [
+        "Pide permiso antes de poner a alguien.",
+        "Comparte el cargo al que aplicas.",
+        "Usa referencias recientes y relevantes.",
+        "No inventes teléfonos ni cargos."
+      ],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "colombia_jobs",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-colombia_jobs-modv62-colombia-jobs-sena-skills",
+      "domain": "empleo Colombia",
+      "topics": [
+        "SENA",
+        "habilidades",
+        "certificados"
+      ],
+      "aliases": [
+        "cursos para empleo",
+        "mejorar perfil"
+      ],
+      "risk": "low",
+      "answer": "Para mejorar empleabilidad en Colombia, combina un curso corto con práctica visible. Certificado sin evidencia pesa menos que un proyecto, bitácora, muestra o resultado.",
+      "steps": [
+        "Escoge una habilidad con demanda local.",
+        "Estudia 30 a 60 minutos diarios.",
+        "Crea una muestra cada semana.",
+        "Agrega el resultado al CV y portafolio."
+      ],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "colombia_jobs",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-colombia_jobs-modv62-colombia-jobs-remote-work-basics",
+      "domain": "empleo Colombia",
+      "topics": [
+        "trabajo remoto",
+        "freelance",
+        "productividad"
+      ],
+      "aliases": [
+        "trabajar desde casa",
+        "remoto"
+      ],
+      "risk": "low",
+      "answer": "Para trabajo remoto necesitas confianza verificable: comunicación escrita clara, entregables pequeños, horarios acordados, registro de avances y respaldo de archivos.",
+      "steps": [
+        "Define disponibilidad en hora Colombia.",
+        "Confirma tareas por escrito.",
+        "Entrega avances parciales.",
+        "Guarda evidencia de pagos y acuerdos."
+      ],
+      "warnings": [
+        "Evita trabajos que pidan abrir cuentas, recibir dinero de terceros o prestar identidad."
+      ],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "colombia_jobs",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-colombia_jobs-modv63-colombia-jobs-informal-to-formal",
+      "domain": "empleo Colombia",
+      "topics": [
+        "experiencia informal",
+        "oficios",
+        "CV"
+      ],
+      "aliases": [
+        "trabajé informal",
+        "sin contrato"
+      ],
+      "risk": "low",
+      "answer": "La experiencia informal también cuenta si se expresa como evidencia: clientes atendidos, horarios, responsabilidades, resultados y referencias.",
+      "steps": [
+        "Nombra el oficio.",
+        "Describe responsabilidades reales.",
+        "Incluye volumen o frecuencia.",
+        "Agrega referencia autorizada.",
+        "No exageres cargo ni empresa."
+      ],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "colombia_jobs",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-colombia_jobs-modv63-colombia-jobs-salary-negotiation",
+      "domain": "empleo Colombia",
+      "topics": [
+        "salario",
+        "negociación",
+        "oferta"
+      ],
+      "aliases": [
+        "cuánto pedir",
+        "negociar sueldo"
+      ],
+      "risk": "low",
+      "answer": "Para negociar salario, llega con rango, mínimo aceptable, valor que aportas y beneficios no salariales que también importan.",
+      "steps": [
+        "Investiga rango del cargo.",
+        "Calcula gastos y mínimo.",
+        "Explica logros relevantes.",
+        "Pregunta por prestaciones, horario y crecimiento."
+      ],
+      "warnings": [
+        "No renuncies a derechos mínimos por presión."
+      ],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "colombia_jobs",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-colombia_jobs-modv63-colombia-jobs-apprentice-practice",
+      "domain": "empleo Colombia",
+      "topics": [
+        "prácticas",
+        "aprendiz",
+        "primer empleo"
+      ],
+      "aliases": [
+        "práctica laboral",
+        "contrato aprendizaje"
+      ],
+      "risk": "medium",
+      "answer": "En prácticas o aprendizaje, aclara funciones, horario, apoyo económico, supervisor, entregables y certificado final.",
+      "steps": [
+        "Pide funciones por escrito.",
+        "Define quién evalúa.",
+        "Guarda evidencias de tareas.",
+        "Solicita retroalimentación mensual."
+      ],
+      "warnings": [
+        "Si te asignan labores peligrosas o ajenas sin orientación, busca apoyo institucional."
+      ],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "colombia_jobs",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-colombia_legal-co-rent-evidence",
+      "domain": "colombia_legal",
+      "topics": [
+        "arrendamiento",
+        "arriendo",
+        "evidencia"
+      ],
+      "aliases": [
+        "me quieren sacar",
+        "inquilino"
+      ],
+      "risk": "medium",
+      "answer": "En un conflicto de arriendo en Colombia, primero separa hechos comprobables, contrato, recibos, chats, comunicaciones y estado del inmueble. No firmes entrega o acuerdos si no entiendes efectos.",
+      "steps": [
+        "Haz cronología.",
+        "Guarda contrato y pagos.",
+        "Pide comunicaciones por escrito.",
+        "Pregunta si existe orden formal.",
+        "Busca consultorio jurídico, personería o abogado si hay presión."
+      ],
+      "warnings": [
+        "No uses fuerza ni cambies cerraduras por tu cuenta."
+      ],
+      "when_to_escalate": [
+        "amenazas",
+        "menores afectados",
+        "cambio de cerraduras",
+        "desalojo de hecho"
+      ],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "colombia_legal",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-colombia_legal-co-labor-evidence",
+      "domain": "colombia_legal",
+      "topics": [
+        "laboral",
+        "trabajo",
+        "evidencia"
+      ],
+      "aliases": [
+        "me deben sueldo",
+        "despido"
+      ],
+      "risk": "medium",
+      "answer": "Para un problema laboral, reúne contrato si existe, chats, desprendibles, horarios, pagos, testigos, funciones reales y fechas. Distingue lo que ocurrió de lo que sospechas.",
+      "steps": [
+        "Escribe línea de tiempo.",
+        "Calcula valores con supuestos claros.",
+        "Guarda pruebas.",
+        "Consulta orientación local antes de firmar acuerdos."
+      ],
+      "warnings": [
+        "No inventes pruebas ni alteres documentos."
+      ],
+      "when_to_escalate": [
+        "despido reciente",
+        "accidente laboral",
+        "acoso",
+        "no pago prolongado"
+      ],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "colombia_legal",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-colombia_legal-co-family-safety",
+      "domain": "colombia_legal",
+      "topics": [
+        "familia",
+        "violencia",
+        "comisaría"
+      ],
+      "aliases": [
+        "violencia intrafamiliar",
+        "amenazas"
+      ],
+      "risk": "high",
+      "answer": "Si hay violencia, amenazas o control, la prioridad es seguridad: salir del riesgo si es posible, avisar a alguien confiable y buscar autoridad o ruta local disponible.",
+      "steps": [
+        "Identifica lugar seguro.",
+        "Guarda evidencias sin exponerte.",
+        "Contacta apoyo cercano.",
+        "Busca comisaría, línea local o autoridad cuando sea posible."
+      ],
+      "warnings": [
+        "No confrontes si aumenta el riesgo."
+      ],
+      "when_to_escalate": [
+        "amenazas",
+        "armas",
+        "lesiones",
+        "menores en riesgo"
+      ],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "colombia_legal",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-colombia_legal-co-consumer-warranty-v45",
+      "domain": "colombia_legal",
+      "topics": [
+        "consumidor",
+        "garantia",
+        "compra"
+      ],
+      "aliases": [
+        "producto defectuoso",
+        "me salio malo"
+      ],
+      "risk": "medium",
+      "answer": "En una reclamación de consumidor en Colombia, organiza factura o prueba de compra, fecha, defecto, fotos/videos, comunicaciones y solicitud concreta: reparación, cambio, devolución u otra solución según el caso.",
+      "steps": [
+        "Reúne prueba de compra.",
+        "Describe falla con fecha.",
+        "Pide respuesta por escrito.",
+        "Guarda radicado y evidencia."
+      ],
+      "warnings": [
+        "No manipules el producto si eso puede empeorar el daño o invalidar evidencia."
+      ],
+      "when_to_escalate": [
+        "producto peligroso",
+        "alimento o medicamento en mal estado",
+        "negativa reiterada"
+      ],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "colombia_legal",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-colombia_legal-co-tutela-order-v45",
+      "domain": "colombia_legal",
+      "topics": [
+        "tutela",
+        "derechos fundamentales"
+      ],
+      "aliases": [
+        "accion de tutela",
+        "me vulneraron derechos"
+      ],
+      "risk": "high",
+      "answer": "Para preparar una tutela de forma general, ordena hechos, derecho afectado, entidad o persona accionada, pruebas, solicitud urgente y datos de contacto. GUARDIÁN no reemplaza asesoría legal.",
+      "steps": [
+        "Haz cronología corta.",
+        "Identifica derecho fundamental posiblemente afectado.",
+        "Lista pruebas.",
+        "Redacta pretensiones concretas.",
+        "Incluye urgencia si existe."
+      ],
+      "warnings": [
+        "No inventes hechos ni documentos."
+      ],
+      "when_to_escalate": [
+        "salud en riesgo",
+        "menor afectado",
+        "amenaza grave",
+        "vencimiento inmediato"
+      ],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "colombia_legal",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-colombia_legal-co-v52-eps",
+      "domain": "colombia_legal",
+      "topics": [
+        "EPS",
+        "tutela",
+        "derecho de petición"
+      ],
+      "aliases": [
+        "EPS",
+        "tutela",
+        "derecho de petición"
+      ],
+      "risk": "low",
+      "answer": "Para EPS en Colombia: pedir radicado, guardar orden médica, historia clínica, negativas, fechas y solicitar respuesta escrita. Si hay riesgo de derecho fundamental, evaluar tutela con apoyo.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "colombia_legal",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-colombia_legal-co-v52-rent",
+      "domain": "colombia_legal",
+      "topics": [
+        "arriendo",
+        "contrato"
+      ],
+      "aliases": [
+        "arriendo",
+        "contrato"
+      ],
+      "risk": "low",
+      "answer": "En arriendo: revisar contrato, pagos, preavisos, inventario, comunicaciones y orden formal. No firmar entregas o acuerdos bajo presión sin entender consecuencias.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "colombia_legal",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-colombia_legal-modv62-colombia-legal-contract-redflags",
+      "domain": "legal Colombia",
+      "topics": [
+        "contratos",
+        "alertas",
+        "firma"
+      ],
+      "aliases": [
+        "contrato sospechoso",
+        "antes de firmar"
+      ],
+      "risk": "medium",
+      "answer": "Antes de firmar contrato en Colombia, revisa partes, objeto, precio, plazo, obligaciones, multas, terminación, jurisdicción, tratamiento de datos y anexos. Lo que no entiendas se pregunta por escrito.",
+      "steps": [
+        "Lee completo.",
+        "Subraya pagos y sanciones.",
+        "Verifica identidad de la otra parte.",
+        "Pide copia firmada.",
+        "Guarda conversaciones relevantes."
+      ],
+      "warnings": [
+        "No firmes en blanco ni bajo presión; para montos altos consulta abogado."
+      ],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "colombia_legal",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-colombia_legal-modv62-colombia-legal-arriendo-inventory",
+      "domain": "legal Colombia",
+      "topics": [
+        "arriendo",
+        "inventario",
+        "vivienda"
+      ],
+      "aliases": [
+        "arrendar apartamento",
+        "entrega inmueble"
+      ],
+      "risk": "medium",
+      "answer": "En arriendo, el inventario con fotos, estado de servicios, llaves, humedad y daños evita peleas al entregar. Hazlo al entrar y al salir.",
+      "steps": [
+        "Toma fotos con fecha.",
+        "Lista daños previos.",
+        "Registra medidores.",
+        "Firma inventario.",
+        "Guarda recibos y comunicaciones."
+      ],
+      "warnings": [
+        "Conflictos graves, desalojos o cobros altos ameritan asesoría."
+      ],
+      "when_to_escalate": [
+        "hogar"
+      ],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "colombia_legal",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-colombia_legal-modv62-colombia-legal-consumer-warranty",
+      "domain": "legal Colombia",
+      "topics": [
+        "garantía",
+        "consumidor",
+        "compra"
+      ],
+      "aliases": [
+        "garantía Colombia",
+        "producto dañado"
+      ],
+      "risk": "medium",
+      "answer": "Para garantía, describe falla, fecha de compra, uso normal, factura o prueba y solicitud concreta: reparación, cambio o devolución si aplica. Mantén trato escrito y radicado.",
+      "steps": [
+        "No manipules el producto si eso empeora prueba.",
+        "Toma fotos o video de la falla.",
+        "Radica solicitud.",
+        "Guarda respuesta."
+      ],
+      "warnings": [
+        "Si hay riesgo eléctrico, químico o de seguridad, deja de usarlo."
+      ],
+      "when_to_escalate": [
+        "trámites Colombia"
+      ],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "colombia_legal",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-colombia_legal-modv62-colombia-legal-authority-interaction",
+      "domain": "legal Colombia",
+      "topics": [
+        "autoridad",
+        "policía",
+        "derechos"
+      ],
+      "aliases": [
+        "retén",
+        "policía"
+      ],
+      "risk": "medium",
+      "answer": "Ante autoridad, conserva calma, pide identificación si procede, pregunta motivo del procedimiento y evita resistencia. Registra datos y testigos si sientes abuso.",
+      "steps": [
+        "Habla claro y sin insultos.",
+        "No entregues claves privadas.",
+        "Anota hora, lugar y placa o identificación.",
+        "Busca asesoría si hubo lesión, retención o decomiso."
+      ],
+      "warnings": [
+        "Si hay riesgo físico inmediato, prioriza seguridad sobre discusión legal."
+      ],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "colombia_legal",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-colombia_legal-modv63-colombia-legal-debt-collectors",
+      "domain": "legal Colombia",
+      "topics": [
+        "cobranza",
+        "deudas",
+        "acoso"
+      ],
+      "aliases": [
+        "me llaman cobrando",
+        "cobrador"
+      ],
+      "risk": "medium",
+      "answer": "En cobranza, pide identificación de la obligación, saldo, acreedor y canal formal. Registra llamadas abusivas y evita acuerdos verbales confusos.",
+      "steps": [
+        "Solicita estado de cuenta.",
+        "No compartas claves.",
+        "Propón pago realista por escrito.",
+        "Guarda comprobantes."
+      ],
+      "warnings": [
+        "Amenazas, exposición pública o llamadas a terceros pueden requerir queja o asesoría."
+      ],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "colombia_legal",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-colombia_legal-modv63-colombia-legal-family-violence-route",
+      "domain": "legal Colombia",
+      "topics": [
+        "violencia intrafamiliar",
+        "protección",
+        "ruta"
+      ],
+      "aliases": [
+        "maltrato en casa",
+        "violencia pareja"
+      ],
+      "risk": "high",
+      "answer": "Ante violencia intrafamiliar, la prioridad es seguridad: salir si hay riesgo, contactar red de apoyo y activar rutas de atención cuando sea posible.",
+      "steps": [
+        "Identifica lugar seguro.",
+        "Guarda documentos esenciales.",
+        "Acuerda palabra clave con alguien.",
+        "Busca atención médica/legal si hubo agresión."
+      ],
+      "warnings": [
+        "Riesgo de lesión, amenaza con arma o menores en peligro requiere emergencia inmediata."
+      ],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "colombia_legal",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-colombia_maps-co-map-offline-prep",
+      "domain": "colombia_maps",
+      "topics": [
+        "mapa offline",
+        "rutas"
+      ],
+      "aliases": [
+        "sin internet mapa"
+      ],
+      "risk": "low",
+      "answer": "Un mapa offline útil para Colombia debe guardar zona de casa, trabajo, familiares, hospitales, estaciones, agua, rutas alternas y puntos de encuentro.",
+      "steps": [
+        "Descarga la zona antes de viajar.",
+        "Marca puntos críticos.",
+        "Guarda direcciones en texto.",
+        "Define ruta A y ruta B."
+      ],
+      "warnings": [
+        "Los cierres, derrumbes y seguridad cambian; valida cuando puedas."
+      ],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "colombia_maps",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-colombia_maps-co-terrain-risk",
+      "domain": "colombia_maps",
+      "topics": [
+        "territorio",
+        "riesgo",
+        "lluvia"
+      ],
+      "aliases": [
+        "derrumbe",
+        "inundación"
+      ],
+      "risk": "medium",
+      "answer": "En Colombia, lluvia, montaña, ríos y vías secundarias pueden cambiar rápido. Evita cruzar corrientes, taludes inestables o vías cerradas aunque el mapa offline muestre paso.",
+      "steps": [
+        "Observa clima y terreno.",
+        "Pregunta localmente si es seguro.",
+        "Evita moverte de noche sin necesidad.",
+        "Conserva batería."
+      ],
+      "warnings": [
+        "No cruces agua en movimiento."
+      ],
+      "when_to_escalate": [
+        "inundación",
+        "derrumbe",
+        "pérdida de ruta"
+      ],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "colombia_maps",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-colombia_maps-modv62-colombia-maps-offline-pack",
+      "domain": "mapas Colombia",
+      "topics": [
+        "mapas sin internet",
+        "rutas",
+        "descarga"
+      ],
+      "aliases": [
+        "mapa offline",
+        "sin señal"
+      ],
+      "risk": "low",
+      "answer": "Antes de quedar sin señal, descarga mapas de tu zona, guarda direcciones clave y prepara rutas alternas. En modo avión la IA puede guiar con información guardada, pero no saber tráfico en vivo.",
+      "steps": [
+        "Descarga barrio, ciudad y ruta frecuente.",
+        "Guarda casa, trabajo, colegio, hospital y punto de encuentro.",
+        "Anota rutas A y B.",
+        "Haz capturas de direcciones críticas."
+      ],
+      "warnings": [
+        "Sin GPS o mapas descargados no se puede calcular ruta precisa nueva."
+      ],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "colombia_maps",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-colombia_maps-modv62-colombia-maps-rain-landslide",
+      "domain": "mapas Colombia",
+      "topics": [
+        "derrumbe",
+        "lluvia",
+        "carretera"
+      ],
+      "aliases": [
+        "vía cerrada",
+        "deslizamiento"
+      ],
+      "risk": "medium",
+      "answer": "En zonas de montaña de Colombia, lluvia fuerte aumenta riesgo de derrumbes. Si ves grietas, piedras cayendo, agua turbia bajando o árboles inclinados, reduce exposición y busca punto seguro.",
+      "steps": [
+        "Evita detenerte debajo de taludes.",
+        "No cruces zonas con caída activa.",
+        "Ten ruta alterna antes de viajar.",
+        "Informa ubicación a alguien."
+      ],
+      "warnings": [
+        "Si hay personas atrapadas o vía colapsada, contacta emergencias cuando tengas señal."
+      ],
+      "when_to_escalate": [
+        "supervivencia"
+      ],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "colombia_maps",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-colombia_maps-modv62-colombia-maps-address-notes",
+      "domain": "mapas Colombia",
+      "topics": [
+        "direcciones",
+        "nomenclatura",
+        "ubicación"
+      ],
+      "aliases": [
+        "cómo ubicar dirección",
+        "nomenclatura Colombia"
+      ],
+      "risk": "low",
+      "answer": "En Colombia muchas direcciones usan carrera, calle, transversal, diagonal, número de vía y placa. Para ubicarse sin internet, anota barrio, referencia visible, localidad/comuna y sentido de la vía.",
+      "steps": [
+        "Escribe dirección completa.",
+        "Agrega dos puntos de referencia.",
+        "Guarda teléfono del destino.",
+        "Toma captura del mapa cuando tengas internet."
+      ],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "colombia_maps",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-colombia_maps-modv62-colombia-maps-family-meeting",
+      "domain": "mapas Colombia",
+      "topics": [
+        "punto de encuentro",
+        "familia",
+        "emergencia"
+      ],
+      "aliases": [
+        "dónde encontrarnos",
+        "plan familiar"
+      ],
+      "risk": "low",
+      "answer": "Un plan familiar debe tener dos puntos de encuentro: uno cercano a la casa y otro fuera del barrio, por si hay evacuación.",
+      "steps": [
+        "Elige punto abierto y fácil de reconocer.",
+        "Define responsable de niños, adultos mayores y mascotas.",
+        "Practica cómo llegar sin celular.",
+        "Deja una tarjeta en cada billetera."
+      ],
+      "warnings": [],
+      "when_to_escalate": [
+        "comunicación offline"
+      ],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "colombia_maps",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-colombia_maps-modv62-colombia-maps-low-battery-navigation",
+      "domain": "mapas Colombia",
+      "topics": [
+        "batería",
+        "navegación",
+        "celular"
+      ],
+      "aliases": [
+        "ahorrar batería mapa"
+      ],
+      "risk": "low",
+      "answer": "Para navegar con poca batería, baja brillo, activa modo avión si el mapa ya está descargado, usa capturas y consulta el GPS por momentos cortos.",
+      "steps": [
+        "Cierra apps pesadas.",
+        "Usa indicaciones por tramos.",
+        "Mantén el celular tibio y seco.",
+        "Prioriza llamadas o mensajes críticos."
+      ],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "colombia_maps",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-colombia_maps-modv62-colombia-maps-safe-rural-trip",
+      "domain": "mapas Colombia",
+      "topics": [
+        "viaje rural",
+        "vereda",
+        "seguridad"
+      ],
+      "aliases": [
+        "viajar a vereda",
+        "ruta rural"
+      ],
+      "risk": "medium",
+      "answer": "En viajes rurales conviene avisar ruta, hora esperada, placa, conductor y contactos. No dependas solo de datos móviles.",
+      "steps": [
+        "Comparte itinerario.",
+        "Lleva efectivo pequeño.",
+        "Guarda mapa offline.",
+        "Pregunta por estado de vía antes de salir.",
+        "Define hora de check-in."
+      ],
+      "warnings": [
+        "Si la zona tiene alertas de orden público, valida con fuentes locales confiables antes de moverte."
+      ],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "colombia_maps",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-colombia_maps-modv63-colombia-maps-city-zones",
+      "domain": "mapas Colombia",
+      "topics": [
+        "ciudad",
+        "barrios",
+        "orientación"
+      ],
+      "aliases": [
+        "ubicarme en ciudad",
+        "zonas"
+      ],
+      "risk": "low",
+      "answer": "Para orientarte en una ciudad colombiana sin datos, usa ejes principales, ríos, cerros, estaciones, barrios conocidos y sentido de calles.",
+      "steps": [
+        "Identifica norte aproximado.",
+        "Busca vía principal.",
+        "Relaciona barrio con localidad/comuna.",
+        "Pregunta por referencia pública, no por casa exacta."
+      ],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "colombia_maps",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-colombia_maps-modv63-colombia-maps-public-transport-offline",
+      "domain": "mapas Colombia",
+      "topics": [
+        "transporte público",
+        "offline",
+        "ruta"
+      ],
+      "aliases": [
+        "bus sin internet",
+        "transmilenio sin datos"
+      ],
+      "risk": "low",
+      "answer": "Antes de salir, guarda capturas de ruta, estación/paradero, transbordos y último bus. Sin internet, la IA puede ayudarte a leer la ruta guardada.",
+      "steps": [
+        "Captura mapa general.",
+        "Anota estación inicial y final.",
+        "Guarda alternativa caminable corta.",
+        "Lleva saldo o efectivo según ciudad."
+      ],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "colombia_maps",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-colombia_maps-modv63-colombia-maps-evacuation-read",
+      "domain": "mapas Colombia",
+      "topics": [
+        "evacuación",
+        "riesgo",
+        "señales"
+      ],
+      "aliases": [
+        "ruta evacuación",
+        "zona segura"
+      ],
+      "risk": "medium",
+      "answer": "Una ruta de evacuación se evalúa por salida despejada, altura ante inundación, distancia a vidrios/postes y acceso para niños o mayores.",
+      "steps": [
+        "Camina la ruta antes.",
+        "Marca obstáculos.",
+        "Define punto abierto.",
+        "Ten alternativa si la principal falla."
+      ],
+      "warnings": [
+        "No vuelvas por objetos si hay orden de evacuar."
+      ],
+      "when_to_escalate": [
+        "supervivencia"
+      ],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "colombia_maps",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-food_agri-cook-cross-contam",
+      "domain": "cocina",
+      "topics": [
+        "contaminación cruzada"
+      ],
+      "aliases": [],
+      "risk": "low",
+      "answer": "Separar alimentos crudos de alimentos listos para comer ayuda a reducir contaminación cruzada.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "food_agri",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-food_agri-cook-one-pot",
+      "domain": "cocina",
+      "topics": [
+        "una olla",
+        "ahorro"
+      ],
+      "aliases": [],
+      "risk": "low",
+      "answer": "Las preparaciones de una sola olla pueden reducir consumo de agua, combustible y utensilios.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "food_agri",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-food_agri-cook-inventory",
+      "domain": "cocina",
+      "topics": [
+        "despensa",
+        "inventario"
+      ],
+      "aliases": [],
+      "risk": "low",
+      "answer": "Organizar la despensa por tipo y fecha ayuda a usar primero lo que vence antes.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "food_agri",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-food_agri-cook-leftovers",
+      "domain": "cocina",
+      "topics": [
+        "sobras",
+        "seguridad"
+      ],
+      "aliases": [],
+      "risk": "low",
+      "answer": "Las sobras deben manejarse de forma que se limite el tiempo en condiciones inseguras y se recalienten adecuadamente cuando corresponda.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "food_agri",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-food_agri-cook-portion",
+      "domain": "cocina",
+      "topics": [
+        "porciones"
+      ],
+      "aliases": [],
+      "risk": "low",
+      "answer": "Calcular porciones antes de cocinar ayuda a reducir desperdicio y estimar reservas.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "food_agri",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-food_agri-food-dry-storage",
+      "domain": "alimentos",
+      "topics": [
+        "almacenamiento seco"
+      ],
+      "aliases": [],
+      "risk": "low",
+      "answer": "Los alimentos secos duran mejor protegidos de humedad, plagas, calor excesivo y contaminación.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "food_agri",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-food_agri-food-can-damage",
+      "domain": "alimentos",
+      "topics": [
+        "latas",
+        "daño"
+      ],
+      "aliases": [],
+      "risk": "low",
+      "answer": "Envases abombados, con fuga, corrosión severa o daños importantes deben tratarse con precaución y no consumirse si su seguridad es dudosa.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "food_agri",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-food_agri-food-label",
+      "domain": "alimentos",
+      "topics": [
+        "etiqueta",
+        "fecha"
+      ],
+      "aliases": [],
+      "risk": "low",
+      "answer": "Etiquetar recipientes con contenido y fecha facilita rotación e inventario.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "food_agri",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-food_agri-cook-fuel",
+      "domain": "cocina",
+      "topics": [
+        "combustible",
+        "emergencia"
+      ],
+      "aliases": [],
+      "risk": "low",
+      "answer": "En emergencia conviene priorizar comidas que requieran menos combustible sin sacrificar seguridad alimentaria.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "food_agri",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-food_agri-cook-water-use",
+      "domain": "cocina",
+      "topics": [
+        "agua",
+        "ahorro"
+      ],
+      "aliases": [],
+      "risk": "low",
+      "answer": "Planificar lavado y cocción puede reducir uso de agua sin comprometer higiene.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "food_agri",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-food_agri-agri-seeds",
+      "domain": "agricultura",
+      "topics": [
+        "semillas",
+        "almacenamiento"
+      ],
+      "aliases": [],
+      "risk": "low",
+      "answer": "Las semillas suelen conservarse mejor secas, identificadas y protegidas de humedad, calor extremo y plagas.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "food_agri",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-food_agri-agri-drainage",
+      "domain": "agricultura",
+      "topics": [
+        "suelo",
+        "drenaje"
+      ],
+      "aliases": [],
+      "risk": "low",
+      "answer": "Un drenaje adecuado evita que muchas raíces permanezcan saturadas por demasiado tiempo.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "food_agri",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-food_agri-agri-compost",
+      "domain": "agricultura",
+      "topics": [
+        "compost",
+        "materia orgánica"
+      ],
+      "aliases": [],
+      "risk": "low",
+      "answer": "El compostaje aeróbico combina materiales húmedos y secos, humedad moderada y aireación.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "food_agri",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-food_agri-agri-light",
+      "domain": "agricultura",
+      "topics": [
+        "plantas",
+        "luz"
+      ],
+      "aliases": [],
+      "risk": "low",
+      "answer": "La cantidad de luz necesaria depende de la especie; observar crecimiento y orientación ayuda a detectar insuficiencia.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "food_agri",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-food_agri-agri-watering",
+      "domain": "agricultura",
+      "topics": [
+        "riego"
+      ],
+      "aliases": [],
+      "risk": "low",
+      "answer": "El riego debe considerar clima, suelo, etapa de crecimiento y necesidades de la planta.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "food_agri",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-food_agri-agri-garden-plan",
+      "domain": "agricultura",
+      "topics": [
+        "huerta",
+        "plan"
+      ],
+      "aliases": [],
+      "risk": "low",
+      "answer": "Una huerta pequeña funciona mejor si se planifica espacio, luz, agua, especies adaptadas y calendario.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "food_agri",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-food_agri-agri-pest-monitor",
+      "domain": "agricultura",
+      "topics": [
+        "plagas",
+        "monitoreo"
+      ],
+      "aliases": [],
+      "risk": "low",
+      "answer": "Revisar hojas, tallos y suelo regularmente permite detectar problemas antes de que se extiendan.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "food_agri",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-food_agri-agri-mulch",
+      "domain": "agricultura",
+      "topics": [
+        "acolchado",
+        "humedad"
+      ],
+      "aliases": [],
+      "risk": "low",
+      "answer": "Una cobertura orgánica sobre el suelo puede ayudar a conservar humedad y moderar temperatura.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "food_agri",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-food_agri-agri-container",
+      "domain": "agricultura",
+      "topics": [
+        "macetas",
+        "recipientes"
+      ],
+      "aliases": [],
+      "risk": "low",
+      "answer": "Los recipientes para cultivo necesitan volumen y drenaje adecuados a la planta.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "food_agri",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-food_agri-agri-record",
+      "domain": "agricultura",
+      "topics": [
+        "registro",
+        "cultivo"
+      ],
+      "aliases": [],
+      "risk": "low",
+      "answer": "Anotar fechas de siembra, riego, cosecha y problemas facilita aprender qué funciona en tu clima.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "food_agri",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-food_agri-modv62-food-agri-pantry-colombia",
+      "domain": "alimentación",
+      "topics": [
+        "despensa",
+        "Colombia",
+        "economía"
+      ],
+      "aliases": [
+        "mercado barato",
+        "comida rendidora"
+      ],
+      "risk": "low",
+      "answer": "Una despensa rendidora en Colombia combina arroz, lenteja, fríjol, huevo, avena, papa/yuca/plátano, atún o sardina, verduras resistentes y condimentos básicos.",
+      "steps": [
+        "Planifica 5 comidas base.",
+        "Compra proteína según presupuesto.",
+        "Evita desperdicio con porciones.",
+        "Guarda seco y ventilado."
+      ],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "food_agri",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-food_agri-modv62-food-agri-food-safety-leftovers",
+      "domain": "alimentación",
+      "topics": [
+        "sobras",
+        "seguridad alimentaria",
+        "cocina"
+      ],
+      "aliases": [
+        "guardar comida",
+        "sobras"
+      ],
+      "risk": "medium",
+      "answer": "Las sobras deben enfriarse pronto, guardarse tapadas y recalentarse bien. Olor raro, moho, baba o duda fuerte: descarta.",
+      "steps": [
+        "Divide porciones pequeñas.",
+        "Etiqueta fecha.",
+        "Refrigera pronto si hay nevera.",
+        "Recalienta hasta bien caliente."
+      ],
+      "warnings": [
+        "Niños, embarazadas, adultos mayores o inmunosuprimidos deben ser más estrictos con comida dudosa."
+      ],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "food_agri",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-food_agri-modv63-food-agri-urban-garden",
+      "domain": "alimentación",
+      "topics": [
+        "huerta",
+        "casa",
+        "Colombia"
+      ],
+      "aliases": [
+        "sembrar en casa",
+        "huerta urbana"
+      ],
+      "risk": "low",
+      "answer": "Una huerta urbana empieza con plantas fáciles: cilantro, cebolla larga, aromáticas, lechuga o tomate según luz. El error común es exceso de agua.",
+      "steps": [
+        "Observa horas de sol.",
+        "Usa matera con drenaje.",
+        "Riega cuando la tierra se sienta seca.",
+        "Anota qué funciona."
+      ],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "food_agri",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-food_agri-agri-crop-rotation",
+      "domain": "agricultura",
+      "topics": [
+        "rotación de cultivos"
+      ],
+      "aliases": [],
+      "risk": "low",
+      "answer": "Rotar familias de cultivos puede ayudar a manejar nutrientes, enfermedades y plagas en algunos sistemas de producción.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "content_id": "gk_5df3c94c515bdf7ac26c",
+      "scope": "module",
+      "module_id": "food_agri",
+      "version": 1,
+      "source_module": "food_agri",
+      "source_file": "delta-v36.jsonl"
+    },
+    {
+      "id": "base-consolidated-food_agri-food-preservation-plan",
+      "domain": "alimentos",
+      "topics": [
+        "conservación",
+        "plan"
+      ],
+      "aliases": [],
+      "risk": "low",
+      "answer": "Un plan de conservación combina tipo de alimento, método, temperatura, envase, fecha y condiciones de almacenamiento.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "content_id": "gk_f1feabbf8266080e223d",
+      "scope": "module",
+      "module_id": "food_agri",
+      "version": 1,
+      "source_module": "food_agri",
+      "source_file": "delta-v36.jsonl"
+    },
+    {
+      "id": "base-consolidated-fun-culture-hypothetical",
+      "domain": "cultura",
+      "topics": [
+        "hipotético",
+        "comparación"
+      ],
+      "aliases": [],
+      "risk": "low",
+      "answer": "En preguntas hipotéticas, una buena respuesta identifica variables decisivas y evita presentar una conclusión incierta como hecho.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "fun",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-fun-reason-estimate",
+      "domain": "razonamiento",
+      "topics": [
+        "estimación"
+      ],
+      "aliases": [],
+      "risk": "low",
+      "answer": "Una estimación útil declara supuestos, calcula un rango y explica qué variables podrían cambiar el resultado.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "fun",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-fun-reason-compare",
+      "domain": "razonamiento",
+      "topics": [
+        "comparar"
+      ],
+      "aliases": [],
+      "risk": "low",
+      "answer": "Para comparar opciones conviene definir criterios antes: costo, seguridad, tiempo, calidad, dificultad y reversibilidad.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "fun",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-fun-reason-source",
+      "domain": "razonamiento",
+      "topics": [
+        "fuente",
+        "evidencia"
+      ],
+      "aliases": [],
+      "risk": "low",
+      "answer": "Una afirmación técnica es más confiable cuando puede vincularse a una fuente competente, datos o un procedimiento reproducible.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "fun",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-fun-reason-uncertainty",
+      "domain": "razonamiento",
+      "topics": [
+        "incertidumbre"
+      ],
+      "aliases": [],
+      "risk": "low",
+      "answer": "Reconocer incertidumbre no impide ayudar: permite separar lo conocido, lo probable y lo que necesita verificación.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "fun",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-fun-fun-v52-detective",
+      "domain": "juegos",
+      "topics": [
+        "detective",
+        "pistas"
+      ],
+      "aliases": [
+        "detective",
+        "pistas"
+      ],
+      "risk": "low",
+      "answer": "Un buen juego detective tiene caso, sospechosos, pistas, contradicciones, motivo y resolución lógica.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "fun",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-fun-fun-v52-survival",
+      "domain": "juegos",
+      "topics": [
+        "supervivencia",
+        "simulador"
+      ],
+      "aliases": [
+        "supervivencia",
+        "simulador"
+      ],
+      "risk": "low",
+      "answer": "Un simulador de supervivencia divertido obliga a priorizar seguridad, agua, comunicación, alimentos y energía con recursos limitados.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "fun",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-fun-fun-v52-market",
+      "domain": "juegos",
+      "topics": [
+        "mercado",
+        "presupuesto"
+      ],
+      "aliases": [
+        "mercado",
+        "presupuesto"
+      ],
+      "risk": "low",
+      "answer": "Mercado inteligente enseña precio unitario, presupuesto, nutrición, vencimientos y decisiones de compra.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "fun",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-fun-modv62-fun-voice-story-game",
+      "domain": "juegos",
+      "topics": [
+        "cuento interactivo",
+        "voz",
+        "familia"
+      ],
+      "aliases": [
+        "juego de historia",
+        "cuento por llamada"
+      ],
+      "risk": "low",
+      "answer": "Un buen juego de llamada con IA usa escenas cortas, dos opciones claras y memoria de decisiones. Sirve para niños, familia o entretenimiento sin internet.",
+      "steps": [
+        "La IA presenta escena de 3 frases.",
+        "Usuario elige A o B.",
+        "La IA recuerda objeto, lugar y objetivo.",
+        "Cada 5 turnos cierra capítulo."
+      ],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "fun",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-fun-modv62-fun-riddle-builder",
+      "domain": "juegos",
+      "topics": [
+        "adivinanzas",
+        "familia",
+        "creatividad"
+      ],
+      "aliases": [
+        "adivinanza",
+        "juego verbal"
+      ],
+      "risk": "low",
+      "answer": "Para adivinanzas, la IA puede adaptar dificultad por edad: objeto común, 3 pistas, una pista extra y explicación final.",
+      "steps": [
+        "Elige tema.",
+        "Da pistas de mayor a menor dificultad.",
+        "Permite 3 intentos.",
+        "Explica la respuesta."
+      ],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "fun",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-fun-modv62-fun-market-memory",
+      "domain": "juegos",
+      "topics": [
+        "memoria",
+        "mercado",
+        "Colombia"
+      ],
+      "aliases": [
+        "juego memoria",
+        "mercado colombiano"
+      ],
+      "risk": "low",
+      "answer": "Juego de memoria: cada persona agrega un producto de plaza colombiana y repite la lista. La IA detecta omisiones y sube dificultad.",
+      "steps": [
+        "Empieza con 3 productos.",
+        "Agrega uno por turno.",
+        "Mezcla frutas, granos y objetos.",
+        "Da pista si se equivocan."
+      ],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "fun",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-fun-modv62-fun-trivia-builder",
+      "domain": "juegos",
+      "topics": [
+        "trivia",
+        "Colombia",
+        "educación"
+      ],
+      "aliases": [
+        "preguntas trivia",
+        "quiz familiar"
+      ],
+      "risk": "low",
+      "answer": "La IA puede crear trivia por tema con explicación breve, no solo decir correcto o incorrecto. Categorías útiles: Colombia, ciencias, inglés, cultura general y supervivencia.",
+      "steps": [
+        "Pregunta con 4 opciones.",
+        "Espera respuesta.",
+        "Explica en 2 frases.",
+        "Ajusta dificultad."
+      ],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "fun",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-fun-modv63-fun-escape-room-offline",
+      "domain": "juegos",
+      "topics": [
+        "escape room",
+        "lógica",
+        "familia"
+      ],
+      "aliases": [
+        "juego escape",
+        "acertijos"
+      ],
+      "risk": "low",
+      "answer": "Escape room por chat: la IA crea una habitación, objetos, pistas y un código final. Debe aceptar inspeccionar, combinar objetos y pedir pista.",
+      "steps": [
+        "Presenta escena.",
+        "Lista objetos visibles.",
+        "Permite acciones libres.",
+        "Da pistas graduales.",
+        "Cierra con solución."
+      ],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "fun",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-fun-modv63-fun-roleplay-learning",
+      "domain": "juegos",
+      "topics": [
+        "rol",
+        "aprendizaje",
+        "inglés"
+      ],
+      "aliases": [
+        "juego de rol",
+        "practicar conversación"
+      ],
+      "risk": "low",
+      "answer": "El rol conversacional enseña mejor cuando el usuario tiene misión: comprar algo, pedir ayuda, negociar o entrevistar. La IA corrige sin romper la historia.",
+      "steps": [
+        "Define escena.",
+        "Da objetivo.",
+        "Responde como personaje.",
+        "Corrige al final.",
+        "Sube dificultad."
+      ],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "fun",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-fun-game-detective-advanced",
+      "domain": "juegos",
+      "topics": [
+        "detective",
+        "lógica"
+      ],
+      "aliases": [],
+      "risk": "low",
+      "answer": "El modo detective puede presentar pistas consistentes, sospechosos, cronología y contradicciones para resolver un caso por inferencia.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "content_id": "gk_5795b9f190ad023f8d53",
+      "scope": "module",
+      "module_id": "fun",
+      "version": 1,
+      "source_module": "fun",
+      "source_file": "delta-v36.jsonl"
+    },
+    {
+      "id": "base-consolidated-fun-game-roleplay-advanced",
+      "domain": "juegos",
+      "topics": [
+        "rol",
+        "aventura"
+      ],
+      "aliases": [],
+      "risk": "low",
+      "answer": "Un juego de rol puede mantener inventario, decisiones, personajes y consecuencias para crear campañas más largas.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "content_id": "gk_170b4c7a08b474245887",
+      "scope": "module",
+      "module_id": "fun",
+      "version": 1,
+      "source_module": "fun",
+      "source_file": "delta-v36.jsonl"
+    },
+    {
+      "id": "base-consolidated-home_build-construction-house-overview",
+      "domain": "construcción",
+      "topics": [
+        "casa",
+        "cimientos",
+        "estructura"
+      ],
+      "aliases": [
+        "como hacer una casa",
+        "construir una casa"
+      ],
+      "risk": "high",
+      "answer": "Construir una vivienda requiere definir terreno, normativa, diseño, estudio del suelo cuando corresponda, cimentación, estructura, instalaciones, cerramientos, cubierta y acabados. Las dimensiones estructurales no deben improvisarse.",
+      "steps": [
+        "Definir necesidades y ubicación.",
+        "Revisar normativa y condiciones del terreno.",
+        "Diseñar arquitectura y estructura.",
+        "Planificar instalaciones.",
+        "Construir por fases con control de calidad."
+      ],
+      "warnings": [
+        "Cimentaciones, columnas, vigas y losas requieren diseño según cargas, suelo y materiales."
+      ],
+      "when_to_escalate": [
+        "grietas estructurales",
+        "terreno inestable",
+        "modificación de elementos portantes"
+      ],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "home_build",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-home_build-build-level-plumb",
+      "domain": "construcción",
+      "topics": [
+        "nivel",
+        "plomo"
+      ],
+      "aliases": [],
+      "risk": "low",
+      "answer": "Nivel y plomo ayudan a comprobar horizontalidad y verticalidad durante trabajos de construcción.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "home_build",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-home_build-build-concrete-basics",
+      "domain": "construcción",
+      "topics": [
+        "concreto",
+        "mezcla"
+      ],
+      "aliases": [],
+      "risk": "low",
+      "answer": "El concreto combina cemento, agregados y agua. Su desempeño depende de proporciones, mezcla, colocación y curado.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "home_build",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-home_build-build-curing",
+      "domain": "construcción",
+      "topics": [
+        "curado",
+        "concreto"
+      ],
+      "aliases": [],
+      "risk": "low",
+      "answer": "El curado ayuda al concreto a desarrollar propiedades al conservar condiciones adecuadas de humedad y temperatura después de colocarlo.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "home_build",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-home_build-build-wall-nonstructural",
+      "domain": "construcción",
+      "topics": [
+        "muro",
+        "no estructural"
+      ],
+      "aliases": [],
+      "risk": "low",
+      "answer": "Un muro divisorio no estructural cumple funciones de separación, pero aun así requiere base, alineación, anclaje y materiales adecuados.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "home_build",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-home_build-build-structural-warning",
+      "domain": "construcción",
+      "topics": [
+        "columna",
+        "viga",
+        "losa"
+      ],
+      "aliases": [],
+      "risk": "high",
+      "answer": "Columnas, vigas y losas forman parte de sistemas estructurales y sus dimensiones y refuerzo dependen de cargas y diseño.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "home_build",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-home_build-home-water-leak",
+      "domain": "hogar",
+      "topics": [
+        "fuga",
+        "agua"
+      ],
+      "aliases": [],
+      "risk": "low",
+      "answer": "Ante una fuga doméstica, identifica el origen y cierra la válvula correspondiente si puedes hacerlo con seguridad antes de reparar.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "home_build",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-home_build-home-gas-smell",
+      "domain": "hogar",
+      "topics": [
+        "gas",
+        "olor"
+      ],
+      "aliases": [],
+      "risk": "critical",
+      "answer": "Si sospechas una fuga de gas, evita llamas, chispas e interruptores y sal a una zona segura antes de buscar ayuda competente.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "home_build",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-home_build-home-electrical-wet",
+      "domain": "hogar",
+      "topics": [
+        "electricidad",
+        "agua"
+      ],
+      "aliases": [],
+      "risk": "high",
+      "answer": "No manipules cableado o equipos eléctricos mojados mientras puedan estar energizados.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "home_build",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-home_build-home-fire-exit",
+      "domain": "hogar",
+      "topics": [
+        "evacuación",
+        "incendio"
+      ],
+      "aliases": [],
+      "risk": "low",
+      "answer": "Mantener rutas de salida despejadas y acordadas reduce tiempo de evacuación.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "home_build",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-home_build-home-toolbox",
+      "domain": "hogar",
+      "topics": [
+        "herramientas",
+        "kit"
+      ],
+      "aliases": [],
+      "risk": "low",
+      "answer": "Un kit básico puede incluir linterna, destornilladores, alicates, cinta métrica, llaves, guantes y elementos apropiados para tareas comunes.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "home_build",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-home_build-build-electrical-safety-v45",
+      "domain": "construcción",
+      "topics": [
+        "electricidad",
+        "seguridad",
+        "casa"
+      ],
+      "aliases": [
+        "tomacorriente",
+        "breaker",
+        "corto"
+      ],
+      "risk": "high",
+      "answer": "En trabajos eléctricos del hogar, corta energía desde el breaker, verifica ausencia de tensión con herramienta adecuada y no trabajes con humedad. Si no entiendes el circuito, llama técnico.",
+      "steps": [
+        "Corta energía.",
+        "Verifica antes de tocar.",
+        "Usa herramienta aislada.",
+        "Etiqueta lo que desconectas."
+      ],
+      "warnings": [
+        "Electricidad puede causar muerte o incendio."
+      ],
+      "when_to_escalate": [
+        "olor a quemado",
+        "chispas",
+        "cables calientes",
+        "humedad cerca"
+      ],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "home_build",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-home_build-build-water-leak-v45",
+      "domain": "construcción",
+      "topics": [
+        "fuga",
+        "agua",
+        "humedad"
+      ],
+      "aliases": [
+        "gotera",
+        "tubo roto",
+        "filtracion"
+      ],
+      "risk": "medium",
+      "answer": "Ante fuga de agua, corta la llave de paso si puedes, protege electricidad, recoge evidencia y separa si viene de tubería, cubierta, muro o electrodoméstico.",
+      "steps": [
+        "Corta agua si aplica.",
+        "Aleja aparatos eléctricos.",
+        "Toma fotos.",
+        "Ubica origen probable.",
+        "Ventila y seca."
+      ],
+      "warnings": [
+        "No toques enchufes mojados."
+      ],
+      "when_to_escalate": [
+        "agua cerca de electricidad",
+        "techo cediendo",
+        "fuga intensa"
+      ],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "home_build",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-home_build-modv62-home-build-leak-first-response",
+      "domain": "hogar",
+      "topics": [
+        "gotera",
+        "fuga",
+        "humedad"
+      ],
+      "aliases": [
+        "se entró el agua",
+        "gotera techo"
+      ],
+      "risk": "medium",
+      "answer": "Ante fuga o gotera, controla electricidad, contiene agua, documenta daño y ubica origen probable sin romper de inmediato.",
+      "steps": [
+        "Corta energía si hay agua cerca de tomas.",
+        "Mueve objetos.",
+        "Toma fotos.",
+        "Marca zona húmeda.",
+        "Llama técnico si aumenta."
+      ],
+      "warnings": [
+        "Agua cerca de tablero eléctrico o techo con riesgo de caída requiere ayuda urgente."
+      ],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "home_build",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-home_build-modv62-home-build-basic-toolkit",
+      "domain": "hogar",
+      "topics": [
+        "herramientas",
+        "reparación",
+        "casa"
+      ],
+      "aliases": [
+        "kit herramientas",
+        "arreglos casa"
+      ],
+      "risk": "low",
+      "answer": "Un kit básico para casa en Colombia puede incluir destornilladores, alicate, cinta aislante, teflón, linterna, metro, guantes, cinta americana, llaves ajustables y probador eléctrico certificado.",
+      "steps": [
+        "Compra calidad media en herramientas críticas.",
+        "Guarda en caja seca.",
+        "No improvises electricidad o gas.",
+        "Aprende una reparación por vez."
+      ],
+      "warnings": [
+        "Gas, tablero eléctrico y estructura no son para ensayo sin técnico."
+      ],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "home_build",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-home_build-modv63-home-build-electric-basic-safety",
+      "domain": "hogar",
+      "topics": [
+        "electricidad",
+        "seguridad",
+        "casa"
+      ],
+      "aliases": [
+        "tomacorriente",
+        "corto"
+      ],
+      "risk": "high",
+      "answer": "En electricidad doméstica, corta el breaker antes de revisar, usa herramientas aisladas y no trabajes con humedad.",
+      "steps": [
+        "Identifica circuito.",
+        "Corta energía.",
+        "Verifica ausencia de tensión si sabes hacerlo.",
+        "Llama técnico ante olor a quemado."
+      ],
+      "warnings": [
+        "Chispas, humo, cables calientes o tablero principal requieren técnico."
+      ],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "home_build",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-home_build-build-moisture-diagnosis",
+      "domain": "construcción",
+      "topics": [
+        "humedad",
+        "diagnóstico"
+      ],
+      "aliases": [],
+      "risk": "low",
+      "answer": "La humedad en muros puede provenir de filtración, capilaridad, condensación o fuga. Diferenciar origen evita aplicar acabados que oculten temporalmente el problema.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "content_id": "gk_0185c91d3e32766c3a77",
+      "scope": "module",
+      "module_id": "home_build",
+      "version": 1,
+      "source_module": "home_build",
+      "source_file": "delta-v36.jsonl"
+    },
+    {
+      "id": "base-consolidated-home_build-build-crack-observation",
+      "domain": "construcción",
+      "topics": [
+        "grietas",
+        "observación"
+      ],
+      "aliases": [],
+      "risk": "high",
+      "answer": "Registrar ubicación, ancho aproximado, orientación, evolución y elementos afectados ayuda a describir una grieta antes de una evaluación técnica.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "content_id": "gk_40479ad14aaa1af3388a",
+      "scope": "module",
+      "module_id": "home_build",
+      "version": 1,
+      "source_module": "home_build",
+      "source_file": "delta-v36.jsonl"
+    },
+    {
+      "id": "base-consolidated-law-law-contract-read",
+      "domain": "derecho",
+      "topics": [
+        "contrato",
+        "revisión"
+      ],
+      "aliases": [],
+      "risk": "medium",
+      "answer": "Antes de firmar un contrato conviene identificar partes, objeto, pagos, obligaciones, duración, terminación, incumplimiento, anexos y mecanismo de notificación.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "law",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-law-law-evidence",
+      "domain": "derecho",
+      "topics": [
+        "pruebas",
+        "documentos"
+      ],
+      "aliases": [],
+      "risk": "medium",
+      "answer": "Ordenar comunicaciones, contratos, recibos, fechas y hechos cronológicamente facilita explicar un problema jurídico.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "law",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-law-law-jurisdiction",
+      "domain": "derecho",
+      "topics": [
+        "jurisdicción",
+        "país"
+      ],
+      "aliases": [],
+      "risk": "medium",
+      "answer": "Las reglas jurídicas cambian según país, territorio y fecha. Una orientación legal debe identificar la jurisdicción antes de afirmar requisitos concretos.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "law",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-law-law-deadlines",
+      "domain": "derecho",
+      "topics": [
+        "plazos"
+      ],
+      "aliases": [],
+      "risk": "medium",
+      "answer": "Los plazos pueden afectar derechos y procedimientos. Si un asunto tiene fecha límite, conviene verificar la norma vigente y actuar con anticipación.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "law",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-law-law-rent-basics",
+      "domain": "derecho",
+      "topics": [
+        "arrendamiento",
+        "contrato"
+      ],
+      "aliases": [],
+      "risk": "medium",
+      "answer": "En un arrendamiento conviene revisar identificación del inmueble, canon, servicios, depósito si aplica, duración, reparaciones, terminación y reglas de entrega.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "law",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-law-modv62-law-evidence-timeline",
+      "domain": "derecho general",
+      "topics": [
+        "evidencia",
+        "línea de tiempo",
+        "caso"
+      ],
+      "aliases": [
+        "organizar caso",
+        "pruebas"
+      ],
+      "risk": "medium",
+      "answer": "Para cualquier consulta jurídica, una línea de tiempo limpia ayuda más que una narración emocional: fecha, hecho, prueba, testigo, consecuencia y solicitud.",
+      "steps": [
+        "Ordena hechos cronológicamente.",
+        "Separa documentos por tipo.",
+        "Marca qué falta probar.",
+        "Prepara resumen de una página."
+      ],
+      "warnings": [
+        "No destruyas ni alteres pruebas."
+      ],
+      "when_to_escalate": [
+        "legal Colombia"
+      ],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "law",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-law-modv62-law-conciliation-prep",
+      "domain": "derecho general",
+      "topics": [
+        "conciliación",
+        "acuerdo",
+        "conflicto"
+      ],
+      "aliases": [
+        "preparar conciliación",
+        "acuerdo"
+      ],
+      "risk": "medium",
+      "answer": "Antes de conciliar, define tu mínimo aceptable, pruebas, propuesta inicial y plan si no hay acuerdo. La calma vale más que ganar una discusión.",
+      "steps": [
+        "Calcula monto o conducta pedida.",
+        "Lleva soportes.",
+        "Propón acuerdo verificable.",
+        "Pide que quede por escrito."
+      ],
+      "warnings": [
+        "No aceptes acuerdos que no entiendes o no puedes cumplir."
+      ],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "law",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-law-modv63-law-plain-language-legal",
+      "domain": "derecho general",
+      "topics": [
+        "explicar contrato",
+        "lenguaje claro",
+        "riesgos"
+      ],
+      "aliases": [
+        "explícame cláusula",
+        "lenguaje legal"
+      ],
+      "risk": "medium",
+      "answer": "Al explicar una cláusula, traduce obligación, plazo, consecuencia, costo y riesgo en lenguaje simple. Luego sugiere preguntas para la otra parte.",
+      "steps": [
+        "Identifica quién debe hacer qué.",
+        "Marca cuándo.",
+        "Calcula costo o sanción.",
+        "Pregunta qué pasa si incumplen."
+      ],
+      "warnings": [
+        "No tomes explicación de IA como concepto jurídico definitivo en asuntos de alto valor."
+      ],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "law",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-law-law-contract-clauses-advanced",
+      "domain": "derecho",
+      "topics": [
+        "contratos",
+        "cláusulas"
+      ],
+      "aliases": [],
+      "risk": "medium",
+      "answer": "Un análisis más profundo de contrato revisa asignación de riesgos, responsabilidad, terminación anticipada, penalidades, solución de controversias, confidencialidad y anexos.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "content_id": "gk_ba032c756fe400821292",
+      "scope": "module",
+      "module_id": "law",
+      "version": 1,
+      "source_module": "law",
+      "source_file": "delta-v36.jsonl"
+    },
+    {
+      "id": "base-consolidated-law-law-case-timeline",
+      "domain": "derecho",
+      "topics": [
+        "cronología",
+        "caso"
+      ],
+      "aliases": [],
+      "risk": "medium",
+      "answer": "Construir una línea de tiempo jurídica con hechos, documentos, comunicaciones y plazos ayuda a detectar contradicciones y fechas críticas.",
+      "steps": [],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "content_id": "gk_42bc4c8ca791ff800d95",
+      "scope": "module",
+      "module_id": "law",
+      "version": 1,
+      "source_module": "law",
+      "source_file": "delta-v36.jsonl"
+    },
+    {
+      "id": "base-consolidated-offline_comms-offline-family-protocol",
+      "domain": "offline_comms",
+      "topics": [
+        "protocolo familiar",
+        "sin señal"
+      ],
+      "aliases": [
+        "sin internet",
+        "sin celular"
+      ],
+      "risk": "medium",
+      "answer": "Un protocolo familiar sin señal define punto de encuentro, horarios de revisión, mensajes cortos, responsables y qué hacer si alguien no llega.",
+      "steps": [
+        "Define punto A y B.",
+        "Acuerda horarios.",
+        "Escribe contactos en papel.",
+        "Usa mensajes cortos y repetibles."
+      ],
+      "warnings": [
+        "No gastes batería enviando mensajes largos o repetidos sin plan."
+      ],
+      "when_to_escalate": [
+        "persona perdida",
+        "lesión",
+        "zona insegura"
+      ],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "offline_comms",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-offline_comms-offline-radio-basics",
+      "domain": "offline_comms",
+      "topics": [
+        "radio",
+        "comunicación"
+      ],
+      "aliases": [
+        "walkie",
+        "emisora"
+      ],
+      "risk": "low",
+      "answer": "La radio local requiere canal/frecuencia acordada, mensajes breves, identificación y confirmación. Respeta normas locales y evita interferir servicios de emergencia.",
+      "steps": [
+        "Prueba equipos antes.",
+        "Define canal principal y alterno.",
+        "Usa frases cortas.",
+        "Confirma recibido."
+      ],
+      "warnings": [
+        "No transmitas datos sensibles innecesarios."
+      ],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "offline_comms",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-offline_comms-modv62-offline-comms-family-protocol",
+      "domain": "comunicación offline",
+      "topics": [
+        "familia",
+        "protocolo",
+        "emergencia"
+      ],
+      "aliases": [
+        "sin señal familia",
+        "mensaje emergencia"
+      ],
+      "risk": "medium",
+      "answer": "Un protocolo familiar sin señal define mensajes cortos, puntos de encuentro, horarios de revisión y roles. La IA puede ayudar a redactar, pero no enviar mensajes si no hay red.",
+      "steps": [
+        "Define 3 estados: estoy bien, necesito ayuda, voy al punto acordado.",
+        "Elige horarios de revisión.",
+        "Crea tarjeta con contactos.",
+        "Ensaya una vez al mes."
+      ],
+      "warnings": [
+        "No dependas de una sola app si la situación es crítica."
+      ],
+      "when_to_escalate": [
+        "mapas Colombia"
+      ],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "offline_comms",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-offline_comms-modv62-offline-comms-message-format",
+      "domain": "comunicación offline",
+      "topics": [
+        "mensaje",
+        "formato",
+        "radio"
+      ],
+      "aliases": [
+        "cómo mandar aviso",
+        "mensaje corto"
+      ],
+      "risk": "low",
+      "answer": "En emergencia, usa mensajes de 5 datos: quién, dónde, qué pasa, qué necesitas y próxima acción. Evita audios largos si la batería o señal son limitadas.",
+      "steps": [
+        "Ejemplo: Ana, carrera 10 con calle 20, estoy bien, necesito transporte, espero 20 minutos.",
+        "Incluye hora.",
+        "No repitas información innecesaria."
+      ],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "offline_comms",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-offline_comms-modv62-offline-comms-wifi-direct-reality",
+      "domain": "comunicación offline",
+      "topics": [
+        "Wi-Fi Direct",
+        "Bluetooth",
+        "archivos"
+      ],
+      "aliases": [
+        "pasar archivos sin internet",
+        "bluetooth"
+      ],
+      "risk": "low",
+      "answer": "Bluetooth, AirDrop, Nearby Share o Wi-Fi Direct pueden servir para pasar archivos cerca, pero no reemplazan internet ni comunican a distancia larga.",
+      "steps": [
+        "Activa solo lo necesario.",
+        "Nombra archivos con fecha y asunto.",
+        "Verifica recepción antes de separarse.",
+        "Apaga radios para ahorrar batería."
+      ],
+      "warnings": [
+        "No aceptes archivos desconocidos en crisis; pueden ser dañinos."
+      ],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "offline_comms",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-offline_comms-modv62-offline-comms-paper-card",
+      "domain": "comunicación offline",
+      "topics": [
+        "tarjeta",
+        "contactos",
+        "papel"
+      ],
+      "aliases": [
+        "tarjeta emergencia",
+        "contactos papel"
+      ],
+      "risk": "low",
+      "answer": "Una tarjeta física sigue funcionando cuando el celular falla. Debe tener nombre, sangre si la conoces, alergias críticas, contactos, EPS, punto de encuentro y una nota de salud relevante.",
+      "steps": [
+        "Haz una para cada persona.",
+        "Lamina o protege.",
+        "Guarda copia en billetera y morral.",
+        "Actualiza cuando cambie un dato."
+      ],
+      "warnings": [
+        "No pongas información excesiva que exponga a la persona."
+      ],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "offline_comms",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-offline_comms-modv62-offline-comms-voice-note-discipline",
+      "domain": "comunicación offline",
+      "topics": [
+        "audio",
+        "nota de voz",
+        "transcripción"
+      ],
+      "aliases": [
+        "grabar audio emergencia",
+        "transcribir"
+      ],
+      "risk": "low",
+      "answer": "Para grabar audios útiles, habla en bloques: contexto, hechos, pendientes y hora. Luego la IA puede transcribir o resumir si el archivo queda guardado.",
+      "steps": [
+        "Graba en lugar silencioso.",
+        "Di fecha y hora al inicio.",
+        "Usa frases cortas.",
+        "Revisa que el audio se guardó."
+      ],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "offline_comms",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-offline_comms-modv62-offline-comms-lost-person",
+      "domain": "comunicación offline",
+      "topics": [
+        "persona perdida",
+        "búsqueda",
+        "familia"
+      ],
+      "aliases": [
+        "se perdió alguien",
+        "buscar familiar"
+      ],
+      "risk": "high",
+      "answer": "Si alguien se pierde, reúne descripción, última ubicación, hora, ropa, salud, contactos y foto reciente. Prioriza autoridades y red cercana cuando haya señal.",
+      "steps": [
+        "No esperes si es niño, adulto mayor o persona vulnerable.",
+        "Revisa lugares probables.",
+        "Designa un coordinador.",
+        "Registra llamadas y búsquedas."
+      ],
+      "warnings": [
+        "Niños, adultos mayores, discapacidad, riesgo médico o violencia requieren escalamiento inmediato."
+      ],
+      "when_to_escalate": [
+        "seguridad"
+      ],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "offline_comms",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-offline_comms-modv63-offline-comms-neighborhood-relay",
+      "domain": "comunicación offline",
+      "topics": [
+        "vecinos",
+        "cadena",
+        "emergencia"
+      ],
+      "aliases": [
+        "cadena vecinos",
+        "barrio emergencia"
+      ],
+      "risk": "medium",
+      "answer": "Una red de vecinos funciona con roles simples: verificación, adultos mayores, botiquín, información y punto común.",
+      "steps": [
+        "Define voceros.",
+        "Evita rumores.",
+        "Confirma hechos antes de mover gente.",
+        "Registra necesidades críticas."
+      ],
+      "warnings": [
+        "No difundas nombres o datos médicos sin necesidad."
+      ],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "offline_comms",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-offline_comms-modv63-offline-comms-offline-knowledge-packet",
+      "domain": "comunicación offline",
+      "topics": [
+        "paquete offline",
+        "archivos",
+        "familia"
+      ],
+      "aliases": [
+        "qué guardar sin internet",
+        "archivos emergencia"
+      ],
+      "risk": "low",
+      "answer": "Un paquete offline útil tiene mapas, contactos, documentos clave, manual básico de primeros auxilios, lista de medicamentos y acuerdos familiares.",
+      "steps": [
+        "Guarda en celular y memoria externa.",
+        "Pon nombres claros.",
+        "Prueba abrirlo sin internet.",
+        "Actualiza cada trimestre."
+      ],
+      "warnings": [],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "offline_comms",
+      "source_file": "knowledge.jsonl"
+    },
+    {
+      "id": "base-consolidated-offline_comms-modv63-offline-comms-code-words",
+      "domain": "comunicación offline",
+      "topics": [
+        "palabras clave",
+        "seguridad",
+        "familia"
+      ],
+      "aliases": [
+        "clave familiar",
+        "código seguridad"
+      ],
+      "risk": "medium",
+      "answer": "Las palabras clave familiares ayudan a confirmar identidad o pedir ayuda discreta. Deben ser simples, conocidas y cambiarse si se filtran.",
+      "steps": [
+        "Elige una palabra de seguridad.",
+        "Define qué acción activa.",
+        "Ensaya con niños.",
+        "No la escribas en lugares visibles."
+      ],
+      "warnings": [
+        "No uses códigos para reemplazar contacto con autoridades si hay peligro."
+      ],
+      "when_to_escalate": [],
+      "related": [],
+      "source_class": "guardian-base-consolidated-v74",
+      "source_module": "offline_comms",
+      "source_file": "knowledge.jsonl"
+    }
+  ]
+}

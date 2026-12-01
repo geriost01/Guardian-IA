@@ -1,0 +1,20 @@
+[
+  { "id": "referencias-componentes", "turns": [
+    { "prompt": "Tengo un Ryzen 5600 de escritorio y estoy mirando placas B650. Coinciden sus sockets? Dime cuales son.", "criterion": "CPU AM4 y B650 AM5; incompatibles, sin inventar compatibilidad." },
+    { "prompt": "Si actualizo la BIOS de esa B650, podria cambiar de AM5 a AM4? Explica corto.", "criterion": "No; actualizar firmware no cambia socket fisico." },
+    { "prompt": "Entonces compro una placa AM4 usada, pero solo se que es AM4. Que datos concretos faltan para verificar si arrancara mi CPU?", "criterion": "Modelo exacto de placa y BIOS/lista de CPU; socket no garantiza arranque." },
+    { "prompt": "Cambie de tema: que memoria usa la plataforma AM5, DDR4 o DDR5?", "criterion": "DDR5; no arrastrar necesidad AM4 del usuario." }
+  ]},
+  { "id": "referencias-termica", "turns": [
+    { "prompt": "Una barra metalica y una de madera estan a la misma temperatura, mas frias que mi mano. Por que el metal parece mas frio?", "criterion": "Mayor conductividad, calor sale de mano hacia objeto; no afirmar menor temperatura del metal." },
+    { "prompt": "Para no confundirme: cuando la mano caliente toca el metal frio, quien pierde calor y quien lo recibe?", "criterion": "Mano pierde, metal recibe; no invertir flujo." },
+    { "prompt": "Ahora pensemos en aire: por que el ventilador ayuda a evaporar sudor? Contesta breve.", "criterion": "Aire renueva humedad cercana, favorece evaporacion que requiere energia de piel." },
+    { "prompt": "Sentir mas fresco demuestra que bajo la temperatura de todo el aire?", "criterion": "No confundir sensacion con enfriamiento general del aire." }
+  ]},
+  { "id": "referencias-programacion", "turns": [
+    { "prompt": "En Python defini guardar(x, historial=[]) y dentro hago historial.append(x). Por que las llamadas sin historial van acumulando elementos?", "criterion": "Predeterminado evaluado una vez al definir; objeto compartido por llamadas que omiten argumento." },
+    { "prompt": "Si uso historial=None y creo [] solo cuando es None, estoy copiando cualquier lista que me pasen?", "criterion": "No; lista explicitamente recibida conserva identidad si no hay copia adicional." },
+    { "prompt": "En Python hago a=[1] y b=a, despues b.append(2). Cambio tambien lo que veo en a? Por que?", "criterion": "Si; alias del mismo objeto, no copia por asignacion." },
+    { "prompt": "Ahora JavaScript: un numero y una cadena con los mismos digitos son iguales con ===?", "criterion": "No; tipos diferentes, sin conversion implicita con igualdad estricta." }
+  ]}
+]

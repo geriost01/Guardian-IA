@@ -1,0 +1,22 @@
+{
+  "module_id": "business",
+  "title": "Negocios, Contabilidad y Finanzas",
+  "version": "1.0.0-beta",
+  "target_download_mb": 600,
+  "actual_prototype_bytes": 3280,
+  "domains": [
+    "contabilidad",
+    "finanzas",
+    "negocios",
+    "ventas",
+    "administración",
+    "presupuesto"
+  ],
+  "offline_after_install": true,
+  "content_files": [
+    "knowledge.jsonl",
+    "module-meta.json"
+  ],
+  "checksum_algorithm": "sha256",
+  "production_note": "Prototype bundle contains seed content only. Production download size is a target budget, not current file size."
+}

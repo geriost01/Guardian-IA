@@ -1,0 +1,1665 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#07111f">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="GUARDIÁN">
+  <meta name="description" content="GUARDIÁN Offline: preparación, conocimiento, organización y entretenimiento sin internet.">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.GUARDIAN_OFFLINE_READY = navigator.serviceWorker
+        .register("./service-worker.js", { scope: "./", updateViaCache: "none" })
+        .then(() => navigator.serviceWorker.ready)
+        .then(registration => {
+          document.documentElement.dataset.offlineReady = "true";
+          return registration;
+        })
+        .catch(error => {
+          document.documentElement.dataset.offlineReady = "false";
+          console.warn("No se pudo preparar el modo offline", error);
+          return null;
+        });
+    }
+  </script>
+  <title>GUARDIÁN Offline</title>
+</head>
+<body>
+  <a class="skip-link" href="#app">Saltar al contenido</a>
+  <div id="splash" class="splash">
+    <div class="splash-logo">G</div>
+    <h1>GUARDIÁN</h1>
+    <p>Tu centro offline de preparación y conocimiento.</p>
+  </div>
+
+  <header class="app-header">
+    <div>
+      <span class="eyebrow">GUARDIÁN OFFLINE</span>
+      <h1 id="pageTitle">Inicio</h1>
+    </div>
+    <div class="header-actions">
+      <button id="headerSearchBtn" class="ghost compact-btn" aria-label="Buscar funciones">⌕</button>
+      <span id="netBadge" class="badge" aria-live="polite">Comprobando…</span>
+      <button id="installBtn" class="ghost hidden">Instalar</button>
+    </div>
+  </header>
+
+  <main id="app" tabindex="-1">
+    <section id="homeView" class="view">
+      <div class="hero-card">
+        <div>
+          <span class="eyebrow">CENTRO DE RESPUESTA</span>
+          <h2>¿Qué necesitas ahora?</h2>
+          <p>Busca información, pregunta al asistente local o entra al modo emergencia.</p>
+        </div>
+        <button class="danger xl" data-action="emergency">⚠️ Emergencia</button>
+      </div>
+
+      <div class="search-box">
+        <input id="globalSearch" type="search" placeholder="Buscar: terremoto, agua, heridas, juegos, matemáticas…" autocomplete="off">
+        <div id="globalResults" class="search-results"></div>
+      </div>
+
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">ACCESO RÁPIDO</span>
+          <h2>Módulos</h2>
+        </div>
+        <button class="ghost" data-nav="library">Ver todos</button>
+      </div>
+      <div id="quickModules" class="module-grid"></div>
+
+
+      <div class="section-head">
+        <div><span class="eyebrow">V5 · NUEVAS CAPAS</span><h2>Ahora GUARDIÁN también puede</h2></div>
+      </div>
+      <div class="module-grid">
+        <article class="module-card"><div class="icon">🇬🇧</div><h3>Simular conversaciones</h3><p>Restaurante, hotel, aeropuerto y práctica guiada de inglés.</p></article>
+        <article class="module-card"><div class="icon">🎓</div><h3>Dar cursos</h3><p>Rutas A1/A2 de inglés, matemáticas y ciencias.</p></article>
+        <article class="module-card"><div class="icon">🧠</div><h3>Entrenar memoria</h3><p>Secuencias crecientes, preguntas y repetición.</p></article>
+        <article class="module-card"><div class="icon">🎮</div><h3>Inventar juegos</h3><p>Cadena de palabras, verdadero/falso, retos y más.</p></article>
+      </div>
+
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      <div class="section-head">
+        <div><span class="eyebrow">V15 · PROFESIONES</span><h2>Una IA, muchas carreras</h2></div>
+      </div>
+      <div class="module-grid">
+        <article class="module-card" data-nav="eval"><div class="icon">🧪</div><h3>Banco de pruebas</h3><p>Comprueba calidad antes de fijar el modelo final.</p></article>
+        <article class="module-card" data-nav="eval"><div class="icon">👩‍⚕️</div><h3>Rutas profesionales</h3><p>Psicología, derecho, contabilidad, ingeniería, salud y más.</p></article>
+      </div>
+
+<div class="section-head">
+        <div><span class="eyebrow">V14 · MODELO LOCAL</span><h2>Candidato real definido</h2></div>
+      </div>
+      <div class="module-grid">
+        <article class="module-card" data-nav="model"><div class="icon">✨</div><h3>Qwen3‑4B</h3><p>Candidato inicial para conversación y conocimiento general offline.</p></article>
+        <article class="module-card" data-nav="model"><div class="icon">🧪</div><h3>Banco de pruebas</h3><p>Calidad, RAM, velocidad, temperatura, seguridad y documentos.</p></article>
+      </div>
+
+<div class="section-head">
+        <div><span class="eyebrow">V13 · MOTOR NATIVO</span><h2>Preparada para modelo GGUF</h2></div>
+      </div>
+      <div class="module-grid">
+        <article class="module-card" data-nav="native"><div class="icon">🧠</div><h3>IA local real</h3><p>Puente preparado para llama.cpp en iPhone y Android.</p></article>
+        <article class="module-card" data-nav="native"><div class="icon">📱</div><h3>Adaptación por RAM</h3><p>Ajusta modelo, contexto y consumo según el teléfono.</p></article>
+      </div>
+
+<div class="section-head">
+        <div><span class="eyebrow">V12 · LOCAL RUNTIME</span><h2>Preparada para IA cuantizada</h2></div>
+      </div>
+      <div class="module-grid">
+        <article class="module-card" data-nav="runtime"><div class="icon">⚙️</div><h3>Runtime local</h3><p>Perfil de RAM, tamaño y cuantización para una sola app.</p></article>
+        <article class="module-card" data-nav="runtime"><div class="icon">📦</div><h3>Compactación</h3><p>Objetivo de 4–9 GB evitando PDFs y datos duplicados.</p></article>
+      </div>
+
+<div class="section-head">
+        <div><span class="eyebrow">V11 · COMPACT CORE</span><h2>Una sola IA, sin relleno</h2></div>
+      </div>
+      <div class="module-grid">
+        <article class="module-card" data-nav="compact"><div class="icon">🧠</div><h3>Núcleo compacto</h3><p>Evita duplicar contenido y enruta cada pregunta al conocimiento correcto.</p></article>
+        <article class="module-card" data-nav="compact"><div class="icon">📦</div><h3>Una sola app</h3><p>Conocimiento compartido, documentos y memoria en un mismo núcleo local.</p></article>
+      </div>
+
+<div class="section-head">
+        <div><span class="eyebrow">V10 · KNOWLEDGE CORE</span><h2>Expertos por área</h2></div>
+      </div>
+      <div class="module-grid">
+        <article class="module-card" data-nav="experts"><div class="icon">🩺</div><h3>Salud</h3><p>Primeros auxilios, síntomas y señales de alarma.</p></article>
+        <article class="module-card" data-nav="experts"><div class="icon">🔌</div><h3>Electrónica</h3><p>Circuitos básicos, energía y diagnóstico seguro.</p></article>
+        <article class="module-card" data-nav="experts"><div class="icon">🔧</div><h3>Mecánica</h3><p>Carros, motos y mantenimiento.</p></article>
+        <article class="module-card" data-nav="experts"><div class="icon">👨‍👩‍👧‍👦</div><h3>Familia</h3><p>Pareja, crianza, límites y convivencia.</p></article>
+      </div>
+
+<div class="section-head">
+        <div><span class="eyebrow">V9 · CEREBRO LOCAL</span><h2>Memoria + búsqueda total</h2></div>
+      </div>
+      <div class="module-grid">
+        <article class="module-card" data-nav="brain"><div class="icon">🧠</div><h3>Memoria local</h3><p>GUARDIÁN guarda preferencias y recuerdos en el dispositivo.</p></article>
+        <article class="module-card" data-nav="brain"><div class="icon">🔎</div><h3>Búsqueda unificada</h3><p>Consulta módulos y documentos personales con una sola pregunta.</p></article>
+        <article class="module-card" data-nav="brain"><div class="icon">🔊</div><h3>Lectura en voz alta</h3><p>Usa las voces disponibles en el teléfono para leer contenido.</p></article>
+      </div>
+
+<div class="section-head">
+        <div><span class="eyebrow">V7 · RESILIENCIA TOTAL</span><h2>Modo colapso</h2></div>
+      </div>
+      <div class="module-grid">
+        <article class="module-card" data-nav="collapse"><div class="icon">🛡️</div><h3>Plan sin red</h3><p>Prioridades para 24 h, 72 h, 15, 30 o 90 días.</p></article>
+        <article class="module-card" data-nav="collapse"><div class="icon">🌱</div><h3>Autosuficiencia</h3><p>Agua, energía, saneamiento, producción y comunidad.</p></article>
+      </div>
+
+<div class="section-head">
+        <div><span class="eyebrow">NUEVO EN V6</span><h2>Documentos y conexión local</h2></div>
+      </div>
+      <div class="module-grid">
+        <article class="module-card" data-nav="documents"><div class="icon">📄</div><h3>Analiza documentos</h3><p>Importa archivos de texto y pregúntales cosas sin internet.</p></article>
+        <article class="module-card" data-nav="link"><div class="icon">📡</div><h3>GUARDIÁN Link</h3><p>Base preparada para chat y archivos entre móviles cercanos.</p></article>
+      </div>
+
+<div class="section-head">
+        <div>
+          <span class="eyebrow">ESTADO</span>
+          <h2>Tu preparación</h2>
+        </div>
+      </div>
+      <div class="stats-grid">
+        <article class="stat-card"><strong id="statModules">0</strong><span>módulos</span></article>
+        <article class="stat-card"><strong id="statSaved">0</strong><span>favoritos</span></article>
+        <article class="stat-card"><strong id="statNotes">0</strong><span>notas</span></article>
+        <article class="stat-card"><strong id="statPacks">0</strong><span>paquetes</span></article>
+      </div>
+    </section>
+
+    <section id="assistantView" class="view active">
+
+    <section id="layersIntro" class="panel" style="margin-bottom:14px">
+      <span class="eyebrow">CHAT UNIVERSAL OFFLINE</span>
+      <h3>Una sola entrada para todo GUARDIÁN</h3>
+      <p class="muted">Escribe lo que necesitas. El chat enruta a biblioteca, documentos, herramientas, memoria, emergencias, juegos, estudio y módulos locales sin depender de internet.</p>
+    </section>
+
+      <div class="panel" style="margin-bottom:14px">
+          <span class="eyebrow">V3 · CEREBRO LOCAL</span>
+          <h3>Modo compañero</h3>
+          <p class="muted">Puede mantener sesiones de juego, practicar inglés, iniciar historias interactivas, hacer retos matemáticos, acertijos y consultar la biblioteca local. Todo este comportamiento funciona sin servidores.</p>
+        </div>
+        <div class="assistant-shell">
+        <div class="assistant-intro">
+          <button id="threadDrawerToggle" class="ghost compact-btn thread-drawer-toggle" type="button" aria-label="Abrir conversaciones" title="Conversaciones">☰</button>
+          <div class="bot-avatar">G</div>
+          <div>
+          <span class="eyebrow">ASISTENTE LOCAL</span>
+          <h2>GUARDIÁN</h2>
+          <p>Un chat universal con todo el conocimiento local integrado.</p>
+          </div>
+        </div>
+        <div id="chatThreadsBar" class="chat-threads-bar" aria-label="Conversaciones">
+          <button id="threadDrawerClose" class="ghost compact-btn thread-drawer-close" type="button" aria-label="Cerrar conversaciones" title="Cerrar">×</button>
+          <div class="thread-sidebar-title">Conversaciones</div>
+          <div class="thread-actions">
+            <button id="newChatThread" class="ghost compact-btn" type="button" aria-label="Nueva conversación" title="Nueva conversación">＋</button>
+            <button id="pinChatThread" class="ghost compact-btn" type="button" aria-label="Fijar conversación" title="Fijar conversación">📌</button>
+            <button id="deleteChatThread" class="ghost compact-btn" type="button" aria-label="Eliminar conversación" title="Eliminar conversación">🗑</button>
+          </div>
+          <select id="chatThreadSelect" aria-label="Elegir conversación"></select>
+        </div>
+        <div id="threadDrawerScrim" class="thread-drawer-scrim" aria-hidden="true"></div>
+        <div id="chat" class="chat"></div>
+        <div id="chatAttachmentBar" class="chat-attachment-bar" aria-live="polite"></div>
+        <div class="chat-input">
+          <input id="chatFileInput" class="hidden" type="file" multiple accept=".txt,.md,.json,.csv,.pdf,.doc,.docx,.xls,.xlsx,.png,.jpg,.jpeg,.webp,.html,.xml,.rtf,.log,.yaml,.yml,audio/*,video/*,text/plain,application/json,text/csv,application/pdf,image/*">
+          <button id="chatAttachBtn" class="ghost compact-btn" type="button" aria-label="Adjuntar archivo" title="Adjuntar archivo">📎</button>
+          <button id="chatRecordBtn" class="ghost compact-btn" type="button" aria-label="Grabar audio" title="Grabar audio">🎙️</button>
+          <textarea id="chatInput" rows="2" placeholder="Escribe cualquier cosa: salud, derecho, tareas, mecánica, documentos, emociones, emergencia…"></textarea>
+          <button id="sendChat">Enviar</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="libraryView" class="view">
+      <div class="toolbar">
+        <input id="librarySearch" type="search" placeholder="Filtrar biblioteca…">
+        <select id="categoryFilter"><option value="">Todas las categorías</option></select>
+      </div>
+      <div id="libraryGrid" class="library-grid"></div>
+    </section>
+
+    <section id="preparednessView" class="view">
+      <div class="section-head"><div><span class="eyebrow">PLANIFICACIÓN</span><h2>Preparación familiar</h2></div></div>
+      <div class="two-col">
+        <article class="panel">
+          <h3>Calculadora de agua</h3>
+          <label>Personas <input id="people" type="number" min="1" value="4"></label>
+          <label>Litros disponibles <input id="water" type="number" min="0" value="60"></label>
+          <label>Consumo objetivo (L/persona/día) <input id="waterRate" type="number" min="1" step="0.5" value="3"></label>
+          <button id="waterCalc">Calcular</button>
+          <div id="waterResult" class="callout"></div>
+        </article>
+
+        <article class="panel">
+          <h3>Generador de plan</h3>
+          <label>Días a cubrir <input id="daysTarget" type="number" min="1" value="30"></label>
+          <label>Niños <input id="children" type="number" min="0" value="0"></label>
+          <label>Mascotas <input id="pets" type="number" min="0" value="0"></label>
+          <button id="planBtn">Crear plan</button>
+          <div id="planResult" class="callout"></div>
+        </article>
+      </div>
+
+      
+      <article class="panel">
+        <span class="eyebrow">FORMATOS</span>
+        <h3>Lector universal</h3>
+        <div class="module-grid">
+          <article class="module-card"><div class="icon">📕</div><h3>PDF</h3><p>Texto, páginas, búsqueda, resumen y comparación.</p></article>
+          <article class="module-card"><div class="icon">📝</div><h3>Word</h3><p>DOC/DOCX, lectura, búsqueda y análisis.</p></article>
+          <article class="module-card"><div class="icon">📊</div><h3>Excel</h3><p>XLS/XLSX, hojas, tablas, filtros y preguntas.</p></article>
+          <article class="module-card"><div class="icon">🖼️</div><h3>Imágenes</h3><p>JPG, PNG, WebP y futuro OCR/visión local.</p></article>
+          <article class="module-card"><div class="icon">📄</div><h3>Texto y datos</h3><p>TXT, MD, CSV, JSON, HTML, XML, RTF y logs.</p></article>
+          <article class="module-card"><div class="icon">🗃️</div><h3>Otros</h3><p>Arquitectura preparada para ampliar formatos después.</p></article>
+        </div>
+      </article>
+
+<article class="panel">
+        <div class="section-head"><div><span class="eyebrow">CHECKLIST</span><h3>Mochila de emergencia</h3></div><button id="resetChecklist" class="ghost">Reiniciar</button></div>
+        <div id="checklist" class="checklist"></div>
+      </article>
+    </section>
+
+    <section id="toolsView" class="view">
+      <div class="tool-grid">
+        <article class="panel">
+          <h3>🧭 Brújula</h3>
+          <div class="compass"><div id="needle" class="needle"></div><span>N</span></div>
+          <p id="compassText">En iPhone, Safari puede solicitar permiso para sensores de orientación.</p>
+          <button id="enableCompass">Activar brújula</button>
+        </article>
+        <article class="panel">
+          <h3>🔦 Señal SOS visual</h3>
+          <div id="sosLight" class="sos-light"></div>
+          <button id="sosBtn">Iniciar SOS</button>
+        </article>
+        <article class="panel">
+          <h3>📝 Notas offline</h3>
+          <textarea id="notes" rows="10" placeholder="Contactos, inventario, decisiones, ubicaciones…"></textarea>
+          <button id="saveNotes">Guardar nota</button>
+        </article>
+        <article class="panel">
+          <h3>📦 Inventario</h3>
+          <div class="inventory-form">
+            <input id="itemName" placeholder="Artículo">
+            <input id="itemQty" type="number" min="1" value="1">
+            <button id="addItem">Añadir</button>
+          </div>
+          <div id="inventoryList"></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="gamesView" class="view">
+      <div class="section-head"><div><span class="eyebrow">SIN INTERNET</span><h2>Entretenimiento</h2></div></div>
+      <div class="games-grid">
+        <article class="panel"><h3>🎯 Adivina el número</h3><p>Del 1 al 100.</p><input id="guess" type="number" min="1" max="100"><button id="guessBtn">Probar</button><div id="guessOut" class="callout"></div></article>
+        <article class="panel"><h3>🧠 Trivia</h3><p id="triviaQ">Pulsa comenzar.</p><div id="triviaAnswers" class="stack"></div><div id="triviaOut" class="callout" aria-live="polite"></div><button id="triviaBtn">Nueva pregunta</button></article>
+        <article class="panel"><h3>🔤 Palabra mezclada</h3><p id="scrambleWord" class="big-word">GUARDIAN</p><input id="scrambleInput" placeholder="Tu respuesta"><button id="scrambleBtn">Comprobar</button><div id="scrambleOut" class="callout"></div></article>
+        <article class="panel"><h3>🎲 Dado</h3><div id="dice" class="dice">⚄</div><button id="diceBtn">Lanzar</button></article>
+      </div>
+    </section>
+
+    <section id="packsView" class="view">
+      <div class="section-head"><div><span class="eyebrow">CONTENIDO LOCAL</span><h2>Paquetes offline</h2></div></div>
+      <p class="muted">En esta demo los paquetes activan contenido ya incluido. En una versión productiva descargarían archivos, mapas, libros y modelos locales.</p>
+      <div id="packsGrid" class="packs-grid"></div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+    <section id="evalView" class="view">
+      <div class="section-head">
+        <div><span class="eyebrow">V15 · EVALUACIÓN</span><h2>¿La IA sirve de verdad?</h2></div>
+      </div>
+      <div class="two-col">
+        <article class="panel">
+          <h3>🧪 Banco de pruebas</h3>
+          <p class="muted">Prueba preguntas reales de salud, mecánica, electrónica, psicología, derecho, contabilidad y cultura.</p>
+          <button id="runEval">Ejecutar simulación</button>
+          <div id="evalSummary" class="callout"></div>
+        </article>
+        <article class="panel">
+          <h3>👩‍⚕️ Profesiones</h3>
+          <p class="muted">El mismo cerebro puede activar modos profesionales sin duplicar modelos ni conocimiento.</p>
+          <div class="stats-grid">
+            <article class="stat-card"><strong id="professionCount">0</strong><span>profesiones</span></article>
+            <article class="stat-card"><strong id="evalCount">0</strong><span>pruebas</span></article>
+            <article class="stat-card"><strong>1</strong><span>modelo</span></article>
+            <article class="stat-card"><strong>0</strong><span>modelos duplicados</span></article>
+          </div>
+        </article>
+      </div>
+      <article class="panel">
+        <div class="section-head"><div><span class="eyebrow">RUTAS</span><h3>Mapa profesional</h3></div></div>
+        <div id="professionGrid" class="module-grid"></div>
+      </article>
+      <article class="panel">
+        <h3>Resultados</h3>
+        <div id="evalResults"></div>
+      </article>
+    </section>
+
+    <section id="modelView" class="view">
+      <div class="section-head">
+        <div><span class="eyebrow">V14 · MODELO CANDIDATO</span><h2>Primera IA local real</h2></div>
+      </div>
+
+      <div class="two-col">
+        <article class="panel">
+          <h3>🧠 Qwen3‑4B · candidato principal</h3>
+          <p class="muted">Objetivo inicial: GGUF cuantizado Q4_K_M dentro de la app final.</p>
+          <div class="callout">
+            Modelo: Qwen3‑4B<br>
+            Formato: GGUF<br>
+            Cuantización: Q4_K_M<br>
+            Runtime: llama.cpp<br>
+            Uso: generalista + RAG + documentos
+          </div>
+        </article>
+
+        <article class="panel">
+          <h3>🧪 Pruebas antes de fijarlo</h3>
+          <div id="modelTests" class="checklist"></div>
+        </article>
+      </div>
+
+      <article class="panel">
+        <h3>🧩 Cómo responderá</h3>
+        <p class="muted">Pregunta → detección de riesgo → búsqueda local → documentos → memoria → modelo → respuesta. Si la pregunta es delicada, el modelo recibe primero contexto validado.</p>
+      </article>
+
+      <article class="panel">
+        <h3>📱 Compatibilidad objetivo</h3>
+        <div class="stats-grid">
+          <article class="stat-card"><strong>iOS</strong><span>Metal</span></article>
+          <article class="stat-card"><strong>Android</strong><span>Vulkan/CPU</span></article>
+          <article class="stat-card"><strong>4B</strong><span>modelo inicial</span></article>
+          <article class="stat-card"><strong>Q4</strong><span>cuantización</span></article>
+        </div>
+      </article>
+    </section>
+
+    <section id="nativeView" class="view">
+      <div class="section-head">
+        <div><span class="eyebrow">V13 · NATIVE AI BRIDGE</span><h2>Motor local real: arquitectura</h2></div>
+      </div>
+
+      <div class="two-col">
+        <article class="panel">
+          <h3>🧠 llama.cpp + GGUF</h3>
+          <p class="muted">Un mismo formato de modelo para iPhone y Android, con aceleración del dispositivo cuando esté disponible.</p>
+          <div class="callout">
+            iPhone → Metal<br>
+            Android → Vulkan/CPU<br>
+            Sin internet → Sí<br>
+            Modelo integrado en la app final → Sí
+          </div>
+        </article>
+
+        <article class="panel">
+          <h3>📱 Perfil del dispositivo</h3>
+          <label>RAM aproximada
+            <select id="nativeRam">
+              <option value="4">4 GB</option>
+              <option value="6" selected>6 GB</option>
+              <option value="8">8 GB o más</option>
+            </select>
+          </label>
+          <button id="nativeRecommend">Recomendar perfil</button>
+          <div id="nativeRecommendOut" class="callout"></div>
+        </article>
+      </div>
+
+      <article class="panel">
+        <h3>🔌 Contrato del puente nativo</h3>
+        <p class="muted">La interfaz ya espera: cargar modelo, generar tokens en streaming, detener generación, leer estado, descargar memoria y mezclar contexto de documentos.</p>
+        <div class="stats-grid">
+          <article class="stat-card"><strong>GGUF</strong><span>modelo</span></article>
+          <article class="stat-card"><strong>Q4</strong><span>objetivo inicial</span></article>
+          <article class="stat-card"><strong>4K</strong><span>contexto base</span></article>
+          <article class="stat-card"><strong>1</strong><span>app única</span></article>
+        </div>
+      </article>
+
+      <article class="panel">
+        <h3>🛡️ Protección del dispositivo</h3>
+        <p class="muted">La app final debe reducir contexto o pausar generación cuando detecte presión de memoria, temperatura alta o batería crítica.</p>
+      </article>
+    </section>
+
+    <section id="runtimeView" class="view">
+      <div class="section-head">
+        <div><span class="eyebrow">V12 · RUNTIME LOCAL</span><h2>Motor IA compacto</h2></div>
+      </div>
+
+      <div class="two-col">
+        <article class="panel">
+          <h3>🧠 Modelo local</h3>
+          <p class="muted">Esta capa prepara el lugar donde correrá un modelo cuantizado en el propio teléfono.</p>
+          <label>Perfil de memoria
+            <select id="modelProfile">
+              <option value="lite">Lite · menos RAM</option>
+              <option value="balanced" selected>Balanced</option>
+              <option value="quality">Quality · más contexto</option>
+            </select>
+          </label>
+          <button id="estimateRuntime">Estimar tamaño</button>
+          <div id="runtimeEstimate" class="callout"></div>
+        </article>
+
+        <article class="panel">
+          <h3>📦 Objetivo de peso</h3>
+          <div class="stats-grid">
+            <article class="stat-card"><strong>4–9</strong><span>GB objetivo</span></article>
+            <article class="stat-card"><strong>Q4/Q5</strong><span>cuantización</span></article>
+            <article class="stat-card"><strong>1</strong><span>sola app</span></article>
+            <article class="stat-card"><strong>0</strong><span>paquetes externos</span></article>
+          </div>
+        </article>
+      </div>
+
+      <article class="panel">
+        <h3>⚙️ Pipeline local</h3>
+        <p class="muted">Pregunta → router → modelo local → conocimiento comprimido → documentos → memoria → respuesta → voz opcional.</p>
+      </article>
+    </section>
+
+    <section id="compactView" class="view">
+      <div class="section-head">
+        <div><span class="eyebrow">V11 · NÚCLEO COMPACTO</span><h2>Una sola IA, muchos dominios</h2></div>
+      </div>
+      <div class="two-col">
+        <article class="panel">
+          <h3>🧠 Router compacto</h3>
+          <p class="muted">Una sola IA identifica el área de tu pregunta y reutiliza conocimiento canónico sin duplicarlo.</p>
+          <textarea id="compactQuestion" rows="4" placeholder="Pregunta cualquier cosa…"></textarea>
+          <button id="compactAsk">Consultar núcleo</button>
+          <div id="compactOut" class="callout"></div>
+        </article>
+        <article class="panel">
+          <h3>📦 Estado del núcleo</h3>
+          <div class="stats-grid">
+            <article class="stat-card"><strong id="compactFacts">0</strong><span>hechos canónicos</span></article>
+            <article class="stat-card"><strong id="compactExperts">0</strong><span>rutas expertas</span></article>
+            <article class="stat-card"><strong id="compactDocs">0</strong><span>documentos</span></article>
+            <article class="stat-card"><strong>1</strong><span>app única</span></article>
+          </div>
+        </article>
+      </div>
+      <article class="panel">
+        <h3>⚙️ Arquitectura</h3>
+        <p class="muted">Pregunta → router → conocimiento canónico → documentos → memoria → respuesta. La capa LLM local podrá conectarse encima sin duplicar los datos.</p>
+      </article>
+    </section>
+
+    <section id="expertsView" class="view">
+      <div class="section-head">
+        <div><span class="eyebrow">V10 · KNOWLEDGE CORE</span><h2>Expertos internos</h2></div>
+      </div>
+      <div id="expertsGrid" class="module-grid"></div>
+      <article class="panel">
+        <h3>Consulta libre</h3>
+        <textarea id="expertQuestion" rows="4" placeholder="Pregunta cualquier cosa…"></textarea>
+        <button id="expertAskBtn">Preguntar</button>
+        <div id="expertAnswer" class="callout"></div>
+      </article>
+    </section>
+
+    <section id="brainView" class="view">
+      <div class="section-head">
+        <div><span class="eyebrow">CEREBRO LOCAL</span><h2>Memoria y conocimiento</h2></div>
+      </div>
+
+      <div class="two-col">
+        <article class="panel">
+          <h3>🧠 Perfil local</h3>
+          <label>Nombre o apodo <input id="profileName" placeholder="Opcional"></label>
+          <label>Intereses <input id="profileInterests" placeholder="Ej. mecánica, inglés, cocina"></label>
+          <label>Preferencia de respuesta
+            <select id="profileStyle">
+              <option value="normal">Normal</option>
+              <option value="breve">Breve</option>
+              <option value="detallada">Detallada</option>
+              <option value="paso-a-paso">Paso a paso</option>
+            </select>
+          </label>
+          <button id="saveProfile">Guardar perfil</button>
+          <div id="profileOut" class="callout"></div>
+        </article>
+
+        <article class="panel">
+          <h3>🔎 Búsqueda semántica local</h3>
+          <textarea id="brainQuery" rows="4" placeholder="Ej. quiero arreglar algo eléctrico que dejó de encender"></textarea>
+          <button id="brainSearchBtn">Buscar en todo GUARDIÁN</button>
+          <div id="brainSearchOut" class="callout"></div>
+        </article>
+      </div>
+
+      <article class="panel">
+        <div class="section-head">
+          <div><span class="eyebrow">MEMORIA</span><h3>Recuerdos locales</h3></div>
+          <button id="clearMemory" class="ghost">Borrar recuerdos</button>
+        </div>
+        <div id="memoryList"></div>
+      </article>
+
+      <article class="panel">
+        <h3>🔊 Lectura en voz alta</h3>
+        <textarea id="speakText" rows="5" placeholder="Pega un texto o copia una respuesta de GUARDIÁN"></textarea>
+        <div class="form-row">
+          <button id="speakBtn">Leer</button>
+          <button id="stopSpeakBtn" class="ghost">Detener</button>
+        </div>
+        <div class="callout">Usa las voces disponibles en el propio dispositivo. La disponibilidad offline depende de las voces instaladas.</div>
+      </article>
+    </section>
+
+    <section id="collapseView" class="view">
+      <div class="section-head">
+        <div><span class="eyebrow">MODO COLAPSO</span><h2>Sin internet · sin señal · energía limitada</h2></div>
+      </div>
+
+      <div class="hero-card">
+        <div>
+          <span class="eyebrow">PLAN DE CONTINUIDAD</span>
+          <h2>¿Para cuánto tiempo quieres prepararte?</h2>
+          <p>GUARDIÁN organiza prioridades según el horizonte de tiempo.</p>
+        </div>
+        <select id="collapseHorizon">
+          <option>24 horas</option>
+          <option>72 horas</option>
+          <option>15 días</option>
+          <option>30 días</option>
+          <option>90 días</option>
+        </select>
+      </div>
+
+      <div class="two-col">
+        <article class="panel">
+          <h3>Plan recomendado</h3>
+          <button id="buildCollapsePlan">Generar plan</button>
+          <div id="collapsePlan" class="callout"></div>
+        </article>
+
+        <article class="panel">
+          <h3>Árbol de decisiones</h3>
+          <select id="treeSelect">
+            <option value="sin_agua">No tengo agua</option>
+            <option value="sin_electricidad">No hay electricidad</option>
+            <option value="sin_senal">No hay señal</option>
+            <option value="lesion">Hay una lesión</option>
+          </select>
+          <button id="treeBtn">Ver decisiones</button>
+          <div id="treeOut" class="callout"></div>
+        </article>
+      </div>
+
+      <div class="section-head"><div><span class="eyebrow">CAPAS CRÍTICAS</span><h2>Autosuficiencia</h2></div></div>
+      <div id="collapseModules" class="module-grid"></div>
+
+      <article class="panel">
+        <h3>Registro diario</h3>
+        <textarea id="collapseLog" rows="8" placeholder="Agua restante, lesiones, batería, alimentos, decisiones, novedades…"></textarea>
+        <button id="saveCollapseLog">Guardar registro</button>
+        <div id="collapseLogOut" class="callout"></div>
+      </article>
+    </section>
+
+    <section id="documentsView" class="view">
+      <div class="section-head">
+        <div><span class="eyebrow">BIBLIOTECA PERSONAL</span><h2>Documentos</h2></div>
+      </div>
+      <div class="two-col">
+        <article class="panel">
+          <h3>📄 Añadir documento</h3>
+          <p class="muted">GUARDIÁN reconoce texto, CSV, JSON, PDF, Word, Excel e imágenes. En esta V8 los formatos de texto se analizan directamente; PDF/Office/imágenes se registran y quedan preparados para extracción local completa en la capa nativa.</p>
+          <input id="docFile" type="file" accept=".txt,.md,.json,.csv,.pdf,.doc,.docx,.xls,.xlsx,.png,.jpg,.jpeg,.webp,.html,.xml,.rtf,.log,.yaml,.yml,text/plain,application/json,text/csv,application/pdf,image/*">
+          <button id="importDocBtn">Importar</button>
+          <div id="docImportOut" class="callout"></div>
+        </article>
+        <article class="panel">
+          <h3>🤖 Preguntar sobre mis documentos</h3>
+          <textarea id="docQuestion" rows="4" placeholder="Ej. ¿Dónde habla de pagos? ¿Qué obligaciones menciona?"></textarea>
+          <button id="askDocsBtn">Preguntar</button>
+          <div id="docAnswer" class="callout"></div>
+        </article>
+      </div>
+      <article class="panel">
+        <div class="section-head">
+          <div><span class="eyebrow">LOCALES</span><h3>Mis documentos</h3></div>
+          <button id="clearDocs" class="ghost">Borrar todos</button>
+        </div>
+        <div id="documentsList"></div>
+      </article>
+    </section>
+
+    <section id="linkView" class="view">
+      <div class="section-head">
+        <div><span class="eyebrow">GUARDIÁN LINK</span><h2>Conectar dispositivos</h2></div>
+      </div>
+      <div class="two-col">
+        <article class="panel">
+          <h3>📡 Estado</h3>
+          <p class="muted">La web no puede implementar todavía el enlace nativo completo entre iPhone y Android. Esta pantalla deja lista la experiencia y la lógica de mensajes locales.</p>
+          <div class="callout">Modo actual: <strong>simulación local</strong></div>
+          <button id="discoverBtn">Buscar dispositivos cercanos</button>
+          <div id="nearbyList" class="stack"></div>
+        </article>
+        <article class="panel">
+          <h3>💬 Chat cercano</h3>
+          <div id="nearbyChat" class="chat" style="height:280px"></div>
+          <div class="chat-input">
+            <input id="nearbyMsg" placeholder="Mensaje local">
+            <button id="sendNearby">Enviar</button>
+          </div>
+        </article>
+      </div>
+      <article class="panel">
+        <h3>Arquitectura prevista</h3>
+        <p class="muted">iPhone: Multipeer Connectivity / Network.framework. Android: Nearby Connections, Wi‑Fi Direct o Bluetooth. Capa común: cifrado, descubrimiento, chat, archivos y señal SOS.</p>
+      </article>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <section id="colombiaDailyView" class="view">
+      <div class="section-head"><div><span class="eyebrow">V40 · COLOMBIA + VIDA DIARIA</span><h2>Mapa, salud, compras y conocimiento básico</h2></div></div>
+
+      <div class="stats-grid">
+        <article class="stat-card"><strong>32</strong><span>departamentos</span></article>
+        <article class="stat-card"><strong id="v40BaseCount">0</strong><span>conocimientos base</span></article>
+        <article class="stat-card"><strong id="v40SkillCount">0</strong><span>skills</span></article>
+        <article class="stat-card"><strong>ES</strong><span>idioma principal</span></article>
+      </div>
+
+      <div class="two-col">
+        <article class="panel">
+          <h3>🇨🇴 Colombia offline</h3>
+          <input id="v40DeptSearch" placeholder="Departamento o capital">
+          <div id="v40DeptOut" class="stack"></div>
+        </article>
+        <article class="panel">
+          <h3>💊 Medicamentos</h3>
+          <input id="v40MedSearch" placeholder="Ej. ibuprofeno">
+          <div id="v40MedOut" class="stack"></div>
+        </article>
+      </div>
+
+      <div class="two-col">
+        <article class="panel">
+          <h3>🛒 Compras y marcas</h3>
+          <textarea id="v40BuyInput" rows="4" placeholder="Ej. comparar dos marcas de un producto"></textarea>
+          <button id="v40BuyBtn">Preparar comparación</button>
+          <div id="v40BuyOut" class="callout"></div>
+        </article>
+        <article class="panel">
+          <h3>🌍 Ciencias y humanidades</h3>
+          <select id="v40BasicTopic">
+            <option value="biología">Biología</option>
+            <option value="física">Física</option>
+            <option value="ciencias sociales">Ciencias sociales</option>
+            <option value="filosofía">Filosofía</option>
+            <option value="religión">Religión</option>
+          </select>
+          <button id="v40BasicBtn">Ver conceptos básicos</button>
+          <div id="v40BasicOut" class="callout"></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="autonomousView" class="view">
+      <div class="section-head">
+        <div><span class="eyebrow">V38 · AUTONOMOUS SYSTEM</span><h2>GUARDIÁN persigue objetivos</h2></div>
+      </div>
+
+      <article class="hero-card">
+        <div>
+          <span class="eyebrow">MÁS QUE CHAT</span>
+          <h2>Misiones, simulaciones, conocimiento conectado y red local.</h2>
+          <p>Todo persiste en el dispositivo y funciona sin depender de señal móvil ni internet.</p>
+        </div>
+      </article>
+
+      <div class="stats-grid">
+        <article class="stat-card"><strong id="v38MissionCount">0</strong><span>misiones activas</span></article>
+        <article class="stat-card"><strong id="v38GraphNodes">0</strong><span>nodos de conocimiento</span></article>
+        <article class="stat-card"><strong id="v38GraphEdges">0</strong><span>relaciones</span></article>
+        <article class="stat-card"><strong id="v38SkillCount">0</strong><span>skills</span></article>
+      </div>
+
+      <div class="two-col">
+        <article class="panel">
+          <h3>🎯 Misiones</h3>
+          <select id="v38MissionTemplate"></select>
+          <input id="v38MissionCustom" placeholder="O escribe tu propia meta">
+          <button id="v38CreateMission">Crear misión</button>
+          <div id="v38Missions" class="stack"></div>
+        </article>
+
+        <article class="panel">
+          <h3>🎲 Simulaciones</h3>
+          <select id="v38SimulationSelect"></select>
+          <button id="v38SimulationStart">Iniciar</button>
+          <div id="v38SimulationOut" class="callout"></div>
+        </article>
+      </div>
+
+      <div class="two-col">
+        <article class="panel">
+          <h3>🕸️ Grafo de conocimiento</h3>
+          <input id="v38GraphQuery" placeholder="Ej. batería, ansiedad, inglés">
+          <button id="v38GraphSearch">Ver conexiones</button>
+          <div id="v38GraphOut" class="stack"></div>
+        </article>
+
+        <article class="panel">
+          <h3>📡 GUARDIÁN Link Mesh</h3>
+          <input id="v38PeerName" placeholder="Nombre local del dispositivo">
+          <textarea id="v38MeshMessage" rows="4" placeholder="Mensaje local o SOS"></textarea>
+          <div class="form-row">
+            <button id="v38QueueMessage">Guardar en cola</button>
+            <button id="v38QueueSOS" class="ghost">SOS</button>
+          </div>
+          <div id="v38MeshOut" class="callout"></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="hybridView" class="view">
+      <div class="section-head">
+        <div><span class="eyebrow">V37 · HYBRID BRAIN</span><h2>Entiende mejor antes de responder</h2></div>
+      </div>
+
+      <article class="hero-card">
+        <div>
+          <span class="eyebrow">OFFLINE INTELLIGENCE</span>
+          <h2>Palabras + intención + contexto + memoria.</h2>
+          <p>GUARDIÁN combina búsqueda exacta, sinónimos y similitud local para encontrar mejor información sin servidor.</p>
+        </div>
+      </article>
+
+      <div class="stats-grid">
+        <article class="stat-card"><strong id="hybridAtomCount">0</strong><span>átomos vectorizados</span></article>
+        <article class="stat-card"><strong>128</strong><span>dimensiones prototipo</span></article>
+        <article class="stat-card"><strong id="hybridSkillCount">0</strong><span>skills</span></article>
+        <article class="stat-card"><strong>LOCAL</strong><span>retrieval</span></article>
+      </div>
+
+      <div class="two-col">
+        <article class="panel">
+          <h3>🧠 Probar búsqueda híbrida</h3>
+          <textarea id="hybridQuery" rows="4" placeholder="Ej. estoy nervioso, no paro de pensar y no puedo concentrarme"></textarea>
+          <button id="hybridSearchBtn">Buscar contexto</button>
+          <div id="hybridSearchOut" class="stack"></div>
+        </article>
+
+        <article class="panel">
+          <h3>🔗 Contexto conversacional</h3>
+          <input id="hybridTopic" placeholder="Tema activo">
+          <textarea id="hybridMemory" rows="5" placeholder="Resumen corto del tema actual"></textarea>
+          <button id="hybridSaveContext">Guardar contexto</button>
+          <div id="hybridContextOut" class="callout"></div>
+        </article>
+      </div>
+
+      <article class="panel">
+        <h3>🎧 Comportamiento en llamada</h3>
+        <div class="callout">En voz: respuestas cortas, sin leer bloques enormes, con interrupción y continuidad del tema. Texto y voz comparten el mismo contexto local.</div>
+      </article>
+    </section>
+
+    <section id="vaultView" class="view">
+      <div class="section-head">
+        <div><span class="eyebrow">V36 · CORE VAULT</span><h2>Más conocimiento, menos repetición</h2></div>
+      </div>
+
+      <article class="hero-card">
+        <div>
+          <span class="eyebrow">SALTO DE ARQUITECTURA</span>
+          <h2>Cada conocimiento se guarda una sola vez.</h2>
+          <p>Los módulos ya no copian la base: añaden deltas y referencias. GUARDIÁN busca localmente y carga solo las skills necesarias.</p>
+        </div>
+      </article>
+
+      <div class="stats-grid">
+        <article class="stat-card"><strong id="vaultBaseCount">0</strong><span>átomos base</span></article>
+        <article class="stat-card"><strong id="vaultDeltaCount">0</strong><span>átomos adicionales</span></article>
+        <article class="stat-card"><strong id="vaultDupCount">0</strong><span>duplicados bloqueados</span></article>
+        <article class="stat-card"><strong>FTS5</strong><span>índice nativo objetivo</span></article>
+      </div>
+
+      <div class="two-col">
+        <article class="panel">
+          <h3>🔎 Buscar en Core Vault</h3>
+          <input id="vaultSearch" placeholder="Ej. ansiedad, JavaScript, agua, contrato…">
+          <div id="vaultSearchOut" class="stack"></div>
+        </article>
+        <article class="panel">
+          <h3>🧩 Módulos = solo información nueva</h3>
+          <div id="vaultModules" class="stack"></div>
+        </article>
+      </div>
+
+      <article class="panel">
+        <h3>🕸️ Grafo de skills</h3>
+        <p class="muted">GUARDIÁN carga nombre+descripción primero; instrucciones, dependencias y recursos solo si realmente hacen falta.</p>
+        <input id="vaultSkillPrompt" placeholder="Ej. analiza un contrato y redacta una carta">
+        <button id="vaultSkillPlan">Ver carga de skills</button>
+        <div id="vaultSkillOut" class="callout"></div>
+      </article>
+
+      <article class="panel">
+        <h3>📌 Capas de instrucciones</h3>
+        <div class="form-row">
+          <select id="vaultInstructionLayer">
+            <option value="global_user">Global</option>
+            <option value="workspace">Proyecto actual</option>
+            <option value="session">Solo esta conversación</option>
+          </select>
+          <input id="vaultInstructionText" placeholder="Ej. háblame resumido y coloquial">
+        </div>
+        <button id="vaultInstructionSave">Guardar instrucción</button>
+        <div id="vaultInstructionOut" class="callout"></div>
+      </article>
+    </section>
+
+    <section id="popularView" class="view">
+      <div class="section-head">
+        <div><span class="eyebrow">V35 · USO REAL</span><h2>Lo que la gente más le pide a una IA</h2></div>
+      </div>
+
+      <article class="hero-card">
+        <div>
+          <span class="eyebrow">PRIORIZADO POR USO</span>
+          <h2>GUARDIÁN Base se concentra primero en lo más útil.</h2>
+          <p>Información, orientación práctica, escritura, aprendizaje, resúmenes, ideas, productividad y programación; todo en español y offline.</p>
+        </div>
+      </article>
+
+      <div id="popularGrid" class="module-grid"></div>
+
+      <div class="two-col">
+        <article class="panel">
+          <h3>✍️ Taller de escritura</h3>
+          <select id="popularWritingMode">
+            <option value="formal">Formal</option>
+            <option value="colloquial">Coloquial</option>
+            <option value="persuasive">Persuasivo</option>
+            <option value="short">Muy breve</option>
+          </select>
+          <textarea id="popularWritingInput" rows="6" placeholder="Pega un texto o explica qué quieres escribir"></textarea>
+          <button id="popularWritingBtn">Preparar</button>
+          <div id="popularWritingOut" class="callout"></div>
+        </article>
+
+        <article class="panel">
+          <h3>🎓 Aprender jugando</h3>
+          <select id="popularLearnTopic">
+            <option value="english">Inglés</option>
+            <option value="math">Matemáticas</option>
+            <option value="science">Ciencias</option>
+            <option value="coding">Programación</option>
+          </select>
+          <button id="popularLearnBtn">Empezar mini-juego</button>
+          <div id="popularLearnOut" class="callout"></div>
+        </article>
+      </div>
+
+      <article class="panel">
+        <h3>💡 Ideas y decisiones</h3>
+        <textarea id="popularIdeasInput" rows="5" placeholder="Ej. necesito ideas de negocio con poco presupuesto"></textarea>
+        <button id="popularIdeasBtn">Generar estructura de ideas</button>
+        <div id="popularIdeasOut" class="callout"></div>
+      </article>
+    </section>
+
+    <section id="companionView" class="view">
+      <div class="section-head">
+        <div><span class="eyebrow">V34 · OFFLINE COMPANION</span><h2>Continuidad real sin red</h2></div>
+      </div>
+
+      <div class="stats-grid">
+        <article class="stat-card"><strong id="v34SkillCount">0</strong><span>skills locales</span></article>
+        <article class="stat-card"><strong id="v34LibraryCount">0</strong><span>archivos indexados</span></article>
+        <article class="stat-card"><strong id="v34MemoryCount">0</strong><span>resúmenes de memoria</span></article>
+        <article class="stat-card"><strong id="v34Mode">NORMAL</strong><span>modo energía</span></article>
+      </div>
+
+      <div class="two-col">
+        <article class="panel">
+          <h3>📚 Biblioteca local</h3>
+          <input id="v34LibraryFile" type="file" multiple accept=".txt,.md,.json,.csv,text/plain,text/markdown,application/json,text/csv">
+          <button id="v34IndexFiles">Indexar archivos</button>
+          <input id="v34LibrarySearch" placeholder="Buscar en biblioteca…">
+          <div id="v34LibraryResults" class="stack"></div>
+        </article>
+
+        <article class="panel">
+          <h3>🗜️ Memoria compacta</h3>
+          <textarea id="v34MemoryInput" rows="7" placeholder="Pega o escribe hechos/decisiones importantes del proyecto"></textarea>
+          <button id="v34CompactMemory">Crear resumen</button>
+          <div id="v34MemoryOut" class="callout"></div>
+        </article>
+      </div>
+
+      <div class="two-col">
+        <article class="panel">
+          <h3>🚨 Modo energía / crisis</h3>
+          <select id="v34PowerMode">
+            <option value="normal">Normal</option>
+            <option value="low_power">Ahorro</option>
+            <option value="crisis">Crisis</option>
+          </select>
+          <button id="v34ApplyPower">Aplicar modo</button>
+          <div id="v34PowerOut" class="callout"></div>
+        </article>
+
+        <article class="panel">
+          <h3>📦 Exportador local</h3>
+          <input id="v34ArtifactName" placeholder="Nombre del archivo">
+          <select id="v34ArtifactType">
+            <option value="txt">TXT</option>
+            <option value="md">Markdown</option>
+            <option value="json">JSON</option>
+            <option value="csv">CSV</option>
+            <option value="html">HTML</option>
+          </select>
+          <textarea id="v34ArtifactContent" rows="7" placeholder="Contenido"></textarea>
+          <button id="v34ExportArtifact">Exportar</button>
+          <div id="v34ArtifactOut" class="callout"></div>
+        </article>
+      </div>
+
+      <article class="panel">
+        <h3>🎙️ Llamada mejorada</h3>
+        <p class="muted">La conversación hablada reutiliza preferencias, memoria compacta y modo de energía. En crisis las respuestas habladas se vuelven más cortas automáticamente.</p>
+        <div id="v34VoiceStatus" class="callout"></div>
+      </article>
+    </section>
+
+    <section id="voiceWorkspaceView" class="view">
+      <div class="section-head">
+        <div><span class="eyebrow">V33 · VOZ + WORKSPACE</span><h2>GUARDIÁN conversa y recuerda</h2></div>
+      </div>
+
+      <article class="hero-card">
+        <div>
+          <span class="eyebrow">TIPO LLAMADA</span>
+          <h2>Habla con GUARDIÁN sin escribir.</h2>
+          <p>Dictado, respuesta hablada, preferencias de tono/longitud y continuidad de proyectos, pensados para uso offline.</p>
+        </div>
+      </article>
+
+      <div class="two-col">
+        <article class="panel">
+          <h3>📞 Modo llamada</h3>
+          <div id="voiceCallStage" class="voice-call-stage" data-call-state="idle">
+            <div class="voice-call-avatar" aria-hidden="true">G</div>
+            <strong id="voiceCallActivity">Listo para hablar</strong>
+            <small id="voiceCallHint">Inicia la llamada y espera la señal para hablar.</small>
+          </div>
+          <div class="form-row voice-call-actions">
+            <button id="voiceCallStart">▶ Iniciar</button>
+            <button id="voiceCallStop" class="ghost">■ Terminar</button>
+          </div>
+          <div class="voice-call-settings">
+            <label>Velocidad de voz
+              <select id="voiceSpeed">
+                <option value="0.85">Lenta</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.15">Rápida</option>
+              </select>
+            </label>
+          </div>
+          <div id="voiceCallStatus" class="callout"></div>
+          <div id="voiceTranscript" class="chat" style="height:260px"></div>
+          <div class="voice-call-fallback">
+            <label for="voiceTurnInput">Hablar por texto si Safari no ofrece micrófono</label>
+            <div class="voice-turn-row">
+              <textarea id="voiceTurnInput" rows="2" placeholder="Escribe una frase y GUARDIÁN te responderá con voz…"></textarea>
+              <button id="voiceTurnSend" aria-label="Enviar frase a la llamada">Enviar</button>
+            </div>
+          </div>
+        </article>
+
+        
+      <article class="panel local-call-panel" id="localCallPanelV44">
+        <div class="section-head compact-section-head">
+          <div>
+            <span class="eyebrow">V44 · LLAMADA LOCAL</span>
+            <h3>📡 Llamar a otro GUARDIÁN cercano</h3>
+          </div>
+          <span id="localCallTransportBadge" class="badge">Buscando red local…</span>
+        </div>
+        <p class="muted">No usa internet ni señal móvil. Para iPhone ↔ Android, ambos deben poder verse por una red local compartida.</p>
+
+        <div class="local-call-status" id="localCallStatusV44">
+          <div class="local-avatar">G</div>
+          <div>
+            <strong id="localCallStateV44">Listo</strong>
+            <small id="localCallDetailV44">Nadie conectado</small>
+          </div>
+          <span id="localCallTimerV44" class="local-call-timer">00:00</span>
+        </div>
+
+        <div class="two-col">
+          <div>
+            <label for="localPeerNameV44">Tu nombre visible</label>
+            <input id="localPeerNameV44" placeholder="Ej. Juan">
+            <div class="form-row">
+              <button id="localDiscoverV44">Buscar cerca</button>
+              <button id="localPairCodeV44" class="ghost">Código de enlace</button>
+            </div>
+          </div>
+          <div>
+            <label for="localJoinCodeV44">Enlazar manualmente</label>
+            <input id="localJoinCodeV44" inputmode="numeric" maxlength="6" placeholder="Código de 6 dígitos">
+            <button id="localJoinV44" class="ghost">Enlazar dispositivo</button>
+          </div>
+        </div>
+
+        <div id="localPeersV44" class="local-peer-list"></div>
+
+        <div class="local-call-controls">
+          <button id="localMuteV44" class="round-call-btn ghost" aria-label="Silenciar micrófono">🎙️</button>
+          <button id="localCallV44" class="round-call-btn call-green" aria-label="Iniciar llamada">☎</button>
+          <button id="localHangupV44" class="round-call-btn call-red" aria-label="Terminar llamada">✕</button>
+          <button id="localSpeakerV44" class="round-call-btn ghost" aria-label="Altavoz">🔊</button>
+        </div>
+        <div class="callout" id="localCallOutV44">Modo universal: red local IP. Android↔Android podrá usar Wi‑Fi Direct; Apple↔Apple podrá usar transporte local Apple.</div>
+      </article>
+
+
+        <article class="panel">
+          <h3>🎚️ Cómo quieres que te hable</h3>
+          <select id="prefLength">
+            <option value="very_short">Muy resumido</option>
+            <option value="short">Resumido</option>
+            <option value="normal">Normal</option>
+            <option value="detailed">Detallado</option>
+          </select>
+          <select id="prefTone">
+            <option value="neutral">Neutral</option>
+            <option value="colloquial">Coloquial</option>
+            <option value="warm">Cercano</option>
+            <option value="professional">Profesional</option>
+            <option value="technical">Técnico</option>
+          </select>
+          <textarea id="prefCustom" rows="5" placeholder="Otras instrucciones: Ej. cuando te pida documentos, hazlos completos."></textarea>
+          <button id="saveVoicePrefs">Guardar preferencias</button>
+          <div id="voicePrefsOut" class="callout"></div>
+        </article>
+      </div>
+
+      <article class="panel">
+        <h3>🗂️ Workspace persistente</h3>
+        <div class="form-row">
+          <input id="ws33Name" placeholder="Nombre del proyecto">
+          <button id="ws33Create">Crear</button>
+        </div>
+        <textarea id="ws33Goal" rows="3" placeholder="Objetivo"></textarea>
+        <div id="ws33List" class="stack"></div>
+      </article>
+
+      <article class="panel">
+        <h3>🧠 Memoria resumida del proyecto</h3>
+        <textarea id="ws33Summary" rows="6" placeholder="Resumen para retomar días después"></textarea>
+        <button id="ws33SaveSummary">Guardar resumen</button>
+        <div id="ws33SummaryOut" class="callout"></div>
+      </article>
+    </section>
+
+    <section id="agentView" class="view">
+      <div class="section-head">
+        <div><span class="eyebrow">V32 · AGENT WORKBENCH</span><h2>GUARDIÁN ejecuta tareas completas</h2></div>
+      </div>
+
+      <article class="hero-card">
+        <div>
+          <span class="eyebrow">AGENTE LOCAL</span>
+          <h2>Planifica → ejecuta → revisa → guarda.</h2>
+          <p>Todo el ciclo vive en el dispositivo. Los módulos y skills amplían el trabajo, pero el modelo sigue siendo uno solo.</p>
+        </div>
+      </article>
+
+      <div class="stats-grid">
+        <article class="stat-card"><strong id="agentSkillCount">0</strong><span>skills disponibles</span></article>
+        <article class="stat-card"><strong id="agentProjectCount">0</strong><span>proyectos locales</span></article>
+        <article class="stat-card"><strong>26+</strong><span>herramientas locales</span></article>
+        <article class="stat-card"><strong>0</strong><span>servidores requeridos</span></article>
+      </div>
+
+      <div class="two-col">
+        <article class="panel">
+          <h3>🎯 Nueva tarea</h3>
+          <input id="agentTaskName" placeholder="Nombre del proyecto">
+          <textarea id="agentTaskPrompt" rows="6" placeholder="Ej. créame una página web offline para registrar inventario y que se pueda exportar a CSV"></textarea>
+          <button id="agentPlanBtn">Planificar tarea</button>
+          <div id="agentPlanOut" class="callout"></div>
+        </article>
+
+        <article class="panel">
+          <h3>📁 Proyectos guardados</h3>
+          <div id="agentProjects" class="stack"></div>
+        </article>
+      </div>
+
+      <article class="panel">
+        <h3>🧩 Plan activo</h3>
+        <div id="agentActivePlan"></div>
+        <div class="form-row">
+          <button id="agentExecuteNext">Ejecutar siguiente</button>
+          <button id="agentVerify" class="ghost">Verificar entrega</button>
+        </div>
+        <div id="agentExecutionOut" class="callout"></div>
+      </article>
+
+      <article class="panel">
+        <h3>📦 Artefactos del proyecto</h3>
+        <div id="agentArtifacts" class="stack"></div>
+      </article>
+    </section>
+
+    <section id="skillsView" class="view">
+      <div class="section-head">
+        <div><span class="eyebrow">V31 · SKILL ENGINE</span><h2>Capacidades de GUARDIÁN</h2></div>
+      </div>
+
+      <article class="hero-card">
+        <div>
+          <span class="eyebrow">CARGA PROGRESIVA</span>
+          <h2>GUARDIÁN activa solo las habilidades que necesita.</h2>
+          <p>Conversación, documentos, programación, psicología, supervivencia, salud, educación, juegos, leyes y más usan el mismo modelo local.</p>
+        </div>
+      </article>
+
+      <div class="stats-grid">
+        <article class="stat-card"><strong id="skillCount">0</strong><span>skills locales</span></article>
+        <article class="stat-card"><strong>1</strong><span>modelo</span></article>
+        <article class="stat-card"><strong>3</strong><span>niveles de carga</span></article>
+        <article class="stat-card"><strong>0</strong><span>red requerida</span></article>
+      </div>
+
+      <div class="two-col">
+        <article class="panel">
+          <h3>🔎 Buscar skill</h3>
+          <input id="skillSearch" placeholder="Ej. documentos, programar, ansiedad…">
+          <div id="skillList" class="stack"></div>
+        </article>
+
+        <article class="panel">
+          <h3>🧠 Probar enrutador</h3>
+          <textarea id="skillTestPrompt" rows="5" placeholder="Ej. analiza este contrato y redacta una respuesta formal"></textarea>
+          <button id="skillTestBtn">Detectar skills</button>
+          <div id="skillTestOut" class="callout"></div>
+        </article>
+      </div>
+
+      <article class="panel">
+        <h3>📌 Mis instrucciones para GUARDIÁN</h3>
+        <p class="muted">Se guardan solo en el dispositivo y se aplican a futuras conversaciones offline.</p>
+        <textarea id="localInstructions" rows="7" placeholder="Ej. Respóndeme en español. Cuando te pida un documento, redacta el documento completo. Para programación, verifica antes de decir que terminaste."></textarea>
+        <div class="form-row">
+          <button id="saveLocalInstructions">Guardar instrucciones</button>
+          <button id="clearLocalInstructions" class="ghost">Borrar</button>
+        </div>
+        <div id="instructionsOut" class="callout"></div>
+      </article>
+
+      <article class="panel">
+        <h3>📝 Crear documento offline</h3>
+        <div class="form-row">
+          <select id="docKindV31">
+            <option value="letter">Carta</option>
+            <option value="report">Informe</option>
+            <option value="memo">Memorando</option>
+            <option value="guide">Guía</option>
+            <option value="notes">Notas</option>
+          </select>
+          <select id="docFormatV31">
+            <option value="md">Markdown</option>
+            <option value="txt">TXT</option>
+            <option value="html">HTML</option>
+          </select>
+        </div>
+        <input id="docTitleV31" placeholder="Título">
+        <textarea id="docPromptV31" rows="5" placeholder="Describe qué documento necesitas…"></textarea>
+        <button id="docCreateV31">Crear borrador</button>
+        <textarea id="docOutputV31" rows="12" placeholder="Aquí aparecerá el borrador editable"></textarea>
+        <button id="docExportV31" class="ghost">Exportar archivo</button>
+        <div id="docOutV31" class="callout"></div>
+      </article>
+    </section>
+
+    <section id="opsView" class="view">
+      <div class="section-head">
+        <div><span class="eyebrow">V30 · OPERATIVO</span><h2>GUARDIÁN trabaja, no solo responde</h2></div>
+      </div>
+
+      <div class="stats-grid">
+        <article class="stat-card"><strong id="opsProcedureCount">0</strong><span>procedimientos</span></article>
+        <article class="stat-card"><strong id="opsDecisionCount">0</strong><span>árboles de decisión</span></article>
+        <article class="stat-card"><strong id="opsCourseCount">0</strong><span>cursos persistentes</span></article>
+        <article class="stat-card"><strong>OFF</strong><span>red necesaria</span></article>
+      </div>
+
+      <div class="two-col">
+        <article class="panel">
+          <h3>✅ Procedimientos guiados</h3>
+          <div id="opsProcedureList" class="stack"></div>
+        </article>
+
+        <article class="panel">
+          <h3>🌳 Diagnóstico por decisiones</h3>
+          <select id="opsDecisionSelect"></select>
+          <button id="opsDecisionStart">Empezar</button>
+          <div id="opsDecisionOut" class="callout"></div>
+        </article>
+      </div>
+
+      <div class="two-col">
+        <article class="panel">
+          <h3>🎓 Cursos offline</h3>
+          <div id="opsCourseList" class="stack"></div>
+        </article>
+
+        <article class="panel">
+          <h3>📴 Estado offline</h3>
+          <button id="opsOfflineCheck">Comprobar preparación</button>
+          <div id="opsOfflineOut" class="callout"></div>
+        </article>
+      </div>
+
+      <article class="panel">
+        <h3>🧠 Motor operativo</h3>
+        <p class="muted">Las preguntas se clasifican primero. Cuando existe un procedimiento o árbol fiable, GUARDIÁN lo usa antes de improvisar una respuesta libre.</p>
+      </article>
+    </section>
+
+    <section id="techView" class="view">
+      <div class="section-head"><div><span class="eyebrow">V29 · GUARDIÁN TECH</span><h2>Desarrollo y tecnología offline</h2></div></div>
+
+      <article class="hero-card">
+        <div>
+          <span class="eyebrow">PROGRAMADOR LOCAL</span>
+          <h2>Explícame, diseña, depura y enséñame.</h2>
+          <p>La base incluye fundamentos de programación, web, apps, sistemas y UI/UX. El módulo Tecnología añade arquitectura y referencias más profundas.</p>
+        </div>
+      </article>
+
+      <div class="stats-grid">
+        <article class="stat-card"><strong id="techBaseCount">0</strong><span>conocimientos tech base</span></article>
+        <article class="stat-card"><strong id="techModuleCount">0</strong><span>conocimientos tech módulo</span></article>
+        <article class="stat-card"><strong>6</strong><span>rutas de aprendizaje</span></article>
+        <article class="stat-card"><strong>8</strong><span>plantillas de proyecto</span></article>
+      </div>
+
+      <div class="two-col">
+        <article class="panel">
+          <h3>🎓 Aprender desarrollo</h3>
+          <div id="devTracks" class="stack"></div>
+        </article>
+        <article class="panel">
+          <h3>🧱 Crear proyecto</h3>
+          <div id="devTemplates" class="stack"></div>
+        </article>
+      </div>
+
+      <article class="panel">
+        <h3>🐞 Depurador guiado</h3>
+        <textarea id="debugProblem" rows="5" placeholder="Ej. mi página carga pero el botón no hace nada"></textarea>
+        <button id="debugGuideBtn">Guiarme para depurar</button>
+        <div id="debugGuideOut" class="callout"></div>
+      </article>
+
+      <article class="panel">
+        <h3>🎨 Asistente de diseño</h3>
+        <textarea id="designBrief" rows="4" placeholder="Ej. necesito una app para controlar inventario de una tienda"></textarea>
+        <button id="designBriefBtn">Proponer estructura</button>
+        <div id="designBriefOut" class="callout"></div>
+      </article>
+    </section>
+
+    <section id="baseView" class="view">
+      <div class="section-head"><div><span class="eyebrow">V27 · BASE ENRIQUECIDA</span><h2>GUARDIÁN sin módulos</h2></div></div>
+
+      <article class="hero-card">
+        <div>
+          <span class="eyebrow">YA VIENE LISTO</span>
+          <h2>La app base debe sentirse completa.</h2>
+          <p>Los módulos no corrigen una base vacía: solo añaden profundidad especializada.</p>
+        </div>
+      </article>
+
+      <div class="stats-grid">
+        <article class="stat-card"><strong id="baseKbCount">0</strong><span>conocimientos base</span></article>
+        <article class="stat-card"><strong>6</strong><span>áreas fuertes base</span></article>
+        <article class="stat-card"><strong>7</strong><span>módulos opcionales sin duplicación</span></article>
+        <article class="stat-card"><strong>1</strong><span>modelo GUARDIÁN</span></article>
+      </div>
+
+      <div id="baseDomainsGrid" class="module-grid"></div>
+
+      
+      <article class="panel">
+        <h3>⭐ En qué invertimos el espacio de la base</h3>
+        <p class="muted">V28 prioriza conversación, psicología/vida diaria, supervivencia esencial, salud/bienestar, educación y diversión antes que contenido técnico profundo.</p>
+        <div class="stats-grid">
+          <article class="stat-card"><strong>176</strong><span>registros base actuales</span></article>
+          <article class="stat-card"><strong>Base</strong><span>psicología fuerte</span></article>
+          <article class="stat-card"><strong>Base</strong><span>supervivencia fuerte</span></article>
+          <article class="stat-card"><strong>Base</strong><span>juegos + educación</span></article>
+        </div>
+      </article>
+
+      <article class="panel">
+        <h3>🔎 ¿Esto viene en la base o en un módulo?</h3>
+        <input id="baseCoverageQ" placeholder="Ej. ansiedad, frenos, contratos, álgebra…">
+        <button id="baseCoverageBtn">Comprobar</button>
+        <div id="baseCoverageOut" class="callout"></div>
+      </article>
+
+      <article class="panel">
+        <h3>🚫 Control de duplicación</h3>
+        <div id="dupCheckOut" class="callout"></div>
+      </article>
+    </section>
+
+    <section id="betaView" class="view">
+      <div class="section-head"><div><span class="eyebrow">V25 · BETA REALISTA</span><h2>GUARDIÁN Beta</h2></div></div>
+
+      <article class="hero-card">
+        <div>
+          <span class="eyebrow">OBJETIVO</span>
+          <h2>Pequeña al instalar. Grande cuando tú quieras.</h2>
+          <p>La base conserva una IA compacta y universal. Los módulos añaden profundidad sin instalar modelos separados.</p>
+        </div>
+        <button data-nav="modstore">Ver módulos</button>
+      </article>
+
+      <div class="stats-grid">
+        <article class="stat-card"><strong>~300</strong><span>MB objetivo beta</span></article>
+        <article class="stat-card"><strong>1</strong><span>modelo compartido</span></article>
+        <article class="stat-card"><strong>7</strong><span>módulos</span></article>
+        <article class="stat-card"><strong>~7.4</strong><span>GB instalación completa objetivo</span></article>
+      </div>
+
+      <div class="two-col">
+        <article class="panel">
+          <h3>🧠 Qué hace la base</h3>
+          <div class="stack">
+            <div class="callout">Conversación general y preguntas sencillas</div>
+            <div class="callout">Detecta qué módulo/profesión necesita</div>
+            <div class="callout">Usa herramientas y calculadoras</div>
+            <div class="callout">Consulta Knowledge Core básico</div>
+            <div class="callout">Memoria, documentos ligeros y juegos básicos</div>
+          </div>
+        </article>
+        <article class="panel">
+          <h3>⬇️ Qué añaden los módulos</h3>
+          <div class="stack">
+            <div class="callout">Miles de conocimientos especializados</div>
+            <div class="callout">Índices de búsqueda por dominio</div>
+            <div class="callout">Árboles de decisión y herramientas</div>
+            <div class="callout">Cursos, ejercicios y simulaciones</div>
+            <div class="callout">Más contexto para el mismo modelo base</div>
+          </div>
+        </article>
+      </div>
+
+      <article class="panel">
+        <h3>📦 Presupuesto de los ~300 MB</h3>
+        <div id="betaBudget"></div>
+      </article>
+
+      <article class="panel">
+        <h3>🧭 Recomendador de módulos</h3>
+        <textarea id="betaNeeds" rows="4" placeholder="Ej. me interesa aprender, tengo moto y quiero estar preparado para emergencias"></textarea>
+        <button id="betaRecommendBtn">Recomendar módulos</button>
+        <div id="betaRecommendOut" class="callout"></div>
+      </article>
+    </section>
+
+    <section id="moduleStoreView" class="view">
+      <div class="section-head">
+        <div><span class="eyebrow">V24 · BETA MODULAR</span><h2>Módulos opcionales</h2></div>
+      </div>
+      <article class="panel">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">UN SOLO CEREBRO</span>
+            <h3>Los módulos no descargan otra IA</h3>
+          </div>
+        </div>
+        <p class="muted">Todos los módulos usan el mismo modelo GUARDIÁN. Lo que cambia es la profundidad del conocimiento, herramientas, cursos y simulaciones disponibles offline.</p>
+        <div class="form-row">
+          <button id="installAllModules">Descargar los 7 módulos</button>
+          <button id="removeAllModules" class="ghost">Eliminar todos los módulos</button>
+        </div>
+        <div class="form-row">
+          <input id="moduleFilter" placeholder="Buscar módulo…">
+          <select id="moduleFilterStatus">
+            <option value="all">Todos</option>
+            <option value="installed">Instalados</option>
+            <option value="available">Disponibles</option>
+          </select>
+        </div>
+        <div id="bulkModuleOut" class="callout"></div>
+      </article>
+
+
+      <article class="panel">
+        <h3>📱 App base</h3>
+        <p class="muted">Objetivo de beta: alrededor de 300 MB, con IA universal compacta, chat, memoria, herramientas, guía básica de emergencia, documentos ligeros y algunos juegos.</p>
+        <div class="stats-grid">
+          <article class="stat-card"><strong>~300</strong><span>MB objetivo base</span></article>
+          <article class="stat-card"><strong>7</strong><span>módulos opcionales</span></article>
+          <article class="stat-card"><strong>100%</strong><span>offline tras instalar</span></article>
+          <article class="stat-card"><strong>1</strong><span>sola app</span></article>
+        </div>
+      </article>
+
+      <div class="two-col">
+        <article class="panel">
+          <h3>💾 Almacenamiento</h3>
+          <button id="moduleStorageBtn">Calcular espacio</button>
+          <div id="moduleStorageOut" class="callout"></div>
+        </article>
+
+        <article class="panel">
+          <h3>📦 Instalados</h3>
+          <div id="installedModulesSummary" class="callout"></div>
+        </article>
+      </div>
+
+      <div id="moduleCards" class="module-grid"></div>
+    </section>
+
+    <section id="megaView" class="view">
+      
+      <div class="section-head"><div><span class="eyebrow">V24 · BETA MODULAR</span><h2>Base compacta + lo que tú quieras</h2></div></div>
+      <div class="module-grid">
+        <article class="module-card" data-nav="modstore"><div class="icon">⬇️</div><h3>7 módulos opcionales</h3><p>Descarga solo lo que necesitas y úsalo después sin internet.</p></article>
+        <article class="module-card" data-nav="modstore"><div class="icon">📱</div><h3>Beta ~300 MB</h3><p>Objetivo de app base con IA universal compacta y funciones esenciales.</p></article>
+      </div>
+
+<div class="section-head"><div><span class="eyebrow">V21 · MEGA CORE</span><h2>Centro de capacidades</h2></div></div>
+      <div class="stats-grid">
+        <article class="stat-card"><strong id="v21ProfCount">0</strong><span>modos profesionales</span></article>
+        <article class="stat-card"><strong id="v21GameCount">0</strong><span>motores de juego</span></article>
+        <article class="stat-card"><strong id="v21KnowledgeCount">0</strong><span>registros canónicos seed</span></article>
+        <article class="stat-card"><strong>1</strong><span>sola app</span></article>
+      </div>
+      <div class="two-col">
+        <article class="panel"><h3>🧭 Router profesional</h3><input id="v21ProfessionSearch" placeholder="Ej. veterinaria, soldadura, abogado, contador…"><div id="v21ProfessionOut" class="stack"></div></article>
+        <article class="panel"><h3>🛡️ Triage de riesgo</h3><textarea id="v21RiskText" rows="4" placeholder="Describe una situación…"></textarea><button id="v21RiskBtn">Evaluar prioridad</button><div id="v21RiskOut" class="callout"></div></article>
+      </div>
+      <article class="panel">
+        <h3>📦 Calculadora de autonomía total</h3>
+        <div class="form-row"><input id="v21People" type="number" min="1" value="4"><input id="v21Days" type="number" min="1" value="30"></div>
+        <div class="form-row"><input id="v21Water" type="number" min="0" value="120" placeholder="Litros"><input id="v21FoodKcal" type="number" min="0" value="100000" placeholder="kcal totales"></div>
+        <button id="v21ResourceBtn">Calcular autonomía</button><div id="v21ResourceOut" class="callout"></div>
+      </article>
+      <div class="two-col">
+        <article class="panel"><h3>🎓 Rutas de aprendizaje</h3><div id="v21LearningGrid" class="stack"></div></article>
+        <article class="panel"><h3>🎮 Catálogo de juegos</h3><div id="v21GamesGrid" class="stack"></div></article>
+      </div>
+      <article class="panel"><h3>🩺 Consulta canónica rápida</h3><textarea id="v21KnowledgeQ" rows="4" placeholder="Ej. inhalé humo y tengo tos"></textarea><button id="v21KnowledgeBtn">Buscar conocimiento canónico</button><div id="v21KnowledgeOut" class="callout"></div></article>
+      
+      <article class="panel">
+        <h3>📚 Knowledge Core expandido</h3>
+        <p class="muted">Esta versión contiene 140 registros canónicos iniciales, reutilizados por todos los especialistas.</p>
+        <input id="v22BrowseQ" placeholder="Buscar tema: frenos, corazón, compost, contrato…">
+        <div id="v22BrowseOut" class="stack"></div>
+      </article>
+
+      
+      <article class="panel">
+        <h3>📱 V23 · Preparación nativa</h3>
+        <p class="muted">El proyecto ya incluye contratos Swift, Kotlin y C++ para conectar el LLM, documentos, batería/temperatura y comunicación cercana.</p>
+        <div class="stats-grid">
+          <article class="stat-card"><strong>Swift</strong><span>iPhone</span></article>
+          <article class="stat-card"><strong>Kotlin</strong><span>Android</span></article>
+          <article class="stat-card"><strong>C++</strong><span>LLM compartido</span></article>
+          <article class="stat-card"><strong>JNI</strong><span>puente Android</span></article>
+        </div>
+      </article>
+
+      <article class="panel"><h3>📱 Diagnóstico de esta instalación</h3><button id="v21DiagBtn">Ejecutar diagnóstico</button><div id="v21DiagOut" class="callout"></div></article>
+    </section>
+
+    <section id="systemView" class="view">
+      <div class="section-head"><div><span class="eyebrow">V20 · SYSTEM CORE</span><h2>Núcleo del sistema</h2></div></div>
+      <div class="two-col">
+        <article class="panel"><h3>💬 Conversaciones persistentes</h3><input id="conversationName" placeholder="Nombre de conversación"><button id="newConversation">Nueva conversación</button><div id="conversationList" class="stack"></div></article>
+        <article class="panel"><h3>🧠 Modo de conversación</h3><select id="conversationMode"></select><button id="saveConversationMode">Guardar modo</button><div id="conversationModeOut" class="callout"></div></article>
+      </div>
+      <article class="panel"><div class="section-head"><div><span class="eyebrow">EMERGENCIAS</span><h3>Perfiles rápidos</h3></div></div><div id="emergencyProfilesGrid" class="module-grid"></div></article>
+      <div class="two-col">
+        <article class="panel"><h3>📤 Respaldo local</h3><button id="exportGuardian">Exportar respaldo</button><div id="exportOut" class="callout"></div></article>
+        <article class="panel"><h3>📥 Restaurar</h3><input id="restoreGuardianFile" type="file" accept=".json,application/json"><button id="restoreGuardian">Restaurar</button><div id="restoreOut" class="callout"></div></article>
+      </div>
+    </section>
+
+    <section id="link2View" class="view">
+      <div class="section-head"><div><span class="eyebrow">V19 · GUARDIÁN LINK</span><h2>Comunicación sin red móvil</h2></div></div>
+      <div class="two-col">
+        <article class="panel"><h3>📡 Dispositivos cercanos</h3><button id="scanNearbyV19">Buscar</button><div id="nearbyDevicesV19" class="stack"></div></article>
+        <article class="panel"><h3>🆘 SOS</h3><button id="sendSOSV19" class="danger">Enviar SOS local</button><div id="sosOutV19" class="callout"></div></article>
+      </div>
+      <article class="panel"><h3>💬 Mensajes locales</h3><div id="linkChatV19" class="chat" style="height:300px"></div><div class="chat-input"><input id="linkMsgV19" placeholder="Mensaje local"><button id="linkSendV19">Enviar</button></div></article>
+      <div class="two-col">
+        <article class="panel"><h3>📎 Enviar archivo</h3><input id="linkFileV19" type="file"><button id="queueFileV19">Preparar transferencia</button><div id="fileOutV19" class="callout"></div></article>
+        <article class="panel"><h3>📬 Store-and-forward</h3><div id="queueListV19"></div></article>
+      </div>
+      <article class="panel"><h3>🔐 Emparejamiento</h3><div class="form-row"><input id="pairCodeV19" readonly><button id="newPairCodeV19">Nuevo código</button></div></article>
+    </section>
+
+    <section id="multimodalView" class="view">
+      <div class="section-head"><div><span class="eyebrow">V18 · MULTIMODAL</span><h2>Texto, voz, imagen y archivos</h2></div></div>
+      <div id="multiGrid" class="module-grid"></div>
+      <div class="two-col">
+        <article class="panel"><h3>🎙️ Voz local</h3><button id="startVoice">Empezar a escuchar</button><button id="stopVoice" class="ghost">Detener</button><div id="voiceOut" class="callout"></div></article>
+        <article class="panel"><h3>📷 Imagen</h3><input id="imageFile" type="file" accept="image/*"><button id="inspectImage">Preparar análisis</button><div id="imageOut" class="callout"></div></article>
+      </div>
+      <article class="panel"><h3>🧠 Orquestador multimodal</h3><textarea id="multiPrompt" rows="4" placeholder="Mira esta foto, lee el texto y dime qué significa"></textarea><button id="multiAsk">Procesar solicitud</button><div id="multiOut" class="callout"></div></article>
+    </section>
+
+    <section id="docIntelView" class="view">
+      <div class="section-head"><div><span class="eyebrow">V17 · DOCUMENT INTELLIGENCE</span><h2>Archivos como conocimiento</h2></div></div>
+      <div class="two-col">
+        <article class="panel"><h3>📂 Capacidades por formato</h3><div id="docCapsGrid" class="module-grid"></div></article>
+        <article class="panel"><h3>✨ Acciones inteligentes</h3><div id="docTasksList" class="stack"></div></article>
+      </div>
+      <article class="panel"><h3>📊 Analizador tabular local</h3><textarea id="tableInput" rows="8" placeholder="producto,precio,cantidad"></textarea><button id="analyzeTable">Analizar tabla</button><div id="tableOut" class="callout"></div></article>
+      <article class="panel"><h3>🔎 Extractor de entidades</h3><textarea id="entityInput" rows="6"></textarea><button id="extractEntities">Extraer</button><div id="entityOut" class="callout"></div></article>
+    </section>
+
+    <section id="aiToolsView" class="view">
+      <div class="section-head"><div><span class="eyebrow">V16 · TOOL ENGINE</span><h2>Herramientas de la IA</h2></div></div>
+      <div id="aiToolsGrid" class="module-grid"></div>
+      <div class="two-col">
+        <article class="panel"><h3>🧮 Calculadora</h3><input id="toolCalcExpr" placeholder="Ej. 1250000 * 0.19"><button id="toolCalcBtn">Calcular</button><div id="toolCalcOut" class="callout"></div></article>
+        <article class="panel"><h3>📏 Conversor</h3><div class="form-row"><input id="convValue" type="number" value="1"><select id="convType"><option value="in_cm">pulgadas → cm</option><option value="cm_in">cm → pulgadas</option><option value="lb_kg">libras → kg</option><option value="kg_lb">kg → libras</option><option value="gal_l">galones → litros</option><option value="l_gal">litros → galones</option></select></div><button id="convBtn">Convertir</button><div id="convOut" class="callout"></div></article>
+      </div>
+      <article class="panel"><h3>⚡ Electricidad básica</h3><div class="form-row"><input id="elecV" type="number" placeholder="Voltios"><input id="elecR" type="number" placeholder="Ohmios"></div><button id="elecBtn">Calcular</button><div id="elecOut" class="callout"></div></article>
+    </section>
+
+    <section id="detailView" class="view">
+      <button class="ghost back" id="detailBack">← Volver</button>
+      <div id="detailContent"></div>
+    </section>
+  </main>
+
+  
+  <nav class="bottom-nav" aria-label="Navegación principal">
+    <button class="nav-btn active" data-nav="assistant" aria-label="Chat universal"><span aria-hidden="true">✦</span><small>Chat</small></button>
+    <button class="nav-btn" data-nav="voicews" aria-label="Llamada por voz"><span aria-hidden="true">📞</span><small>Llamada</small></button>
+    <button class="nav-btn" id="openLauncher" aria-label="Abrir opciones"><span aria-hidden="true">☰</span><small>Opciones</small></button>
+  </nav>
+
+
+
+  <div id="launcherOverlay" class="launcher-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="launcherTitle">
+    <div class="launcher-sheet">
+      <div class="launcher-head">
+        <div>
+          <span class="eyebrow">OPCIONES</span>
+          <h2 id="launcherTitle">Configurar GUARDIÁN</h2>
+        </div>
+        <button id="closeLauncher" class="ghost icon-button" aria-label="Cerrar">✕</button>
+      </div>
+      <div class="launcher-search">
+        <input id="launcherSearch" type="search" placeholder="Buscar: módulos, juegos o instrucciones" autocomplete="off" aria-label="Buscar opciones">
+      </div>
+      <div id="launcherGroups" class="launcher-groups"></div>
+    </div>
+  </div>
+  <div id="guardianToast" class="guardian-toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+  <script src="guardian-source-knowledge-v1.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+{
+  "module_id": "health",
+  "title": "Salud y Bienestar",
+  "version": "1.0.0-beta",
+  "target_download_mb": 900,
+  "actual_prototype_bytes": 6572,
+  "domains": [
+    "salud",
+    "biología",
+    "anatomía",
+    "sueño",
+    "bienestar",
+    "nutrición"
+  ],
+  "offline_after_install": true,
+  "content_files": [
+    "knowledge.jsonl",
+    "module-meta.json"
+  ],
+  "checksum_algorithm": "sha256",
+  "production_note": "Prototype bundle contains seed content only. Production download size is a target budget, not current file size."
+}

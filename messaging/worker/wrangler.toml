@@ -1,0 +1,17 @@
+name = "rough-resonance-17b6"
+main = "src/index.js"
+compatibility_date = "2026-11-18"
+
+[assets]
+directory = "../../dist"
+binding = "ASSETS"
+run_worker_first = ["/v1/*"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "guardian-messaging"
+database_id = "cecb371b-219d-4673-afa6-2eb8d0e885c1"
+migrations_dir = "migrations"
+
+[vars]
+ALLOWED_ORIGINS = "https://guardian-534.pages.dev,https://rough-resonance-17b6.yilberel.workers.dev"
